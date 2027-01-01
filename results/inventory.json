@@ -1,0 +1,42 @@
+[
+  {
+    "archive": "numerical_campaign_1368.zip",
+    "files": 1371,
+    "bytes": 2844001
+  },
+  {
+    "archive": "work_precision_and_stress.zip",
+    "files": 1014,
+    "bytes": 1343137
+  },
+  {
+    "archive": "cart10_gradient_and_all_solver_verification.zip",
+    "files": 12,
+    "bytes": 48687
+  },
+  {
+    "archive": "CAMELS_GB_SITE.zip",
+    "files": 3347,
+    "bytes": 4305093
+  },
+  {
+    "archive": "CaRTplus_prior_transfer_3000.zip",
+    "files": 6007,
+    "bytes": 8144999
+  },
+  {
+    "archive": "event_water_budget.zip",
+    "files": 310,
+    "bytes": 160445
+  },
+  {
+    "archive": "model_output_arrays.zip",
+    "files": 1926,
+    "bytes": 855422135
+  },
+  {
+    "archive": "controlled_and_daily_support.zip",
+    "files": 1928,
+    "bytes": 4096173
+  }
+]
