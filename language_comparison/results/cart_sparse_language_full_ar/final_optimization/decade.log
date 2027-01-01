@@ -1,0 +1,205 @@
+Starting julia q CaRT_CAMELS_AU_912101A_reference_nominal_1e-06.input
+Completed timing rows: 13 /72
+Starting julia q CaRT_CAMELS_GB_10002_reference_nominal_1e-06.input
+Completed timing rows: 14 /72
+Starting julia q CaRT_CAMELS_US_01022500_reference_nominal_1e-06.input
+Completed timing rows: 15 /72
+Starting julia q CaRTplus_CAMELS_AU_912101A_reference_nominal_1e-06.input
+Completed timing rows: 16 /72
+Starting julia q CaRTplus_CAMELS_GB_10002_reference_nominal_1e-06.input
+Completed timing rows: 17 /72
+Starting julia q CaRTplus_CAMELS_US_01022500_reference_nominal_1e-06.input
+Completed timing rows: 18 /72
+Starting julia qj CaRT_CAMELS_AU_912101A_reference_nominal_1e-06.input
+Completed timing rows: 19 /72
+Starting julia qj CaRT_CAMELS_GB_10002_reference_nominal_1e-06.input
+Completed timing rows: 20 /72
+Starting julia qj CaRT_CAMELS_US_01022500_reference_nominal_1e-06.input
+Completed timing rows: 21 /72
+Starting julia qj CaRTplus_CAMELS_AU_912101A_reference_nominal_1e-06.input
+Completed timing rows: 22 /72
+Starting julia qj CaRTplus_CAMELS_GB_10002_reference_nominal_1e-06.input
+Completed timing rows: 23 /72
+Starting julia qj CaRTplus_CAMELS_US_01022500_reference_nominal_1e-06.input
+Completed timing rows: 24 /72
+Starting fortran q CaRT_CAMELS_AU_912101A_reference_nominal_1e-06.input
+ rep           1  0.20491419999999999     
+ rep           2  0.19981430000000000     
+ rep           3  0.19932030000000001     
+Completed timing rows: 25 /72
+Starting fortran q CaRT_CAMELS_GB_10002_reference_nominal_1e-06.input
+ rep           1  0.31425300000000000     
+ rep           2  0.30026839999999999     
+ rep           3  0.30027969999999998     
+Completed timing rows: 26 /72
+Starting fortran q CaRT_CAMELS_US_01022500_reference_nominal_1e-06.input
+ rep           1  0.37794749999999999     
+ rep           2  0.37774330000000000     
+ rep           3  0.37350380000000000     
+Completed timing rows: 27 /72
+Starting fortran q CaRTplus_CAMELS_AU_912101A_reference_nominal_1e-06.input
+ rep           1   3.6941923999999999     
+ rep           2   3.6753993999999999     
+ rep           3   3.6940084000000000     
+Completed timing rows: 28 /72
+Starting fortran q CaRTplus_CAMELS_GB_10002_reference_nominal_1e-06.input
+ rep           1   3.5810998999999999     
+ rep           2   3.5813999999999999     
+ rep           3   3.5787194000000002     
+Completed timing rows: 29 /72
+Starting fortran q CaRTplus_CAMELS_US_01022500_reference_nominal_1e-06.input
+ rep           1   4.0288205000000001     
+ rep           2   4.0503257000000001     
+ rep           3   4.0366207000000003     
+Completed timing rows: 30 /72
+Starting fortran qj CaRT_CAMELS_AU_912101A_reference_nominal_1e-06.input
+ rep           1  0.21890970000000001     
+ rep           2  0.21132709999999999     
+ rep           3  0.20948459999999999     
+Completed timing rows: 31 /72
+Starting fortran qj CaRT_CAMELS_GB_10002_reference_nominal_1e-06.input
+ rep           1  0.43579010000000001     
+ rep           2  0.42275439999999997     
+ rep           3  0.42098039999999998     
+Completed timing rows: 32 /72
+Starting fortran qj CaRT_CAMELS_US_01022500_reference_nominal_1e-06.input
+ rep           1  0.51662989999999998     
+ rep           2  0.51418949999999997     
+ rep           3  0.50935790000000003     
+Completed timing rows: 33 /72
+Starting fortran qj CaRTplus_CAMELS_AU_912101A_reference_nominal_1e-06.input
+ rep           1   49.944322600000000     
+ rep           2   49.264931699999998     
+ rep           3   49.362794100000002     
+Completed timing rows: 34 /72
+Starting fortran qj CaRTplus_CAMELS_GB_10002_reference_nominal_1e-06.input
+ rep           1   7.2591302999999998     
+ rep           2   7.2715654000000001     
+ rep           3   7.2648029999999997     
+Completed timing rows: 35 /72
+Starting fortran qj CaRTplus_CAMELS_US_01022500_reference_nominal_1e-06.input
+ rep           1   11.035392800000000     
+ rep           2   11.058762600000000     
+ rep           3   11.361039800000000     
+Completed timing rows: 36 /72
+Starting python q CaRT_CAMELS_AU_912101A_reference_nominal_1e-06.input
+CaRT_CAMELS_AU_912101A_reference_nominal_1e-06.input Python repeat 1 CPU 0.5
+CaRT_CAMELS_AU_912101A_reference_nominal_1e-06.input Python repeat 2 CPU 0.5
+CaRT_CAMELS_AU_912101A_reference_nominal_1e-06.input Python repeat 3 CPU 0.5
+Completed timing rows: 37 /72
+Starting python q CaRT_CAMELS_GB_10002_reference_nominal_1e-06.input
+CaRT_CAMELS_GB_10002_reference_nominal_1e-06.input Python repeat 1 CPU 0.765625
+CaRT_CAMELS_GB_10002_reference_nominal_1e-06.input Python repeat 2 CPU 0.78125
+CaRT_CAMELS_GB_10002_reference_nominal_1e-06.input Python repeat 3 CPU 0.78125
+Completed timing rows: 38 /72
+Starting python q CaRT_CAMELS_US_01022500_reference_nominal_1e-06.input
+CaRT_CAMELS_US_01022500_reference_nominal_1e-06.input Python repeat 1 CPU 0.96875
+CaRT_CAMELS_US_01022500_reference_nominal_1e-06.input Python repeat 2 CPU 0.96875
+CaRT_CAMELS_US_01022500_reference_nominal_1e-06.input Python repeat 3 CPU 0.96875
+Completed timing rows: 39 /72
+Starting python q CaRTplus_CAMELS_AU_912101A_reference_nominal_1e-06.input
+CaRTplus_CAMELS_AU_912101A_reference_nominal_1e-06.input Python repeat 1 CPU 4.40625
+CaRTplus_CAMELS_AU_912101A_reference_nominal_1e-06.input Python repeat 2 CPU 4.421875
+CaRTplus_CAMELS_AU_912101A_reference_nominal_1e-06.input Python repeat 3 CPU 4.4375
+Completed timing rows: 40 /72
+Starting python q CaRTplus_CAMELS_GB_10002_reference_nominal_1e-06.input
+CaRTplus_CAMELS_GB_10002_reference_nominal_1e-06.input Python repeat 1 CPU 4.3125
+CaRTplus_CAMELS_GB_10002_reference_nominal_1e-06.input Python repeat 2 CPU 4.375
+CaRTplus_CAMELS_GB_10002_reference_nominal_1e-06.input Python repeat 3 CPU 4.390625
+Completed timing rows: 41 /72
+Starting python q CaRTplus_CAMELS_US_01022500_reference_nominal_1e-06.input
+CaRTplus_CAMELS_US_01022500_reference_nominal_1e-06.input Python repeat 1 CPU 4.984375
+CaRTplus_CAMELS_US_01022500_reference_nominal_1e-06.input Python repeat 2 CPU 4.859375
+CaRTplus_CAMELS_US_01022500_reference_nominal_1e-06.input Python repeat 3 CPU 4.828125
+Completed timing rows: 42 /72
+Starting python qj CaRT_CAMELS_AU_912101A_reference_nominal_1e-06.input
+CaRT_CAMELS_AU_912101A_reference_nominal_1e-06.input Python repeat 1 CPU 4.46875
+CaRT_CAMELS_AU_912101A_reference_nominal_1e-06.input Python repeat 2 CPU 4.421875
+CaRT_CAMELS_AU_912101A_reference_nominal_1e-06.input Python repeat 3 CPU 4.421875
+Completed timing rows: 43 /72
+Starting python qj CaRT_CAMELS_GB_10002_reference_nominal_1e-06.input
+CaRT_CAMELS_GB_10002_reference_nominal_1e-06.input Python repeat 1 CPU 9.578125
+CaRT_CAMELS_GB_10002_reference_nominal_1e-06.input Python repeat 2 CPU 9.6875
+CaRT_CAMELS_GB_10002_reference_nominal_1e-06.input Python repeat 3 CPU 9.59375
+Completed timing rows: 44 /72
+Starting python qj CaRT_CAMELS_US_01022500_reference_nominal_1e-06.input
+CaRT_CAMELS_US_01022500_reference_nominal_1e-06.input Python repeat 1 CPU 11.953125
+CaRT_CAMELS_US_01022500_reference_nominal_1e-06.input Python repeat 2 CPU 12.0
+CaRT_CAMELS_US_01022500_reference_nominal_1e-06.input Python repeat 3 CPU 12.0625
+Completed timing rows: 45 /72
+Starting python qj CaRTplus_CAMELS_AU_912101A_reference_nominal_1e-06.input
+Starting python qj CaRTplus_CAMELS_AU_912101A_reference_nominal_1e-06.input
+CaRTplus_CAMELS_AU_912101A_reference_nominal_1e-06.input Python repeat 1 CPU 1748.921875
+CaRTplus_CAMELS_AU_912101A_reference_nominal_1e-06.input Python repeat 2 CPU 1604.84375
+CaRTplus_CAMELS_AU_912101A_reference_nominal_1e-06.input Python repeat 3 CPU 1549.671875
+Completed timing rows: 46 /72
+Starting python qj CaRTplus_CAMELS_GB_10002_reference_nominal_1e-06.input
+CaRTplus_CAMELS_GB_10002_reference_nominal_1e-06.input Python repeat 1 CPU 227.34375
+CaRTplus_CAMELS_GB_10002_reference_nominal_1e-06.input Python repeat 2 CPU 227.03125
+CaRTplus_CAMELS_GB_10002_reference_nominal_1e-06.input Python repeat 3 CPU 228.09375
+Completed timing rows: 47 /72
+Starting python qj CaRTplus_CAMELS_US_01022500_reference_nominal_1e-06.input
+CaRTplus_CAMELS_US_01022500_reference_nominal_1e-06.input Python repeat 1 CPU 346.859375
+CaRTplus_CAMELS_US_01022500_reference_nominal_1e-06.input Python repeat 2 CPU 344.53125
+CaRTplus_CAMELS_US_01022500_reference_nominal_1e-06.input Python repeat 3 CPU 347.921875
+Completed timing rows: 48 /72
+Starting r q CaRT_CAMELS_AU_912101A_reference_nominal_1e-06.input
+repeat 1 CPU 5.92 wall 5.89 
+repeat 2 CPU 6.01 wall 6 
+repeat 3 CPU 6.15 wall 6.13 
+Completed timing rows: 49 /72
+Starting r q CaRT_CAMELS_GB_10002_reference_nominal_1e-06.input
+repeat 1 CPU 8.59 wall 8.62 
+repeat 2 CPU 8.75 wall 8.74 
+repeat 3 CPU 8.84 wall 8.86 
+Completed timing rows: 50 /72
+Starting r q CaRT_CAMELS_US_01022500_reference_nominal_1e-06.input
+repeat 1 CPU 10.89 wall 10.97 
+repeat 2 CPU 11.43 wall 11.45 
+repeat 3 CPU 11.07 wall 11.14 
+Completed timing rows: 51 /72
+Starting r q CaRTplus_CAMELS_AU_912101A_reference_nominal_1e-06.input
+repeat 1 CPU 185.25 wall 186.35 
+repeat 2 CPU 181.53 wall 182.29 
+repeat 3 CPU 184.62 wall 185.19 
+Completed timing rows: 52 /72
+Starting r q CaRTplus_CAMELS_GB_10002_reference_nominal_1e-06.input
+repeat 1 CPU 177.32 wall 178.03 
+repeat 2 CPU 175.48 wall 176.33 
+repeat 3 CPU 176.82 wall 177.75 
+Completed timing rows: 53 /72
+Starting r q CaRTplus_CAMELS_US_01022500_reference_nominal_1e-06.input
+repeat 1 CPU 199.12 wall 200.01 
+repeat 2 CPU 200.37 wall 201.72 
+repeat 3 CPU 200.51 wall 202.42 
+Completed timing rows: 54 /72
+Starting r qj CaRT_CAMELS_AU_912101A_reference_nominal_1e-06.input
+repeat 1 CPU 6.66 wall 6.66 
+repeat 2 CPU 7.05 wall 7.09 
+repeat 3 CPU 7.06 wall 7.05 
+Completed timing rows: 55 /72
+Starting r qj CaRT_CAMELS_GB_10002_reference_nominal_1e-06.input
+repeat 1 CPU 12.81 wall 12.83 
+repeat 2 CPU 13 wall 13 
+repeat 3 CPU 12.96 wall 12.95 
+Completed timing rows: 56 /72
+Starting r qj CaRT_CAMELS_US_01022500_reference_nominal_1e-06.input
+repeat 1 CPU 15.5 wall 15.53 
+repeat 2 CPU 15.88 wall 15.92 
+repeat 3 CPU 15.59 wall 15.63 
+Completed timing rows: 57 /72
+Starting r qj CaRTplus_CAMELS_AU_912101A_reference_nominal_1e-06.input
+repeat 1 CPU 2945.34 wall 2963.42 
+repeat 2 CPU 2970.34 wall 2992.22 
+repeat 3 CPU 2998.19 wall 3020.5 
+Completed timing rows: 58 /72
+Starting r qj CaRTplus_CAMELS_GB_10002_reference_nominal_1e-06.input
+repeat 1 CPU 453.81 wall 455.47 
+repeat 2 CPU 443.58 wall 445.95 
+repeat 3 CPU 431.03 wall 432.72 
+Completed timing rows: 59 /72
+Starting r qj CaRTplus_CAMELS_US_01022500_reference_nominal_1e-06.input
+repeat 1 CPU 644.81 wall 646.93 
+repeat 2 CPU 643.5 wall 645.93 
+repeat 3 CPU 653.47 wall 655.89 
+Completed timing rows: 60 /72

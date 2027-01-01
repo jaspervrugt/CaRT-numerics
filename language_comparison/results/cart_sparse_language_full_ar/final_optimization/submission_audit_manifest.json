@@ -1,0 +1,1090 @@
+{
+  "description": "Local submission audit of final Table 4 coupled RK2-AR benchmark; hashes reflect files present at audit time, not an independently verified historical source commit. Not a public release or archival DOI.",
+  "configuration": {
+    "models": [
+      "CaRT",
+      "CaRT+"
+    ],
+    "basins": [
+      "912101A",
+      "10002",
+      "01022500"
+    ],
+    "intervals": 3652,
+    "m9": 16,
+    "rtol": 0.001,
+    "atol": 0.001,
+    "repetitions": 3,
+    "configurations": 72,
+    "workloads": [
+      "Q",
+      "Q+J"
+    ]
+  },
+  "wall_medians_seconds": {
+    "cpp / CaRT / Q": 0.012455200019758195,
+    "cpp / CaRT / Q+J": 0.035037900030147284,
+    "cpp / CaRT+ / Q": 0.1167332999757491,
+    "cpp / CaRT+ / Q+J": 1.036763499956578,
+    "fortran / CaRT / Q": 0.3002797,
+    "fortran / CaRT / Q+J": 0.4227544,
+    "fortran / CaRT+ / Q": 3.6940084,
+    "fortran / CaRT+ / Q+J": 11.0587626,
+    "julia / CaRT / Q": 0.0346601,
+    "julia / CaRT / Q+J": 0.6453774,
+    "julia / CaRT+ / Q": 0.0801072,
+    "julia / CaRT+ / Q+J": 12.6338722,
+    "matlab / CaRT / Q": 1.3326152,
+    "matlab / CaRT / Q+J": 1.9640201,
+    "matlab / CaRT+ / Q": 23.7266693,
+    "matlab / CaRT+ / Q+J": 77.7951475,
+    "python / CaRT / Q": 0.7747162000159733,
+    "python / CaRT / Q+J": 9.622981900000013,
+    "python / CaRT+ / Q": 4.45351419999497,
+    "python / CaRT+ / Q+J": 347.9557670999784,
+    "r / CaRT / Q": 8.740000000000002,
+    "r / CaRT / Q+J": 12.95,
+    "r / CaRT+ / Q": 185.19,
+    "r / CaRT+ / Q+J": 646.93
+  },
+  "max_relative_Q": 5.455553409839947e-06,
+  "max_relative_J": 1.8865958498151684e-05,
+  "files": {
+    "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/analytic_cascade.jl": {
+      "bytes": 4941,
+      "sha256": "94a11d9f90c553f3cf2230266ce18d97b754447415997702790ef494d82ac2e9"
+    },
+    "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/bench_full_julia.jl": {
+      "bytes": 1524,
+      "sha256": "a53fe9bb63c57ada03e31f54096af99b57cede674250b9d3d554fb9e27d19c8b"
+    },
+    "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/bench_full_r.r": {
+      "bytes": 1782,
+      "sha256": "236791792fd372165ed29bdf653952d87de99440a2102698be8b847c02a6110e"
+    },
+    "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/benchmark_decade_ar.py": {
+      "bytes": 3240,
+      "sha256": "a119e54f72d37bd0cc3e58c1d39a2bfeef74980b20bd950295f483607235d88e"
+    },
+    "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/benchmark_final.py": {
+      "bytes": 7545,
+      "sha256": "11199bd36f297f0d7bf62be631ceaf8b0e4650ccb73802ac00a7e5a479930e7e"
+    },
+    "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/benchmark_full_sparse.py": {
+      "bytes": 7522,
+      "sha256": "a627ee941f48a8c6dd3b36d6c81be50deef8e51ba0b0d2e47984cbc573825f6b"
+    },
+    "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/benchmark_julia_ar.jl": {
+      "bytes": 2965,
+      "sha256": "78f1aa47e12fad5bfed518138f80e001741b3cd72f80901406775ce9970e00e6"
+    },
+    "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/build_fortran_ar.py": {
+      "bytes": 3521,
+      "sha256": "e6205fbb647da34eebf75b28b7ba6029f662b0adef886d85e7f57f1ad0e30a8f"
+    },
+    "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/build_full_fortran_ar.py": {
+      "bytes": 4385,
+      "sha256": "bacd67cf81ef2ab6c873dffc027e4dc32155dec462013486386209879e4fa68c"
+    },
+    "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/build_full_julia_ar.py": {
+      "bytes": 3096,
+      "sha256": "2512627b311f25610086184e8a881650687f0d00e12ee86e6bd33b9af140b14a"
+    },
+    "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/build_julia_ar.py": {
+      "bytes": 5453,
+      "sha256": "5723c1c182f2da662654178520e3be062197f1baa09fa612fbbeebfb4194d1a7"
+    },
+    "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/compare_final_reference.py": {
+      "bytes": 3499,
+      "sha256": "a92ab46b1f1857cdaa94510c1cad3fe3b0cffd466c1e6ef0cc96268650da7dae"
+    },
+    "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/compare_fortran_cpp.py": {
+      "bytes": 2458,
+      "sha256": "a41e6a7c37e8df04d306dd3afd77ad0d4642a6f1675ad00481871e2152d795ee"
+    },
+    "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/compare_full_sparse_ar.py": {
+      "bytes": 1674,
+      "sha256": "8fa90803ae758d3764226ab7566c4a5f334dad9b0539f96771b65434fe377fd5"
+    },
+    "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/compare_julia_cpp.py": {
+      "bytes": 2313,
+      "sha256": "0f816732428d4c956ecb7a341d77bb29f856d1c85da2b9e910dcd04573e95491"
+    },
+    "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/compare_tight_reference.py": {
+      "bytes": 3503,
+      "sha256": "da8b9fd0104268387d9d32f1e1f2041024913a3613e42c6dfccb026bd0d37fbd"
+    },
+    "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/fortran_routing.inc": {
+      "bytes": 5207,
+      "sha256": "c9f0ca3633d5f873c1440657ae457fc83964dc7df24dfbec5f9ab8fecbf0cecb"
+    },
+    "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/fortran_sparse_dual.inc": {
+      "bytes": 2706,
+      "sha256": "44880dcf10da55f05b17ab5b05077f9bca9864f6203b67572ad026c8574166b1"
+    },
+    "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/matlab/bench_full_matlab.m": {
+      "bytes": 2475,
+      "sha256": "1b807c5a774c88875786704811436a84f9994f5cdd68e1f3a857d916d2311449"
+    },
+    "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/matlab/bench_matrix_matlab.m": {
+      "bytes": 2479,
+      "sha256": "4694fd49de5a2b5154185e85b7debecdc9fa703656c10056a5909ab6bc4f84b9"
+    },
+    "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/matlab/cart_matrix_sim.m": {
+      "bytes": 547,
+      "sha256": "00a689e5bc54a602a0a74aefca5307df4b86f6b50af256ddeb04830da6531cf9"
+    },
+    "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/matlab/cart_sparse_sim.m": {
+      "bytes": 16961,
+      "sha256": "412cbbf0885452faf352f188111b8e5dfde9bf6fe0b2ac8cf60c689989fb11c0"
+    },
+    "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/matlab/cart_vector_ar.m": {
+      "bytes": 8903,
+      "sha256": "ad6196431723441fceaf635840546f3bdedada55e4fb3bcd81a691b9e3d90c09"
+    },
+    "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/matlab/cartjet.m": {
+      "bytes": 3212,
+      "sha256": "a961b1549f5ca5ab6531073a3a4cd5577179dc34288c4eebcb0022fd25586a65"
+    },
+    "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/matlab/cartplus_vector_ar.m": {
+      "bytes": 13440,
+      "sha256": "2c643570be4a2b3322f66beb8c506461557354912f41a3c07c5464849a1526d2"
+    },
+    "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/matlab/integrate_vector_ar.m": {
+      "bytes": 4526,
+      "sha256": "31f065130261ccba8c0303cd9d435d94103bc8ac9a6fac6b870e5216282837cb"
+    },
+    "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/matlab/resume_final_table4.m": {
+      "bytes": 1438,
+      "sha256": "ff66ff65054d4fc977231eadc53e21b105cd1f4c93183382e6e773c9fae5f8d2"
+    },
+    "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/matlab/resume_table4.m": {
+      "bytes": 890,
+      "sha256": "0ee6e9ea5f69d57e75fa03e6a3e2cddd9879c38a5598c3c250b479f38ae129d5"
+    },
+    "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/matlab/run_matlab_matrix_first.m": {
+      "bytes": 1144,
+      "sha256": "3e9fc5c9b2e3f8b2b3390937612d923fff591f3b39daa59cbfdadce21ba27acf"
+    },
+    "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/matlab/schedule_final_matlab.m": {
+      "bytes": 2136,
+      "sha256": "08e1c471656f92191c63136d41e5bd65e58a5e1754df8783b892b79b677ba4d3"
+    },
+    "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/matlab/schedule_full_sparse_matlab.m": {
+      "bytes": 1479,
+      "sha256": "fa9ccd9c87b375f8d2b3553ec074d8bfe0eeb1c3bfba50ecca59e9517d2743fe"
+    },
+    "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/matlab/stop_r_for_matlab.ps1": {
+      "bytes": 1537,
+      "sha256": "1a2d93d9c31888835d22c63b4e48b44afd7f2997eb01a4c4dbe78f8a0993bd40"
+    },
+    "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/matlab/test_full_matlab_ar.m": {
+      "bytes": 2532,
+      "sha256": "6be1b5f3f8b88124c7e4b8344b3e991262eaf6ab5df50b358abacbf959518447"
+    },
+    "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/matlab/test_matrix_matlab_ar.m": {
+      "bytes": 2536,
+      "sha256": "17c42173400998df22d122788d219b0e148bec8b02b1b4cc1ebf691bc4f34694"
+    },
+    "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/python_packed_route.py": {
+      "bytes": 2554,
+      "sha256": "9bf8c0239ad0922e82e7e4f862aa55015a68d94c519cf64411859b99bce2f789"
+    },
+    "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/python_sparse_ar.py": {
+      "bytes": 15642,
+      "sha256": "bef74752acf081aead17c52fcba0c8fff7b6d5f06dab7a531230c11e738834b7"
+    },
+    "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/python_vector_route.py": {
+      "bytes": 3023,
+      "sha256": "cb146510ee457b929b4a95304ce91b9937f6fd8d85ff6d02387cb53b5829f26e"
+    },
+    "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/queue_decade.ps1": {
+      "bytes": 1226,
+      "sha256": "536bb02d4468430452491bd258fa97952d4bfe374351822e81063417416b94ec"
+    },
+    "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/queue_final.ps1": {
+      "bytes": 1169,
+      "sha256": "e3eeb14217ef9fbd7fd62ed723715087ad9e59205e97d2b5b72e0c7d2ace8b05"
+    },
+    "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/queue_full_sparse.ps1": {
+      "bytes": 2384,
+      "sha256": "4ddb99ec437ace3af36818e17b414edcb3464215a3a851af1aaf1e12c485da1a"
+    },
+    "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/r_matrix_ar.r": {
+      "bytes": 14184,
+      "sha256": "345c3892873d5b231d1d275c162d53dc6d6f31fd514d2cc14b314d12abd9d3e7"
+    },
+    "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/r_sparse_ar.r": {
+      "bytes": 14956,
+      "sha256": "dc15c1ac473433d439dbf9645d13b372f0ddb9e241143b40c092c9942aeaca1e"
+    },
+    "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/rk2_ar.jl": {
+      "bytes": 4153,
+      "sha256": "ccb0513e028ded072b6542b5197a61e038c1e51c72d6945886472c1df5c9a808"
+    },
+    "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/run_final_table4.cmd": {
+      "bytes": 137,
+      "sha256": "fc0437a1fb1b4703e7705fd72d186586fd022a56447daad7e96dde85d50620cf"
+    },
+    "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/run_table4.cmd": {
+      "bytes": 441,
+      "sha256": "88a4a8616163f52fc89cc5cefacea70150aca25f26b0dcfd751ece4640369032"
+    },
+    "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/smoke_julia_ar.jl": {
+      "bytes": 2045,
+      "sha256": "e7e9a0587c0a0c311fff7eac4ee4fa877139f36b0975a551e28727f5567c57e4"
+    },
+    "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/sparse_jet.jl": {
+      "bytes": 4473,
+      "sha256": "6ad7495e66a3c927844afc246139d720a18e7a92891c66dbc245878a9d842498"
+    },
+    "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/test_analytic_cascade.jl": {
+      "bytes": 2316,
+      "sha256": "9db13394105c2df3f4e61302f5b5a8086272fadecb87addd9b52943a82411290"
+    },
+    "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/test_full_fortran_ar.py": {
+      "bytes": 1380,
+      "sha256": "bb78e094e56bc82040bd4e78c3671a01fa6f28263e9cd53bf088c33d63642493"
+    },
+    "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/test_full_julia_ar.jl": {
+      "bytes": 1818,
+      "sha256": "6b917ac8e6b3e1106a96f77bb0e8619247687960fe391342676129fcd0f9bcc3"
+    },
+    "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/test_full_python_ar.py": {
+      "bytes": 1629,
+      "sha256": "30b01e3a9f0ebb1648ae09e28b8e8b9adfe83c12f8250b4a6e3c5d1fbc811386"
+    },
+    "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/test_full_r_ar.r": {
+      "bytes": 906,
+      "sha256": "7f3f79891971fc4f53917a47c0b12697ab5803002e3ec90223bc934f11023275"
+    },
+    "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/test_primal_ar.py": {
+      "bytes": 3146,
+      "sha256": "48e9351750194e3954d7719ac1da209db2cc7022e01c91b6963ebc7314d7a9cd"
+    },
+    "Native/models/cart/carta_ode.dll": {
+      "bytes": 737447,
+      "sha256": "e694d88d5267774adf500a07c9625fd07f884c94502efad6e49048c4c459bc52"
+    },
+    "Native/models/cart/carta_static_ode.dll": {
+      "bytes": 843833,
+      "sha256": "b769c7820293b512c7ceb664879014bb2402fe2e234fb4a572a55e4fb01aa72e"
+    },
+    "Native/models/CaRTPlus/cartaplus_ode.dll": {
+      "bytes": 896395,
+      "sha256": "c1f9e2879259032a30ac270cdb24d150a6f8ad5869b8c60d1d5a507c4a3fb419"
+    },
+    "Native/models/CaRTPlus/cartaplus_static_ode.dll": {
+      "bytes": 1110151,
+      "sha256": "ffda70e115cd11314a1825c65dc2930da2f658aeee62748d9d50d42019b94f64"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_AU_912101A_reference_nominal_1e-06.input.cpp": {
+      "bytes": 321424,
+      "sha256": "8ece5cd302da3f70ea19b2333cb6b9f23dca6bf812d9bea55bbdaf9a20788bd4"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_AU_912101A_reference_nominal_1e-06.input.cpp.q": {
+      "bytes": 29264,
+      "sha256": "190cc2865f83ef4090a07d9dc3b8f6595b9653d76757729c8318836b0280b460"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_AU_912101A_reference_nominal_1e-06.input.dop853_tight_ref": {
+      "bytes": 321376,
+      "sha256": "13f282a3ae41bbbaf6724257c254091df6f6b3cd44814d7f7862d977d380ba98"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_AU_912101A_reference_nominal_1e-06.input.fortran": {
+      "bytes": 321424,
+      "sha256": "635fa474521a7347ad11e3800a40d4d18c7dc830487332dffcf263b826b4d13c"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_AU_912101A_reference_nominal_1e-06.input.fortran.q": {
+      "bytes": 29264,
+      "sha256": "4fecd849fc19d6f200c97fbfb09a54ebecbb554289e1164e09783874a0a69b93"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_AU_912101A_reference_nominal_1e-06.input.fortran_fixture": {
+      "bytes": 117200,
+      "sha256": "9a5ebe55571bedb9c47348b15fdbc9c0a09dc2b12a4b55b9b3d2cf6509d711ed"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_AU_912101A_reference_nominal_1e-06.input.julia": {
+      "bytes": 321424,
+      "sha256": "531559d207d598019ddd7b50eeb46479bc886cc35906b941822117cba5ca2173"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_AU_912101A_reference_nominal_1e-06.input.julia.q": {
+      "bytes": 29264,
+      "sha256": "bd73416dcbd6804823c5327597ec0cc569e92f7fe58486861010982dd40e4ed4"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_AU_912101A_reference_nominal_1e-06.input.matlab": {
+      "bytes": 321424,
+      "sha256": "6a114574ba6c29aa555f9c7cb16b140c784784a3e4887b52e7e75da8d7297d22"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_AU_912101A_reference_nominal_1e-06.input.matlab.q": {
+      "bytes": 29264,
+      "sha256": "53b13773ddde44b9bf1e5c4eef997ed2fc5a5b0d7d4fbd03f17758427c283d4d"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_AU_912101A_reference_nominal_1e-06.input.matlab.q.repeat1": {
+      "bytes": 29232,
+      "sha256": "4405e3448eaf996a759e3a603eb29fa0d006a3ddcf5815667cb46b4496539438"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_AU_912101A_reference_nominal_1e-06.input.matlab.q.repeat2": {
+      "bytes": 29232,
+      "sha256": "72bdd534b6df2cbb4f134ef33ed789885e1bf2a6b5f04f6e1c074d3ea37d621b"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_AU_912101A_reference_nominal_1e-06.input.matlab.q.repeat3": {
+      "bytes": 29232,
+      "sha256": "3297e52a188c56b73f8a23b3d9719b55bbaebecdc3bbeb290f4c4cf93ec6328b"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_AU_912101A_reference_nominal_1e-06.input.matlab.repeat1": {
+      "bytes": 321392,
+      "sha256": "02430dfdc4dc0dd7f23abec6c35f23a6b24bed4d7ff4a99a412fadeed0e854b3"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_AU_912101A_reference_nominal_1e-06.input.matlab.repeat2": {
+      "bytes": 321392,
+      "sha256": "ff1fb558b9ca60a0da875f2086b7dc69d711fdfce78f313c4f3c3458bb410acb"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_AU_912101A_reference_nominal_1e-06.input.matlab.repeat3": {
+      "bytes": 321392,
+      "sha256": "7c7d488a337c1e0e1dc75b2181fccc222c80a6867a87719491c7e622102c11c4"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_AU_912101A_reference_nominal_1e-06.input.python": {
+      "bytes": 321424,
+      "sha256": "8b4f4385d934943709348095103ef35319592d3005ef636420268e1c1ecedc27"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_AU_912101A_reference_nominal_1e-06.input.python.q": {
+      "bytes": 29264,
+      "sha256": "40be96ed86193b5fe3bafcc8e4cdb0804f2d81504d0e9a267ac6a50f79b12969"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_AU_912101A_reference_nominal_1e-06.input.python.q.tmp.repeat1": {
+      "bytes": 29232,
+      "sha256": "62ab3081b11ddcd4fd8fc337e848be3d85add77c4a3d2e642275331d0ab0e96f"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_AU_912101A_reference_nominal_1e-06.input.python.q.tmp.repeat2": {
+      "bytes": 29232,
+      "sha256": "cee38f4f5f75d03cfd23156ef6d87b0b6ee9f47471676a486b2c799a2e3da3ff"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_AU_912101A_reference_nominal_1e-06.input.python.q.tmp.repeat3": {
+      "bytes": 29232,
+      "sha256": "bd741ef016e52e3efee3557e92ab8141f97eca1941f5083dadb0afdbcc3fb509"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_AU_912101A_reference_nominal_1e-06.input.python.tmp.repeat1": {
+      "bytes": 321392,
+      "sha256": "d9c073cd33b0bbe7cf09099eff046232943daf8a9ea4d60f8ea9ef36517f880a"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_AU_912101A_reference_nominal_1e-06.input.python.tmp.repeat2": {
+      "bytes": 321392,
+      "sha256": "70e9660eb994365efadf3bb792954ad23bcee83269b97c99744e86ae9629da2b"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_AU_912101A_reference_nominal_1e-06.input.python.tmp.repeat3": {
+      "bytes": 321392,
+      "sha256": "653508e16a71b8b9a963eddd5911f32f57e5d66dab9f7fb8af4e2f9ed3c8299f"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_AU_912101A_reference_nominal_1e-06.input.r": {
+      "bytes": 321424,
+      "sha256": "3a7d5bec8c9ad9fab512c895de4a5b67e09c4e415db5b6ebf58da7e66f3ebad6"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_AU_912101A_reference_nominal_1e-06.input.r.q": {
+      "bytes": 29264,
+      "sha256": "0908b76bcfe3ec58ff1d38eb857f504f52e2830b21df8a92d858d51bc1013434"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_AU_912101A_reference_nominal_1e-06.input.r.q.tmp.repeat1": {
+      "bytes": 29232,
+      "sha256": "8daec41dc8ec2b6b62d773c9f8bada99a86d80bddb0256b0d362369ebe7dc0c3"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_AU_912101A_reference_nominal_1e-06.input.r.q.tmp.repeat2": {
+      "bytes": 29232,
+      "sha256": "d4bc8f0a88c053f49a10f7314cc3aeb592f9e455001f66a96189b057cac1c456"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_AU_912101A_reference_nominal_1e-06.input.r.q.tmp.repeat3": {
+      "bytes": 29232,
+      "sha256": "6224a71d9abcdd6dcc94349f9ed9d82851cb66e643682bf3581d0e827aca0ed0"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_AU_912101A_reference_nominal_1e-06.input.r.tmp.repeat1": {
+      "bytes": 321392,
+      "sha256": "62199a2c649b5b18e067f58b42aaca3327b2094ba593025c231b3e527f435a72"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_AU_912101A_reference_nominal_1e-06.input.r.tmp.repeat2": {
+      "bytes": 321392,
+      "sha256": "9cac395dbafb50cbac381112ebc9600fe86ebd3fbe4d2995d8d4dcafbb7f1b12"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_AU_912101A_reference_nominal_1e-06.input.r.tmp.repeat3": {
+      "bytes": 321392,
+      "sha256": "5e10c5a1172511b5959c83d71d2b3980abf1af1ed637fa86664b81556972eeee"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_GB_10002_reference_nominal_1e-06.input.cpp": {
+      "bytes": 321424,
+      "sha256": "042d85cde420e29ef7a68682ac45bc8d77045519caa51091c966200bb87e0ef1"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_GB_10002_reference_nominal_1e-06.input.cpp.q": {
+      "bytes": 29264,
+      "sha256": "6287485f875065721844e91e0c5f154709c85e3ef8f3a0c850065384b3da348e"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_GB_10002_reference_nominal_1e-06.input.dop853_tight_ref": {
+      "bytes": 321376,
+      "sha256": "5df825a1bc88f5b83542d8d8be15119ed907e9f115461c791cc43b7198d130f4"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_GB_10002_reference_nominal_1e-06.input.fortran": {
+      "bytes": 321424,
+      "sha256": "dae195df12bf9249b598e0479649e605775e9eb93d063ee941d20264732e9b4f"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_GB_10002_reference_nominal_1e-06.input.fortran.q": {
+      "bytes": 29264,
+      "sha256": "8d95d90234ae2a220766f1793e77407c45cef7dc2d9fe300bdf15effaf6fbefc"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_GB_10002_reference_nominal_1e-06.input.fortran_fixture": {
+      "bytes": 117200,
+      "sha256": "7062f6f3dc86d8621fe9c19be6d0465b338938b9ddbcb46874a0bdd95e762515"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_GB_10002_reference_nominal_1e-06.input.julia": {
+      "bytes": 321424,
+      "sha256": "e8af05147d3618f0dc4c2ad6767912904c88d24c5669185f2e8bf813a9233632"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_GB_10002_reference_nominal_1e-06.input.julia.q": {
+      "bytes": 29264,
+      "sha256": "7d172629d479e5e8ad5a9379826a6b55f0a72a915f18ff5a6c9c3bfcdf27c657"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_GB_10002_reference_nominal_1e-06.input.matlab": {
+      "bytes": 321424,
+      "sha256": "2daa011cd55a5d20cbc14b06d7647c2c796345ad657a5410de1d7a97f5c68658"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_GB_10002_reference_nominal_1e-06.input.matlab.q": {
+      "bytes": 29264,
+      "sha256": "aee93de596580cb2963eb98a00664518984b5bb2ee1101fc26a647e802e93bc5"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_GB_10002_reference_nominal_1e-06.input.matlab.q.repeat1": {
+      "bytes": 29232,
+      "sha256": "efd04c5a94bfd1ac509a7f13fc890f14d0523911395ed5f7a11e1c228b402d8c"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_GB_10002_reference_nominal_1e-06.input.matlab.q.repeat2": {
+      "bytes": 29232,
+      "sha256": "8bbbdeb9d22a3bae050497d6143afcaadf4eb0e4b12056e6567e6a91f6011816"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_GB_10002_reference_nominal_1e-06.input.matlab.q.repeat3": {
+      "bytes": 29232,
+      "sha256": "a14711b42d2d728b84a5a373f8a34359da653a6207efa1546506612882892e9f"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_GB_10002_reference_nominal_1e-06.input.matlab.repeat1": {
+      "bytes": 321392,
+      "sha256": "75c3f77d090a3497cf880185de64d02bcb3abbd7727209d563c76f7d72e439a0"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_GB_10002_reference_nominal_1e-06.input.matlab.repeat2": {
+      "bytes": 321392,
+      "sha256": "e1707e53e9720d1984146997fd98427b45eb2a39d4a582ae826c5d207eeba09a"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_GB_10002_reference_nominal_1e-06.input.matlab.repeat3": {
+      "bytes": 321392,
+      "sha256": "5bd35aa4cb37c2b942c94391cbecfd5a61c1cd44fe3818ebfaa8945fcaaafe19"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_GB_10002_reference_nominal_1e-06.input.python": {
+      "bytes": 321424,
+      "sha256": "f6cae575f529bb3812afd9cbd60b965df482ed572b10aee20cc2c0aaa8d7e70d"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_GB_10002_reference_nominal_1e-06.input.python.q": {
+      "bytes": 29264,
+      "sha256": "c2cdf764992636d707f8029b371c063e844599af9c6d172617fcf0ceec36d67e"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_GB_10002_reference_nominal_1e-06.input.python.q.tmp.repeat1": {
+      "bytes": 29232,
+      "sha256": "5ad726ae192ec0965a6a78ddfc798d062faf8576c3eae1897c2d9d7cba53363e"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_GB_10002_reference_nominal_1e-06.input.python.q.tmp.repeat2": {
+      "bytes": 29232,
+      "sha256": "31f010ea72f8dbd2fc5aaaf62186db1ea9eacef186acf246269e8136eaaaf3f9"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_GB_10002_reference_nominal_1e-06.input.python.q.tmp.repeat3": {
+      "bytes": 29232,
+      "sha256": "b6a3233fdda401b4172be0adec8643b765da4da01059000fea5f394723149d35"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_GB_10002_reference_nominal_1e-06.input.python.tmp.repeat1": {
+      "bytes": 321392,
+      "sha256": "f80966a0edfabe535ec88b0d777d241e62a3b816a6fb9788b6fa1b2cc0a77252"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_GB_10002_reference_nominal_1e-06.input.python.tmp.repeat2": {
+      "bytes": 321392,
+      "sha256": "00d51ea86e6a6a8d598b4435dd7e1ac18f9b8e1ea4196f572f728a79b3b9abc7"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_GB_10002_reference_nominal_1e-06.input.python.tmp.repeat3": {
+      "bytes": 321392,
+      "sha256": "dbcba5e1aa8ceba4ffa1f190b80864861cc63a0d3d929f1e321552c816fbf14d"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_GB_10002_reference_nominal_1e-06.input.r": {
+      "bytes": 321424,
+      "sha256": "3b3ad0cc03bde504c20edd52ac311ab510cc167a151a1b3f0b13cb7ed403ea3c"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_GB_10002_reference_nominal_1e-06.input.r.q": {
+      "bytes": 29264,
+      "sha256": "399916333769d535f764a6e5329423f143cc73cfd37d12a296150a1550141e83"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_GB_10002_reference_nominal_1e-06.input.r.q.tmp.repeat1": {
+      "bytes": 29232,
+      "sha256": "f37035a83d6ed873ba5b243beda33dc50133e90d87814350b8b4a6d3742445b4"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_GB_10002_reference_nominal_1e-06.input.r.q.tmp.repeat2": {
+      "bytes": 29232,
+      "sha256": "5e1ac00fb0ddf4010c48fa5ed99a63c258f4dc88fe1ddcc6fce43d292a527352"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_GB_10002_reference_nominal_1e-06.input.r.q.tmp.repeat3": {
+      "bytes": 29232,
+      "sha256": "ff441ccdc4b0b6db10864dde9132530f8061c0037ff72b2b7714785fe5d1b03f"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_GB_10002_reference_nominal_1e-06.input.r.tmp.repeat1": {
+      "bytes": 321392,
+      "sha256": "935e993432210160aed171fa3756236dde911e7b382df16248ab988620b633c6"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_GB_10002_reference_nominal_1e-06.input.r.tmp.repeat2": {
+      "bytes": 321392,
+      "sha256": "1f172991746e20ede9f8a96267d0e0a422cea3c07834d0bc826eca0619d3ed00"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_GB_10002_reference_nominal_1e-06.input.r.tmp.repeat3": {
+      "bytes": 321392,
+      "sha256": "b14e86ef548926911873c682cd0ec174c1ffd96cbd0996951cbea6af288b2287"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_US_01022500_reference_nominal_1e-06.input.cpp": {
+      "bytes": 321424,
+      "sha256": "5e7cfa02bbf573159074a9b92a14b60bb04e7aec74d53a3f03a66fb872b88cbc"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_US_01022500_reference_nominal_1e-06.input.cpp.q": {
+      "bytes": 29264,
+      "sha256": "8160a5ab93dbf2b96310066d20b15d0a9c44d26b0e02a42bce4c41f6f60e8aad"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_US_01022500_reference_nominal_1e-06.input.dop853_tight_ref": {
+      "bytes": 321376,
+      "sha256": "f474cea7599eaeffe85d0c409745f7ecbb328d779d8997d41ffca1f938e22548"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_US_01022500_reference_nominal_1e-06.input.fortran": {
+      "bytes": 321424,
+      "sha256": "58ceb7694022b5dcd4d517db606e1a9b4409a5697ee1f1df98bd04bec6bd1763"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_US_01022500_reference_nominal_1e-06.input.fortran.q": {
+      "bytes": 29264,
+      "sha256": "7585bfe891dadfc5667ae0677f9792e2dc163ba3a88bc1c853f7af6aad913c1f"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_US_01022500_reference_nominal_1e-06.input.fortran_fixture": {
+      "bytes": 117200,
+      "sha256": "823077db986304e246e6791d0b55053f47195dec16fb919031d3850d53d7ea50"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_US_01022500_reference_nominal_1e-06.input.julia": {
+      "bytes": 321424,
+      "sha256": "e7ca93c2b443a24de76d0731a59de18ecb0be90520db7ca675183ea9b1c99fdd"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_US_01022500_reference_nominal_1e-06.input.julia.q": {
+      "bytes": 29264,
+      "sha256": "5bf887ec47157ad2640ed943aa8d7dbb55a4d1c83e65a912573b5d0fd38d9dcb"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_US_01022500_reference_nominal_1e-06.input.matlab": {
+      "bytes": 321424,
+      "sha256": "ddd727b2274f86bc7c1cd86518a7b0021e266e39fe9d4868ae02981e2531a522"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_US_01022500_reference_nominal_1e-06.input.matlab.q": {
+      "bytes": 29264,
+      "sha256": "2cee5876f76b07117f1e3439fb27b32732530353784bf2ec705274eee368dc25"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_US_01022500_reference_nominal_1e-06.input.matlab.q.repeat1": {
+      "bytes": 29232,
+      "sha256": "7330efcdd0cf43da0d3c97bffbd1963539e8c9d45d0bf9e5639c5e66db5956a9"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_US_01022500_reference_nominal_1e-06.input.matlab.q.repeat2": {
+      "bytes": 29232,
+      "sha256": "ff8417656fb9c4b065bb96c064e5daff455873fc526fb837252ce01de8376094"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_US_01022500_reference_nominal_1e-06.input.matlab.q.repeat3": {
+      "bytes": 29232,
+      "sha256": "c78889831a509046df5479411f9861b37f81659816c8af7bf312f40685bc9026"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_US_01022500_reference_nominal_1e-06.input.matlab.repeat1": {
+      "bytes": 321392,
+      "sha256": "c46e7ed9140d92a0f48c92a95a2bdf0984c10c869b9519dd9fac79ac6637713c"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_US_01022500_reference_nominal_1e-06.input.matlab.repeat2": {
+      "bytes": 321392,
+      "sha256": "dae4f278cef2fa5d4d75d0e218b00819333ef56bd037800e695e7043139df531"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_US_01022500_reference_nominal_1e-06.input.matlab.repeat3": {
+      "bytes": 321392,
+      "sha256": "30aeaf6cfea3152f9cc641abdd013dbaa884a93b8d8db9fbf9dd1f58e64147aa"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_US_01022500_reference_nominal_1e-06.input.python": {
+      "bytes": 321424,
+      "sha256": "3dfd4d7e4304a8363fab655c4cb51e518f3677509b9b7f1f184f42f761ff2aa9"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_US_01022500_reference_nominal_1e-06.input.python.q": {
+      "bytes": 29264,
+      "sha256": "91cc921342e9ae0ba0cdb561d7ed490c954f2d47b89b4414a4b50a00a15ae6da"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_US_01022500_reference_nominal_1e-06.input.python.q.tmp.repeat1": {
+      "bytes": 29232,
+      "sha256": "dc03b1268fd94ae30ac2c9655f1071aaf2ce6a8235bbfecda74308375898312d"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_US_01022500_reference_nominal_1e-06.input.python.q.tmp.repeat2": {
+      "bytes": 29232,
+      "sha256": "84e783d628d0d804e4b44f37aedddb899796049af74f5d501d427602e5534ebc"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_US_01022500_reference_nominal_1e-06.input.python.q.tmp.repeat3": {
+      "bytes": 29232,
+      "sha256": "4a3c91d67ea0abb7acfe7bcdde75bcbc57c11e88f35946d8450ade33d1d31000"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_US_01022500_reference_nominal_1e-06.input.python.tmp.repeat1": {
+      "bytes": 321392,
+      "sha256": "78a4a31a6c72c26b9322389e2ac79d2aa83a2140fcb55632afb3117831455ffb"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_US_01022500_reference_nominal_1e-06.input.python.tmp.repeat2": {
+      "bytes": 321392,
+      "sha256": "2efdb1db72dfac92d40653201efa2a4c694673dcff3efe97e6ba1376b61e381c"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_US_01022500_reference_nominal_1e-06.input.python.tmp.repeat3": {
+      "bytes": 321392,
+      "sha256": "0378619a2acb0d7e9e833a84cdf71f0c7c81d310e52ec28062f19162ebfe782f"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_US_01022500_reference_nominal_1e-06.input.r": {
+      "bytes": 321424,
+      "sha256": "dd5fc20daeb8a2479e30db2a5d33f3cb45652d0571a2ec6fdf2d5026f6c69f00"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_US_01022500_reference_nominal_1e-06.input.r.q": {
+      "bytes": 29264,
+      "sha256": "6a3bca34c8bad147a1466e3060d542ab86dc97814d4b7619ee07e93980ffd730"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_US_01022500_reference_nominal_1e-06.input.r.q.tmp.repeat1": {
+      "bytes": 29232,
+      "sha256": "a4544254cecbe800baa296d888666c93b455fc33082a0dff1346af10754475f3"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_US_01022500_reference_nominal_1e-06.input.r.q.tmp.repeat2": {
+      "bytes": 29232,
+      "sha256": "3d7aa5b737d6edc59608047672892fecc36baad0739f167b24ec95c8e610ae0f"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_US_01022500_reference_nominal_1e-06.input.r.q.tmp.repeat3": {
+      "bytes": 29232,
+      "sha256": "e2cadb444342be168e50402a1582edfabfb068cd414769261f33375f4e577e3f"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_US_01022500_reference_nominal_1e-06.input.r.tmp.repeat1": {
+      "bytes": 321392,
+      "sha256": "64ecf2825bd72300178cb85993ce1d736ba122367adefd8a4161720e04d43ccd"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_US_01022500_reference_nominal_1e-06.input.r.tmp.repeat2": {
+      "bytes": 321392,
+      "sha256": "4d4e20b4a1ed17f1707fbe08aeaf2c670f3aa99ad13189dc2a8d39c1343cc8a6"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRT_CAMELS_US_01022500_reference_nominal_1e-06.input.r.tmp.repeat3": {
+      "bytes": 321392,
+      "sha256": "e49d842573b063536724640f6f0ce88671df70b023d105bf70a1a4684019ddb6"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_AU_912101A_reference_nominal_1e-06.input.cpp": {
+      "bytes": 1256336,
+      "sha256": "9316bb34caadd88af64ed74964af888e98776317feb91541d0aef756bd37160f"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_AU_912101A_reference_nominal_1e-06.input.cpp.q": {
+      "bytes": 29264,
+      "sha256": "1664bb80f615da2284e58f0b1e7d7e8a72106c15f8b8a128126faea31830d028"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_AU_912101A_reference_nominal_1e-06.input.dop853_tight_ref": {
+      "bytes": 1256288,
+      "sha256": "1bed7b84bdc33f4f8968e1cce9bda41238127113033430f35d356661d298d4c2"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_AU_912101A_reference_nominal_1e-06.input.fortran": {
+      "bytes": 1256336,
+      "sha256": "94d96bd79fc6aa909ea10654b6e2c456170c851cb4c36d4e6526bb6b2ddf7efd"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_AU_912101A_reference_nominal_1e-06.input.fortran.q": {
+      "bytes": 29264,
+      "sha256": "7f106fe144aacc306ca2448e96bf62e96b44d655f107fc3a98b8e0810681f034"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_AU_912101A_reference_nominal_1e-06.input.fortran_fixture": {
+      "bytes": 117840,
+      "sha256": "e10e931c98145713df84de805792d4dd50fbb24cd097c3a2288676f2ae2d86d7"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_AU_912101A_reference_nominal_1e-06.input.julia": {
+      "bytes": 1256336,
+      "sha256": "5f3f4b29563fd269299f14afb40e8e796585ea34114ce8b87a42bd7b11cf0b26"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_AU_912101A_reference_nominal_1e-06.input.julia.q": {
+      "bytes": 29264,
+      "sha256": "11552d9f90a39a15886b26642b649d60e531e51a8d98add2f429f54d878dbaf3"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_AU_912101A_reference_nominal_1e-06.input.matlab": {
+      "bytes": 1256336,
+      "sha256": "182c6a2c92b177678e95a056ac184270f290495ba98c7726647dbcb9b650545d"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_AU_912101A_reference_nominal_1e-06.input.matlab.q": {
+      "bytes": 29264,
+      "sha256": "9f10f506af37aaa64ca162c6a6911e801ff1233328c821b149c5d5582565c78a"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_AU_912101A_reference_nominal_1e-06.input.matlab.q.repeat1": {
+      "bytes": 29232,
+      "sha256": "c9856437313feb470f7dde8402a47bdae823b9fab67da799ea98759dbfdcde7d"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_AU_912101A_reference_nominal_1e-06.input.matlab.q.repeat2": {
+      "bytes": 29232,
+      "sha256": "149e69c5bf0b5c02eea80f92b876daae8300afc83e1680e31d7a294d373d222c"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_AU_912101A_reference_nominal_1e-06.input.matlab.q.repeat3": {
+      "bytes": 29232,
+      "sha256": "05d76446fea131eb0427d947126ae12d52866f64626dc8cc1a8cbce5cc27e8d2"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_AU_912101A_reference_nominal_1e-06.input.matlab.repeat1": {
+      "bytes": 1256304,
+      "sha256": "e857be1684f520f3969f3fe2f9416380850fcf2e83509469d2841fc1531a2822"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_AU_912101A_reference_nominal_1e-06.input.matlab.repeat2": {
+      "bytes": 1256304,
+      "sha256": "772ac7193a2e069f7b88af8372cd1069909b17869b4fc0e9797a932680f5dd88"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_AU_912101A_reference_nominal_1e-06.input.matlab.repeat3": {
+      "bytes": 1256304,
+      "sha256": "2bb6dfa426618a83bbe6051ff67c9d7c85a3d74e34addf14eee8317dc39c6e9b"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_AU_912101A_reference_nominal_1e-06.input.python": {
+      "bytes": 1256336,
+      "sha256": "6f07f1a05b97ebe512016ed3260de33b5fdca6d99d79c722bd8b66648ac20cff"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_AU_912101A_reference_nominal_1e-06.input.python.q": {
+      "bytes": 29264,
+      "sha256": "508d2223120f411478c8e47885079720b893a83c06ebda81f876b2c3f76d6a9d"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_AU_912101A_reference_nominal_1e-06.input.python.q.tmp.repeat1": {
+      "bytes": 29232,
+      "sha256": "d39df4e0d83bd82435594c0d1217c2d3fe90e07844d5b4618d446553d6b43f7f"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_AU_912101A_reference_nominal_1e-06.input.python.q.tmp.repeat2": {
+      "bytes": 29232,
+      "sha256": "f70a4eb7c39a395ac6fa45654325efb8255e328323b32eef2520892f05cc4199"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_AU_912101A_reference_nominal_1e-06.input.python.q.tmp.repeat3": {
+      "bytes": 29232,
+      "sha256": "bc5978f619f17c2d9330d60552d548efb11fb736898b259c8515e5c3435fba2c"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_AU_912101A_reference_nominal_1e-06.input.python.tmp.repeat1": {
+      "bytes": 1256304,
+      "sha256": "2638a96f802915f166ded48458d6cab35033351d6bb8eb6ef1a4ee63f6da18f9"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_AU_912101A_reference_nominal_1e-06.input.python.tmp.repeat2": {
+      "bytes": 1256304,
+      "sha256": "b3223cd2fe9493dd0996f19d16b8f8fff59c855396ea1ec2b60bc0e01e71cfe8"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_AU_912101A_reference_nominal_1e-06.input.python.tmp.repeat3": {
+      "bytes": 1256304,
+      "sha256": "bcca3241846a44c97cae9c1d78cdc705808bdfe26f3c06f143d4fd255b74cdd1"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_AU_912101A_reference_nominal_1e-06.input.r": {
+      "bytes": 1256336,
+      "sha256": "66da85387c80c47ae3b8e51dec2104580860babfd1ca38c80cae66749d277e4a"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_AU_912101A_reference_nominal_1e-06.input.r.q": {
+      "bytes": 29264,
+      "sha256": "645c12700c73e31ea5ee84ccff13509296cb5f6b06d08232506741d08b132b5d"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_AU_912101A_reference_nominal_1e-06.input.r.q.tmp.repeat1": {
+      "bytes": 29232,
+      "sha256": "615f7618f44b58e8ba5dd77c6ac3613b7c3b15fc415747ee41b25891ea75d5ac"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_AU_912101A_reference_nominal_1e-06.input.r.q.tmp.repeat2": {
+      "bytes": 29232,
+      "sha256": "2272640d001a0be192103f5f8412c8bc7e3f02a41027a8f301bd051a0546cde3"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_AU_912101A_reference_nominal_1e-06.input.r.q.tmp.repeat3": {
+      "bytes": 29232,
+      "sha256": "ed0acd9ef119ab844d7cec27743b925ad64acd184611399ed30bbf828521673d"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_AU_912101A_reference_nominal_1e-06.input.r.tmp.repeat1": {
+      "bytes": 1256304,
+      "sha256": "e54195d6a1870406acc11a27544f6a0aa5b17ecdee7d82106cf7404bad1ce978"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_AU_912101A_reference_nominal_1e-06.input.r.tmp.repeat2": {
+      "bytes": 1256304,
+      "sha256": "e7ad7c6fd1e4513f1d509101d27b109396138bd4194ca55ba35f7ea1a5d6ad0a"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_AU_912101A_reference_nominal_1e-06.input.r.tmp.repeat3": {
+      "bytes": 1256304,
+      "sha256": "4e3ca9654cfb8b6b6abea250c228ec5f69cd8cfedac365f153eb3206fafb5fee"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_GB_10002_reference_nominal_1e-06.input.cpp": {
+      "bytes": 1256336,
+      "sha256": "2a658c8b94605f6511793a26f106309acc1fc89bf36a48a61f307fbe02deff97"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_GB_10002_reference_nominal_1e-06.input.cpp.q": {
+      "bytes": 29264,
+      "sha256": "58bb53d6b9ed57c9b606f3621ccd7b0c507714ee68e38e785a0ffd91817b9872"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_GB_10002_reference_nominal_1e-06.input.dop853_tight_ref": {
+      "bytes": 1256288,
+      "sha256": "0a51ff66324505b2597941849387a53ed896a47ca490d46238d37b12c1b5d629"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_GB_10002_reference_nominal_1e-06.input.fortran": {
+      "bytes": 1256336,
+      "sha256": "1e8d04d326cfa410a3d62025d486163ad9f9f932bcf718bcbde5919738851f52"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_GB_10002_reference_nominal_1e-06.input.fortran.q": {
+      "bytes": 29264,
+      "sha256": "13c07477d7a2a731b1dd66a52ad761a2e97f354b09397f79cb08d9978f1af2a1"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_GB_10002_reference_nominal_1e-06.input.fortran_fixture": {
+      "bytes": 117840,
+      "sha256": "33cdf3876d1f8efc09ef24a85d7108a71dde5cc95d3edb9f6df94a5f9fc16586"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_GB_10002_reference_nominal_1e-06.input.julia": {
+      "bytes": 1256336,
+      "sha256": "e159d1a4979a193e2339631c60175b821bb31074253087b7a2b1aff7ec6bc16a"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_GB_10002_reference_nominal_1e-06.input.julia.q": {
+      "bytes": 29264,
+      "sha256": "905fc848b91dd00226023b461f91001d5aec6a4181f8fc3ab0ec5cceab57afc9"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_GB_10002_reference_nominal_1e-06.input.matlab": {
+      "bytes": 1256336,
+      "sha256": "1ccc74e0f1683721adcbe1c0deda5ddfa91266f4f1398c5f6843887cd8f4be7f"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_GB_10002_reference_nominal_1e-06.input.matlab.q": {
+      "bytes": 29264,
+      "sha256": "622aa5748519f7ddb8bea6988a849611f0e97804bd9bc86c94bfe672242aac0b"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_GB_10002_reference_nominal_1e-06.input.matlab.q.repeat1": {
+      "bytes": 29232,
+      "sha256": "3f94d26fe681ce0daef7f55041b4eef40e61fd4c0c09d10d5dff9ab560301d7a"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_GB_10002_reference_nominal_1e-06.input.matlab.q.repeat2": {
+      "bytes": 29232,
+      "sha256": "11e0b2dedfbbca554dc6df36d9fec709b23f0d35d45627adf445990f76ebd13b"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_GB_10002_reference_nominal_1e-06.input.matlab.q.repeat3": {
+      "bytes": 29232,
+      "sha256": "45c8dff679de1ed6640f02d561202ce96e178796769366b1447e1a64de384763"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_GB_10002_reference_nominal_1e-06.input.matlab.repeat1": {
+      "bytes": 1256304,
+      "sha256": "2597fcdfb8e2d3e6613c5b53be2b10a2cf0ba0a42e3bd9d2041dbfa25eab98cc"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_GB_10002_reference_nominal_1e-06.input.matlab.repeat2": {
+      "bytes": 1256304,
+      "sha256": "4ce487c61fcd87dde1cf874cf76b571c1c3928bed4c6211522a67aad0ecc920e"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_GB_10002_reference_nominal_1e-06.input.matlab.repeat3": {
+      "bytes": 1256304,
+      "sha256": "505485ce2778a3a570d465d500bb2e7aad345276bc1fd2927974c4406f94cae6"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_GB_10002_reference_nominal_1e-06.input.python": {
+      "bytes": 1256336,
+      "sha256": "adaeedc3cb182cbce4f2916d5bbece3918599a7245378956417a8a498708b1b7"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_GB_10002_reference_nominal_1e-06.input.python.q": {
+      "bytes": 29264,
+      "sha256": "3be353ddf00a004bc743cf79b73e35190a950ba9d22d0d267fa820a3d4adf62b"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_GB_10002_reference_nominal_1e-06.input.python.q.tmp.repeat1": {
+      "bytes": 29232,
+      "sha256": "6ca51cdf37535f1073c5d9aa284dc8aee365704eaed0a12436cc1a3f2ee40e02"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_GB_10002_reference_nominal_1e-06.input.python.q.tmp.repeat2": {
+      "bytes": 29232,
+      "sha256": "e44caa78bd4c156d9d544e9671aae25242ac206b770a7f274f57c4774f0d1678"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_GB_10002_reference_nominal_1e-06.input.python.q.tmp.repeat3": {
+      "bytes": 29232,
+      "sha256": "2b3491b44a7bb0bdfde8a1bb63d44e9f2014cb1090f7f29d7b7b60a3543c4abe"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_GB_10002_reference_nominal_1e-06.input.python.tmp.repeat1": {
+      "bytes": 1256304,
+      "sha256": "ae574cad6e91698e612575fe3d1e9b9b76b8d99851c8cb7c824f385e256aa351"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_GB_10002_reference_nominal_1e-06.input.python.tmp.repeat2": {
+      "bytes": 1256304,
+      "sha256": "9a1307aca2cb8d286e7c9ceb0ce3c1ad9a450306b500d51fefd94cbeed8a4617"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_GB_10002_reference_nominal_1e-06.input.python.tmp.repeat3": {
+      "bytes": 1256304,
+      "sha256": "c8db7f925e5ffe04d89d0f5300ceaddf0cc9ea8d66635833d66992c2c8467e86"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_GB_10002_reference_nominal_1e-06.input.r": {
+      "bytes": 1256336,
+      "sha256": "484b1889e8c39ad5463165c8c8beb5596a336b9eeb51f0ecdb5b6cf408ef9f73"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_GB_10002_reference_nominal_1e-06.input.r.q": {
+      "bytes": 29264,
+      "sha256": "dfbbca3963e3c39580c614651332916340701298d2154d568d73b2845dd5fb90"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_GB_10002_reference_nominal_1e-06.input.r.q.tmp.repeat1": {
+      "bytes": 29232,
+      "sha256": "56003aaf4b6cd4a04215c8aa63e2959f512d8f4265c834bc587c7301964239ba"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_GB_10002_reference_nominal_1e-06.input.r.q.tmp.repeat2": {
+      "bytes": 29232,
+      "sha256": "d94423d2a5f715c4c6a77621c3dbe8dd235827d7158a77d6ec98a7d3d206a45c"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_GB_10002_reference_nominal_1e-06.input.r.q.tmp.repeat3": {
+      "bytes": 29232,
+      "sha256": "abbcd7a947423341cc33a93faacf0587978ed24603b1cfe41ea3e7a28096c3b0"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_GB_10002_reference_nominal_1e-06.input.r.tmp.repeat1": {
+      "bytes": 1256304,
+      "sha256": "55ce61301298f6593dcee9509673fd3f0d9c25bf9565ee7634daf58849e03f83"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_GB_10002_reference_nominal_1e-06.input.r.tmp.repeat2": {
+      "bytes": 1256304,
+      "sha256": "76205bd9f069edf1cbef2325a3642cbb1237c39d954d72507f05340af834354c"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_GB_10002_reference_nominal_1e-06.input.r.tmp.repeat3": {
+      "bytes": 1256304,
+      "sha256": "8b260a755a0a0e5be4c55773c3791a1c9ba03f48f8e662c8f6304004a1898d9c"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_US_01022500_reference_nominal_1e-06.input.cpp": {
+      "bytes": 1256336,
+      "sha256": "d5ca11488b7f2d370e62bcb7f989c4b1daa36c5dd1863b9b77863d9c8d2f0431"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_US_01022500_reference_nominal_1e-06.input.cpp.q": {
+      "bytes": 29264,
+      "sha256": "1d845e9566997271ca5700576ff13e40014b0cd505f2c488ae5af18e69383500"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_US_01022500_reference_nominal_1e-06.input.dop853_tight_ref": {
+      "bytes": 1256288,
+      "sha256": "19ca218065f96fbe1141325df649a8829b0a6fb20ed53c6cb16059a24b2f96ed"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_US_01022500_reference_nominal_1e-06.input.fortran": {
+      "bytes": 1256336,
+      "sha256": "639ab81811b3ec423bc4614b54efa71a3fffe565f1f194f2164547ca2c5c3439"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_US_01022500_reference_nominal_1e-06.input.fortran.q": {
+      "bytes": 29264,
+      "sha256": "914f65c8878d3934c13c78acd187eba930b33cb1cc1d7d43a5d532620513fb76"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_US_01022500_reference_nominal_1e-06.input.fortran_fixture": {
+      "bytes": 117840,
+      "sha256": "a55526382ac8a315bb611b41656ffebceb9d1fe847dab9596c22b3aaf3416bce"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_US_01022500_reference_nominal_1e-06.input.julia": {
+      "bytes": 1256336,
+      "sha256": "606b2a29f2d5735207b7490cb00b126d74abe1d055a4370313ed391dc01cfc48"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_US_01022500_reference_nominal_1e-06.input.julia.q": {
+      "bytes": 29264,
+      "sha256": "585fb7ec4f2ea1b9c22516d1e350cc35b0e40030b5e2a73df682809768530bf8"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_US_01022500_reference_nominal_1e-06.input.matlab": {
+      "bytes": 1256336,
+      "sha256": "a183415a54b73b198c40cf4aaf8e2360127c8233cdff53bbc1fcdddfb784f0bf"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_US_01022500_reference_nominal_1e-06.input.matlab.q": {
+      "bytes": 29264,
+      "sha256": "76b13f5e2dc1c04a837bb559c13dd3afe7ba658c47a38d40e0047e36d3e6d750"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_US_01022500_reference_nominal_1e-06.input.matlab.q.repeat1": {
+      "bytes": 29232,
+      "sha256": "057e10e00050f8e7a72ec12e664055204c77cb2c98a1173ef6917b26bc6131bf"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_US_01022500_reference_nominal_1e-06.input.matlab.q.repeat2": {
+      "bytes": 29232,
+      "sha256": "0e22d62be8b462929f6f3fd317ab40c78248ab49bf961c049338e0bc95361174"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_US_01022500_reference_nominal_1e-06.input.matlab.q.repeat3": {
+      "bytes": 29232,
+      "sha256": "fef39035215fd4153f68fbc16ea186fb02fb8eb97936dafdc9a667ac654ed36b"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_US_01022500_reference_nominal_1e-06.input.matlab.repeat1": {
+      "bytes": 1256304,
+      "sha256": "944254962c332b85a1d9f100e89719861da8eef69417727f27cb12be9454a881"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_US_01022500_reference_nominal_1e-06.input.matlab.repeat2": {
+      "bytes": 1256304,
+      "sha256": "32e4fcd11e289b28ad45be3b27600bedc166ae9b005d6907a97b45f47b2dde5b"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_US_01022500_reference_nominal_1e-06.input.matlab.repeat3": {
+      "bytes": 1256304,
+      "sha256": "e5364503be547eb882c98c50f7e6f51b819cfe8094f8d150c2510a48184c0bca"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_US_01022500_reference_nominal_1e-06.input.python": {
+      "bytes": 1256336,
+      "sha256": "04328d3a59ee3db898450c5e726a0de09f81932138eea1963d06e122a2808e2c"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_US_01022500_reference_nominal_1e-06.input.python.q": {
+      "bytes": 29264,
+      "sha256": "198beabc5a218f340e9701136c31abc91dbe002e60b5070942a888430dd77108"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_US_01022500_reference_nominal_1e-06.input.python.q.tmp.repeat1": {
+      "bytes": 29232,
+      "sha256": "1894b01e376ff17e972af10d29367012594767d62f2b11941395765ae52154ef"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_US_01022500_reference_nominal_1e-06.input.python.q.tmp.repeat2": {
+      "bytes": 29232,
+      "sha256": "ae656a5066a2d11e6a65b4068ed85cbe9d8c3c0b8c3b2b7f6e83137115b3fc36"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_US_01022500_reference_nominal_1e-06.input.python.q.tmp.repeat3": {
+      "bytes": 29232,
+      "sha256": "876e8965add7bdb9f76287dd490590b0ad378b8cc6066b95893530428d56e394"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_US_01022500_reference_nominal_1e-06.input.python.tmp.repeat1": {
+      "bytes": 1256304,
+      "sha256": "29d8ee4510757f368f3f56cd2a3bf36b3577c18326e7b339adce83041f4b80e4"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_US_01022500_reference_nominal_1e-06.input.python.tmp.repeat2": {
+      "bytes": 1256304,
+      "sha256": "4cd33d8f4207d880e571e6464b419f076661d63c461ddc1b2eedb9e3269b864f"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_US_01022500_reference_nominal_1e-06.input.python.tmp.repeat3": {
+      "bytes": 1256304,
+      "sha256": "92b735d8d56c1ccfc36d4b1e3be5d0c550fca795532d510774e29d417adb061d"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_US_01022500_reference_nominal_1e-06.input.r": {
+      "bytes": 1256336,
+      "sha256": "b8cfe379527570d92a21b7508b0d404cac43c5aa2277f05a13da7d9aac103ac7"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_US_01022500_reference_nominal_1e-06.input.r.q": {
+      "bytes": 29264,
+      "sha256": "732600cb36dd82e6bb55d83e57e7665c85ab5cc2d3659d0c024b7045ffb56985"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_US_01022500_reference_nominal_1e-06.input.r.q.tmp.repeat1": {
+      "bytes": 29232,
+      "sha256": "0e256d4a6402135f688233caa2f0d80d307acd2b335eab9675526faa9d77547e"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_US_01022500_reference_nominal_1e-06.input.r.q.tmp.repeat2": {
+      "bytes": 29232,
+      "sha256": "96da6cf50673427d1c5e0d6cc3e82565c3476820682d5d3317de6eb32eb1c695"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_US_01022500_reference_nominal_1e-06.input.r.q.tmp.repeat3": {
+      "bytes": 29232,
+      "sha256": "62ef585c30d357813778bdf475255d73a4ffa1df0afc8310b3daf8948d509049"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_US_01022500_reference_nominal_1e-06.input.r.tmp.repeat1": {
+      "bytes": 1256304,
+      "sha256": "d62904b0732eb43bbae90d3ab34697c28d4e636ff47e7c187a173131635b341d"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_US_01022500_reference_nominal_1e-06.input.r.tmp.repeat2": {
+      "bytes": 1256304,
+      "sha256": "9306d17782c73b67c7e76d3c39a5237215d1ac3b15a43d95b3395d572da4876e"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/CaRTplus_CAMELS_US_01022500_reference_nominal_1e-06.input.r.tmp.repeat3": {
+      "bytes": 1256304,
+      "sha256": "ee4a93b0207a40f4558408617689cc1a16d592a0129c75b9fbfae4891757ea10"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/comparison.csv": {
+      "bytes": 10191,
+      "sha256": "34cd6578f488d3095a9bd557a88ac0d51a5a26aa5866a3edfb16d181061dce11"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/five_languages_complete.txt": {
+      "bytes": 70,
+      "sha256": "34cc9de6b7ba1ffb75ef30d094aa9320d386104e7470d1e75f8d972b14df7baf"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/matlab_complete.txt": {
+      "bytes": 24,
+      "sha256": "032a61024aee0114ff1f4a66ee1195df4fed899fb1c5725474337ed54e15b23c"
+    },
+    "results/cart_sparse_language_full_ar/final_optimization/decade/tight_reference_comparison.json": {
+      "bytes": 15888,
+      "sha256": "66980847a1b0779b1aeeafb13cf9b74b960745fb7930129774e7778320452527"
+    },
+    "results/cart_sparse_languages_cascade/decade_1e6/CaRT_CAMELS_AU_912101A_reference_nominal_1e-06.input": {
+      "bytes": 117200,
+      "sha256": "4e80bac65cba1559febfe54d15bcba36b7ba782eaf0b971f6f39e35e3dee25da"
+    },
+    "results/cart_sparse_languages_cascade/decade_1e6/CaRT_CAMELS_GB_10002_reference_nominal_1e-06.input": {
+      "bytes": 117200,
+      "sha256": "a503cd71ab1c2bea9bad51f15e26474e53920c3ab0b270c7402f5488130cd2e3"
+    },
+    "results/cart_sparse_languages_cascade/decade_1e6/CaRT_CAMELS_US_01022500_reference_nominal_1e-06.input": {
+      "bytes": 117200,
+      "sha256": "9d21a5d40a581c3139e17ffa14469f5b8813c71b40a019b4d646396e792d6428"
+    },
+    "results/cart_sparse_languages_cascade/decade_1e6/CaRTplus_CAMELS_AU_912101A_reference_nominal_1e-06.input": {
+      "bytes": 117840,
+      "sha256": "53dd36da7df0da0ec7ebec7f4c4a9eeefa732aa44f2a826f746fc1a9f9217534"
+    },
+    "results/cart_sparse_languages_cascade/decade_1e6/CaRTplus_CAMELS_GB_10002_reference_nominal_1e-06.input": {
+      "bytes": 117840,
+      "sha256": "a790a3efcc7ee91affcc23af8a6e10332aba8dc2a244241f849770729ce30cff"
+    },
+    "results/cart_sparse_languages_cascade/decade_1e6/CaRTplus_CAMELS_US_01022500_reference_nominal_1e-06.input": {
+      "bytes": 117840,
+      "sha256": "f0313e63265cc5374ce656b19761659dc48e06e4654da7376ed44e3f12cc36a6"
+    }
+  }
+}
