@@ -1,0 +1,103 @@
+{
+  "prior_pair_counts": {
+    "CAMELS_GB": {
+      "transfer": 1000,
+      "metrics": 1000
+    },
+    "CAMELS_US": {
+      "transfer": 1000,
+      "metrics": 1000
+    },
+    "CAMELS_AU": {
+      "transfer": 1000,
+      "metrics": 1000
+    }
+  },
+  "site_refit_basin_records": 668,
+  "language_cases": [
+    {
+      "filename": "CaRT_CAMELS_AU_912101A_reference_nominal_1e-06.input",
+      "n": 3652,
+      "width": 10,
+      "model": "CaRT"
+    },
+    {
+      "filename": "CaRT_CAMELS_GB_10002_reference_nominal_1e-06.input",
+      "n": 3652,
+      "width": 10,
+      "model": "CaRT"
+    },
+    {
+      "filename": "CaRT_CAMELS_US_01022500_reference_nominal_1e-06.input",
+      "n": 3652,
+      "width": 10,
+      "model": "CaRT"
+    },
+    {
+      "filename": "CaRTplus_CAMELS_AU_912101A_reference_nominal_1e-06.input",
+      "n": 3652,
+      "width": 42,
+      "model": "CaRTplus"
+    },
+    {
+      "filename": "CaRTplus_CAMELS_GB_10002_reference_nominal_1e-06.input",
+      "n": 3652,
+      "width": 42,
+      "model": "CaRTplus"
+    },
+    {
+      "filename": "CaRTplus_CAMELS_US_01022500_reference_nominal_1e-06.input",
+      "n": 3652,
+      "width": 42,
+      "model": "CaRTplus"
+    }
+  ],
+  "result_archives": [
+    {
+      "archive": "numerical_campaign_1368.zip",
+      "files": 1371,
+      "bytes": 2844001
+    },
+    {
+      "archive": "work_precision_and_stress.zip",
+      "files": 1014,
+      "bytes": 1343137
+    },
+    {
+      "archive": "cart10_gradient_and_all_solver_verification.zip",
+      "files": 12,
+      "bytes": 48687
+    },
+    {
+      "archive": "CAMELS_GB_SITE.zip",
+      "files": 3347,
+      "bytes": 4305093
+    },
+    {
+      "archive": "CaRTplus_prior_transfer_3000.zip",
+      "files": 6007,
+      "bytes": 8144999
+    },
+    {
+      "archive": "event_water_budget.zip",
+      "files": 310,
+      "bytes": 160445
+    },
+    {
+      "archive": "model_output_arrays.zip",
+      "files": 1926,
+      "bytes": 855422135
+    },
+    {
+      "archive": "controlled_and_daily_support.zip",
+      "files": 1928,
+      "bytes": 4096173
+    }
+  ],
+  "source_archive_sha256": "da0c73742c6fa480160b4e438022bfb1d6bc73a68e3bde65416aa17affa87f99",
+  "model_examples_archive_sha256": "b7ca007110a7bde7ba8e11954fabe01081622b0a9526e4068e37dd3b8f2cee10",
+  "provenance_audit": "docs/FIGURE_TABLE_MAP.csv",
+  "dataset_license_audit": "data/DATA_LICENSES.md",
+  "canonical_source_inventory": "docs/CODE_STYLE_AUDIT.json",
+  "canonical_entry_points": "docs/LANGUAGE_IMPLEMENTATIONS.md"
+}

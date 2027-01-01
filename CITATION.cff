@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software or numerical archive, please cite the accompanying paper and its Zenodo release."
+title: "CaRT and CaRT+: Model implementations and reproducibility archive for numerical fidelity, sensitivity accuracy, and computational performance"
+authors:
+  - family-names: Vrugt
+    given-names: Jasper A.
+  - family-names: Xia
+    given-names: Xilin
+  - family-names: Frame
+    given-names: Jonathan M.
+version: "1.0.0"
+doi: "10.5281/zenodo.25857483"
