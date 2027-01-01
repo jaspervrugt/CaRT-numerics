@@ -1,0 +1,38 @@
+[
+  {
+    "filename": "CaRT_CAMELS_AU_912101A_reference_nominal_1e-06.input",
+    "n": 3652,
+    "width": 10,
+    "model": "CaRT"
+  },
+  {
+    "filename": "CaRT_CAMELS_GB_10002_reference_nominal_1e-06.input",
+    "n": 3652,
+    "width": 10,
+    "model": "CaRT"
+  },
+  {
+    "filename": "CaRT_CAMELS_US_01022500_reference_nominal_1e-06.input",
+    "n": 3652,
+    "width": 10,
+    "model": "CaRT"
+  },
+  {
+    "filename": "CaRTplus_CAMELS_AU_912101A_reference_nominal_1e-06.input",
+    "n": 3652,
+    "width": 42,
+    "model": "CaRTplus"
+  },
+  {
+    "filename": "CaRTplus_CAMELS_GB_10002_reference_nominal_1e-06.input",
+    "n": 3652,
+    "width": 42,
+    "model": "CaRTplus"
+  },
+  {
+    "filename": "CaRTplus_CAMELS_US_01022500_reference_nominal_1e-06.input",
+    "n": 3652,
+    "width": 42,
+    "model": "CaRTplus"
+  }
+]

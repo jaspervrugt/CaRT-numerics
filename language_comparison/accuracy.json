@@ -1,0 +1,8 @@
+{
+  "sequential_max_absolute_Q_mm": 4.263256414560601e-14,
+  "sequential_max_relative_J": 1.122909264842596e-14,
+  "coupled_max_relative_Q": 5.455553409839947e-06,
+  "coupled_max_relative_J": 1.8865958498151684e-05,
+  "tight_reference_max_relative_Q": 0.006672445226071517,
+  "tight_reference_max_relative_J": 0.008581809369271718
+}
