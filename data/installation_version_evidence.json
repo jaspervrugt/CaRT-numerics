@@ -1,0 +1,82 @@
+[
+  {
+    "region": "CAMELS_AU",
+    "installed_version": "2.03",
+    "version_evidence": "CAMELS_AUS_v2.03.installed",
+    "source_record": "",
+    "recorded_at": "2026-10-13T06:36:18Z",
+    "note": "These are local installation records, not proof of the exact original dataset archive for every experiment."
+  },
+  {
+    "region": "CAMELS_GB",
+    "installed_version": "unknown",
+    "version_evidence": "none",
+    "source_record": "",
+    "recorded_at": "2026-10-13T06:36:19Z",
+    "note": "These are local installation records, not proof of the exact original dataset archive for every experiment."
+  },
+  {
+    "region": "CAMELS_US",
+    "installed_version": "unknown",
+    "version_evidence": "none",
+    "source_record": "",
+    "recorded_at": "2026-10-13T06:36:19Z",
+    "note": "These are local installation records, not proof of the exact original dataset archive for every experiment."
+  },
+  {
+    "region": "CAMELS_CH",
+    "installed_version": "unknown",
+    "version_evidence": "none",
+    "source_record": "",
+    "recorded_at": "2026-10-13T06:36:19Z",
+    "note": "These are local installation records, not proof of the exact original dataset archive for every experiment."
+  },
+  {
+    "region": "CAMELS_BR",
+    "installed_version": "unknown",
+    "version_evidence": "none",
+    "source_record": "",
+    "recorded_at": "2026-10-13T06:36:19Z",
+    "note": "These are local installation records, not proof of the exact original dataset archive for every experiment."
+  },
+  {
+    "region": "CAMELS_DE",
+    "installed_version": "unknown",
+    "version_evidence": "none",
+    "source_record": "",
+    "recorded_at": "2026-10-13T06:36:19Z",
+    "note": "These are local installation records, not proof of the exact original dataset archive for every experiment."
+  },
+  {
+    "region": "CAMELS_NZ",
+    "installed_version": "unknown",
+    "version_evidence": "none",
+    "source_record": "",
+    "recorded_at": "2026-10-13T06:36:19Z",
+    "note": "These are local installation records, not proof of the exact original dataset archive for every experiment."
+  },
+  {
+    "region": "CAMELS_LUX",
+    "installed_version": "unknown",
+    "version_evidence": "none",
+    "source_record": "",
+    "recorded_at": "2026-10-13T06:36:19Z",
+    "note": "These are local installation records, not proof of the exact original dataset archive for every experiment."
+  },
+  {
+    "region": "CAMELSH_US",
+    "installed_version": "unknown",
+    "version_evidence": "none",
+    "source_record": "",
+    "recorded_at": "2026-10-13T06:36:18Z",
+    "note": "These are local installation records, not proof of the exact original dataset archive for every experiment."
+  },
+  {
+    "region": "LAMAH_AT",
+    "installed_version": "1.0 source record; see metadata",
+    "version_evidence": "https://zenodo.org/records/5153305",
+    "source_record": "https://zenodo.org/records/5153305",
+    "recorded_at": "",
+    "note": "These are local installation records, not proof of the exact original dataset archive for every experiment."
+  }
+]
