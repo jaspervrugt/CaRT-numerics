@@ -1,0 +1,408 @@
+{
+  "date": "2026-12-31",
+  "reviewed_files": 62,
+  "line_length_limit": 76,
+  "max_line_length": 76,
+  "files": [
+    {
+      "path": "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/python_sparse_ar.py",
+      "language": "py",
+      "lines": 506,
+      "long_lines": 0
+    },
+    {
+      "path": "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/python_vector_route.py",
+      "language": "py",
+      "lines": 86,
+      "long_lines": 0
+    },
+    {
+      "path": "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/r_matrix_ar.r",
+      "language": "r",
+      "lines": 408,
+      "long_lines": 0
+    },
+    {
+      "path": "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/bench_full_r.r",
+      "language": "r",
+      "lines": 54,
+      "long_lines": 0
+    },
+    {
+      "path": "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/bench_full_julia.jl",
+      "language": "jl",
+      "lines": 47,
+      "long_lines": 0
+    },
+    {
+      "path": "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/benchmark_final.py",
+      "language": "py",
+      "lines": 212,
+      "long_lines": 0
+    },
+    {
+      "path": "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/matlab/cart_vector_ar.m",
+      "language": "m",
+      "lines": 320,
+      "long_lines": 0
+    },
+    {
+      "path": "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/matlab/cartplus_vector_ar.m",
+      "language": "m",
+      "lines": 470,
+      "long_lines": 0
+    },
+    {
+      "path": "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/matlab/integrate_vector_ar.m",
+      "language": "m",
+      "lines": 146,
+      "long_lines": 0
+    },
+    {
+      "path": "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/matlab/cart_matrix_sim.m",
+      "language": "m",
+      "lines": 21,
+      "long_lines": 0
+    },
+    {
+      "path": "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/matlab/bench_matrix_matlab.m",
+      "language": "m",
+      "lines": 69,
+      "long_lines": 0
+    },
+    {
+      "path": "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/matlab/test_matrix_matlab_ar.m",
+      "language": "m",
+      "lines": 68,
+      "long_lines": 0
+    },
+    {
+      "path": "benchmarks/cart_numerics/current_sequential_python.py",
+      "language": "py",
+      "lines": 394,
+      "long_lines": 0
+    },
+    {
+      "path": "benchmarks/cart_numerics/current_matlab/cart_sequential.m",
+      "language": "m",
+      "lines": 821,
+      "long_lines": 0
+    },
+    {
+      "path": "benchmarks/cart_numerics/current_matlab/SeqDual.m",
+      "language": "m",
+      "lines": 108,
+      "long_lines": 0
+    },
+    {
+      "path": "benchmarks/cart_numerics/current_matlab/benchmark_sequential.m",
+      "language": "m",
+      "lines": 44,
+      "long_lines": 0
+    },
+    {
+      "path": "benchmarks/cart_numerics/current_r/sequential.R",
+      "language": "r",
+      "lines": 383,
+      "long_lines": 0
+    },
+    {
+      "path": "benchmarks/cart_numerics/current_r/benchmark_sequential.R",
+      "language": "r",
+      "lines": 25,
+      "long_lines": 0
+    },
+    {
+      "path": "benchmarks/cart_numerics/current_julia/SequentialCaRT.jl",
+      "language": "jl",
+      "lines": 391,
+      "long_lines": 0
+    },
+    {
+      "path": "benchmarks/cart_numerics/current_julia/benchmark_sequential.jl",
+      "language": "jl",
+      "lines": 45,
+      "long_lines": 0
+    },
+    {
+      "path": "benchmarks/cart_numerics/current_fortran/cart_sequential.f90",
+      "language": "f90",
+      "lines": 823,
+      "long_lines": 0
+    },
+    {
+      "path": "benchmarks/cart_numerics/current_fortran/benchmark_sequential.f90",
+      "language": "f90",
+      "lines": 63,
+      "long_lines": 0
+    },
+    {
+      "path": "benchmarks/cart_numerics/cart_static/cart_static.cpp",
+      "language": "cpp",
+      "lines": 621,
+      "long_lines": 0
+    },
+    {
+      "path": "benchmarks/cart_numerics/cart_static/cartplus_static.cpp",
+      "language": "cpp",
+      "lines": 728,
+      "long_lines": 0
+    },
+    {
+      "path": "benchmarks/cart_numerics/cart_static/static_jet.hpp",
+      "language": "cpp",
+      "lines": 176,
+      "long_lines": 0
+    },
+    {
+      "path": "benchmarks/cart_numerics/cart_static/sparse_runge_kutta.hpp",
+      "language": "cpp",
+      "lines": 193,
+      "long_lines": 0
+    },
+    {
+      "path": "Native/models/cart/cart_daily.cpp",
+      "language": "cpp",
+      "lines": 572,
+      "long_lines": 0
+    },
+    {
+      "path": "Native/models/cart/cart_ode.cpp",
+      "language": "cpp",
+      "lines": 707,
+      "long_lines": 0
+    },
+    {
+      "path": "Native/models/CaRT24/cart27.cpp",
+      "language": "cpp",
+      "lines": 445,
+      "long_lines": 0
+    },
+    {
+      "path": "Native/models/CaRTPlus/cart27_uniform.hpp",
+      "language": "cpp",
+      "lines": 479,
+      "long_lines": 0
+    },
+    {
+      "path": "Native/models/CaRTPlus/cartplus_catchment.hpp",
+      "language": "cpp",
+      "lines": 566,
+      "long_lines": 0
+    },
+    {
+      "path": "Native/models/CaRTPlus/cartplus_continuous.cpp",
+      "language": "cpp",
+      "lines": 1555,
+      "long_lines": 0
+    },
+    {
+      "path": "Native/models/CaRTPlus/cartplus_dop853.hpp",
+      "language": "cpp",
+      "lines": 55,
+      "long_lines": 0
+    },
+    {
+      "path": "Native/models/CaRTPlus/cartplus_ode.cpp",
+      "language": "cpp",
+      "lines": 415,
+      "long_lines": 0
+    },
+    {
+      "path": "Native/models/CaRTPlus/cartplus_routing.hpp",
+      "language": "cpp",
+      "lines": 231,
+      "long_lines": 0
+    },
+    {
+      "path": "Native/models/CaRTPlus/cartplus_runge_kutta.hpp",
+      "language": "cpp",
+      "lines": 942,
+      "long_lines": 0
+    },
+    {
+      "path": "Native/models/CaRTPlus/cartplus_snow.hpp",
+      "language": "cpp",
+      "lines": 107,
+      "long_lines": 0
+    },
+    {
+      "path": "Native/models/CaRTPlus/cartplus_stores.hpp",
+      "language": "cpp",
+      "lines": 170,
+      "long_lines": 0
+    },
+    {
+      "path": "Native/models/CaRTPlus/cartplus_tangent.hpp",
+      "language": "cpp",
+      "lines": 630,
+      "long_lines": 0
+    },
+    {
+      "path": "Native/models/CaRTPlus/cartplus_uniform.hpp",
+      "language": "cpp",
+      "lines": 502,
+      "long_lines": 0
+    },
+    {
+      "path": "Native/models/CaRTPlus/cartplus_uniform_catchment.hpp",
+      "language": "cpp",
+      "lines": 453,
+      "long_lines": 0
+    },
+    {
+      "path": "Native/models/CaRTPlus/cartplus_uniform_python.py",
+      "language": "py",
+      "lines": 596,
+      "long_lines": 0
+    },
+    {
+      "path": "Native/models/CaRTPlus/cartplus_zone.hpp",
+      "language": "cpp",
+      "lines": 109,
+      "long_lines": 0
+    },
+    {
+      "path": "Native/models/CaRTPlus/cart_analytic_routing.hpp",
+      "language": "cpp",
+      "lines": 93,
+      "long_lines": 0
+    },
+    {
+      "path": "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/julia/analytic_cascade.jl",
+      "language": "jl",
+      "lines": 144,
+      "long_lines": 0
+    },
+    {
+      "path": "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/julia/cartplus_ode.jl",
+      "language": "jl",
+      "lines": 472,
+      "long_lines": 0
+    },
+    {
+      "path": "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/julia/cart_ode.jl",
+      "language": "jl",
+      "lines": 334,
+      "long_lines": 0
+    },
+    {
+      "path": "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/julia/coupled_cart.jl",
+      "language": "jl",
+      "lines": 308,
+      "long_lines": 0
+    },
+    {
+      "path": "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/julia/dop853_coefficients.jl",
+      "language": "jl",
+      "lines": 56,
+      "long_lines": 0
+    },
+    {
+      "path": "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/julia/integration.jl",
+      "language": "jl",
+      "lines": 850,
+      "long_lines": 0
+    },
+    {
+      "path": "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/julia/rk2_ar.jl",
+      "language": "jl",
+      "lines": 109,
+      "long_lines": 0
+    },
+    {
+      "path": "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/julia/sparse_jet.jl",
+      "language": "jl",
+      "lines": 129,
+      "long_lines": 0
+    },
+    {
+      "path": "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/fortran/cart/benchmark.f90",
+      "language": "f90",
+      "lines": 79,
+      "long_lines": 0
+    },
+    {
+      "path": "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/fortran/cart/dop853.inc",
+      "language": "f90",
+      "lines": 134,
+      "long_lines": 0
+    },
+    {
+      "path": "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/fortran/cart/sparse.f90",
+      "language": "f90",
+      "lines": 716,
+      "long_lines": 0
+    },
+    {
+      "path": "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/fortran/cartplus/benchmark.f90",
+      "language": "f90",
+      "lines": 79,
+      "long_lines": 0
+    },
+    {
+      "path": "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/fortran/cartplus/dop853.inc",
+      "language": "f90",
+      "lines": 134,
+      "long_lines": 0
+    },
+    {
+      "path": "benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/fortran/cartplus/sparse.f90",
+      "language": "f90",
+      "lines": 919,
+      "long_lines": 0
+    },
+    {
+      "path": "Native/models/CaRTPlus/cartplus_python.py",
+      "language": "py",
+      "lines": 846,
+      "long_lines": 0
+    },
+    {
+      "path": "benchmarks/cart_numerics/current_julia/integration.jl",
+      "language": "jl",
+      "lines": 845,
+      "long_lines": 0
+    },
+    {
+      "path": "benchmarks/cart_numerics/current_julia/dop853_coefficients.jl",
+      "language": "jl",
+      "lines": 56,
+      "long_lines": 0
+    },
+    {
+      "path": "Native/models/diagnostic_hooks.hpp",
+      "language": "cpp",
+      "lines": 9,
+      "long_lines": 0
+    }
+  ],
+  "results": {
+    "cpp": {
+      "rk2_ar": "fresh builds, both models, exact Q and native J on 12 days; preprocessed tokens identical",
+      "sequential": "CaRT exact Q/J on 30 days; CaRT+ preprocessed tokens identical and fresh build succeeded; direct smoke did not complete"
+    },
+    "python": {
+      "rk2_ar": "12 days, both models Q/J and primal exact",
+      "sequential": "30 days both exact"
+    },
+    "r": {
+      "rk2_ar": "12 days both Q/J and primal exact",
+      "sequential": "30 days both exact"
+    },
+    "julia": {
+      "rk2_ar": "12 days both Q/J and primal exact",
+      "sequential": "30 days both exact"
+    },
+    "fortran": {
+      "rk2_ar": "8 days both models, fresh builds, Q-only and Q+J exact",
+      "sequential": "compiled and preprocessed tokens identical; new executable execution blocked by Windows access denied"
+    },
+    "matlab": {
+      "rk2_ar": "user desktop confirmed exact Q and J for both models on 12 days",
+      "sequential": "user desktop confirmed exact Q and J for both models on 30 days"
+    }
+  },
+  "timing_repeated": false,
+  "all_ten_year_cases_rerun": false
+}

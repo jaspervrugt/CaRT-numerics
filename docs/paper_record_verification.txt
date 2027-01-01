@@ -1,0 +1,6 @@
+CAMELS_GB 1000 pairs + four metrics; {'s': 5, 'o': 0}
+CAMELS_US 1000 pairs + four metrics; {'s': 6, 'o': 0}
+CAMELS_AU 1000 pairs + four metrics; {'s': 4, 'o': 0}
+SITE 668 basins: median evaluation NSE: 0.8452216500512828 0.8470606487369181 paired difference: 0.0011669283349406978
+Three-resolution case records: 1368
+PASS: selected scientific record checks and result-container integrity.

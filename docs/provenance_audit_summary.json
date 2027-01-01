@@ -1,0 +1,69 @@
+{
+  "display_records": 66,
+  "unique_logical_items": 63,
+  "status": {
+    "Missing local artifact": 1,
+    "Source-only": 19,
+    "Associated": 31,
+    "Named export present": 5,
+    "Verified saved results": 5,
+    "Partial": 3,
+    "Verified cohort": 2
+  },
+  "verified_local_paths": true,
+  "scientific_reproduction_complete": false,
+  "unresolved": [
+    {
+      "document": "Main",
+      "item": "Figure 1",
+      "label": "fig:cart-model-overview",
+      "source": "Paper 1: Numerics/main/main.tex",
+      "source_line": "180",
+      "description": "Conceptual 3D artwork, both models",
+      "archived_results": "",
+      "generator_or_support_script": "",
+      "figure_artifact": "Overleaf: test_Fig_1_AWR_paper.pdf; figures/cart_conceptual.png; figures/cartplus_conceptual.png",
+      "status": "Missing local artifact",
+      "qualification": "GUI panel PNGs included as associated artwork, not a verified copy of the combined Overleaf PDF. Final PDF and source PowerPoint still required."
+    },
+    {
+      "document": "SI",
+      "item": "Figure S5",
+      "label": "fig:cart-sensitivity-curves",
+      "source": "Paper 1: Numerics/SI/SI.tex",
+      "source_line": "2027",
+      "description": "Three daily normalized Jacobian columns around GB 10002 crest",
+      "archived_results": "results/numerical_campaign_1368.zip; results/model_output_arrays.zip",
+      "generator_or_support_script": "benchmarks/cart_numerics/numerics_campaign.py; benchmarks/cart_numerics/current_discharge_gradient_report.py",
+      "figure_artifact": "",
+      "status": "Partial",
+      "qualification": "Candidate archives contain related Jacobians; exact selected crest and matching three columns not verified."
+    },
+    {
+      "document": "SI",
+      "item": "Figure S6",
+      "label": "fig:lux27",
+      "source": "Paper 1: Numerics/SI/SI.tex",
+      "source_line": "2062",
+      "description": "Measured forcing resolution RMSE",
+      "archived_results": "results/numerical_campaign_1368.zip",
+      "generator_or_support_script": "benchmarks/cart_numerics/resolution_comparison.py; benchmarks/cart_numerics/verify_cartplus_15min.py",
+      "figure_artifact": "",
+      "status": "Partial",
+      "qualification": "Same separate 32-pair experiment as table; exact output still to locate. An older local resolution_comparison.csv yields 0.06024/0.02131/0.02195 vs SI 0.2485/0.2489/0.2489 for same-resolution CaRT+ RMSE; deliberately excluded as nonmatching."
+    },
+    {
+      "document": "SI",
+      "item": "Table S18",
+      "label": "tab:lux27",
+      "source": "Paper 1: Numerics/SI/SI.tex",
+      "source_line": "2053",
+      "description": "Measured forcing resolution, two gauges and 16 vectors",
+      "archived_results": "results/numerical_campaign_1368.zip",
+      "generator_or_support_script": "benchmarks/cart_numerics/resolution_comparison.py; benchmarks/cart_numerics/verify_cartplus_15min.py",
+      "figure_artifact": "",
+      "status": "Partial",
+      "qualification": "Separate 32-pair experiment; exact input/output result file not identified in candidate; 1368-case campaign is related but not equivalent. An older local resolution_comparison.csv yields 0.06024/0.02131/0.02195 vs SI 0.2485/0.2489/0.2489 for same-resolution CaRT+ RMSE; deliberately excluded as nonmatching."
+    }
+  ]
+}

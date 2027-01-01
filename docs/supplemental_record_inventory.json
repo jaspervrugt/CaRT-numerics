@@ -1,0 +1,13 @@
+{
+  "counts": {
+    "results/numerical_parameter_domain_20261120": 1000,
+    "results/numerical_verification_daily_20261119": 303,
+    "results/cart10_numerical_revisit_20261220/controlled_baseline": 6,
+    "results/cart10_numerical_revisit_20261220/n100": 303,
+    "results/cart10_numerical_revisit_20261220/decade_protocol": 0,
+    "results/numerical_current_discharge_20261217/controlled_baseline": 6,
+    "results/numerical_current_discharge_20261217/decade_baseline": 6,
+    "results/numerical_current_discharge_20261217/n100": 303
+  },
+  "excluded": []
+}
