@@ -1,0 +1,290 @@
+{
+  "catchment": [
+    {
+      "name": "C",
+      "scale": "log",
+      "lower": 25.0,
+      "upper": 1600.0,
+      "initial": 225.0,
+      "description": "production-store capacity (mm)"
+    },
+    {
+      "name": "X4",
+      "scale": "lin",
+      "lower": 0.041666666666666664,
+      "upper": 6.0,
+      "initial": 1.26,
+      "description": "unit-hydrograph time base (d)"
+    },
+    {
+      "name": "X3",
+      "scale": "log",
+      "lower": 5.0,
+      "upper": 1000.0,
+      "initial": 33.0,
+      "description": "quick-store scale (mm)"
+    },
+    {
+      "name": "tau",
+      "scale": "log",
+      "lower": 3.0,
+      "upper": 1460.0,
+      "initial": 78.0,
+      "description": "groundwater residence time at the mean recharge (d)"
+    },
+    {
+      "name": "X2",
+      "scale": "lin",
+      "lower": -20.0,
+      "upper": 0.0,
+      "initial": -0.35,
+      "description": "exchange coefficient of the quick store (mm/d at R = X3)"
+    },
+    {
+      "name": "kp_rel",
+      "scale": "log",
+      "lower": 0.03333333333333,
+      "upper": 30.0,
+      "initial": 1.0,
+      "description": "percolation coefficient relative to GR4J"
+    },
+    {
+      "name": "TT",
+      "scale": "lin",
+      "lower": -2.5,
+      "upper": 2.5,
+      "initial": 0.0,
+      "description": "snow threshold temperature (deg C)"
+    },
+    {
+      "name": "CFMAX",
+      "scale": "log",
+      "lower": 0.5,
+      "upper": 10.0,
+      "initial": 3.0,
+      "description": "degree-day melt factor (mm/d/K)"
+    },
+    {
+      "name": "SFCF",
+      "scale": "lin",
+      "lower": 0.5,
+      "upper": 1.5,
+      "initial": 1.0,
+      "description": "snowfall correction factor"
+    },
+    {
+      "name": "w",
+      "scale": "lin",
+      "lower": 0.0,
+      "upper": 0.5,
+      "initial": 0.05,
+      "description": "area share of the near-stream zone"
+    },
+    {
+      "name": "C_z",
+      "scale": "log",
+      "lower": 5.0,
+      "upper": 300.0,
+      "initial": 15.0,
+      "description": "zone capacity (mm)"
+    },
+    {
+      "name": "t_z",
+      "scale": "log",
+      "lower": 2.0,
+      "upper": 120.0,
+      "initial": 4.0,
+      "description": "zone drainage time (d)"
+    },
+    {
+      "name": "k_v",
+      "scale": "lin",
+      "lower": 0.0,
+      "upper": 1.0,
+      "initial": 0.1,
+      "description": "phenology amplitude of the evaporative demand"
+    },
+    {
+      "name": "lambda_E",
+      "scale": "lin",
+      "lower": 0.0,
+      "upper": 1.0,
+      "initial": 0.05,
+      "description": "groundwater uptake coefficient"
+    },
+    {
+      "name": "b",
+      "scale": "log",
+      "lower": 0.03,
+      "upper": 8.0,
+      "initial": 0.7,
+      "description": "Pareto shape of the production-store capacities"
+    },
+    {
+      "name": "C_u",
+      "scale": "log",
+      "lower": 1.0,
+      "upper": 300.0,
+      "initial": 20.0,
+      "description": "surface-layer capacity (mm)"
+    },
+    {
+      "name": "tau_u",
+      "scale": "log",
+      "lower": 0.05,
+      "upper": 60.0,
+      "initial": 10.0,
+      "description": "surface-layer drainage time (d)"
+    },
+    {
+      "name": "L",
+      "scale": "log",
+      "lower": 0.001,
+      "upper": 5.0,
+      "initial": 0.003,
+      "description": "channel transmission-loss capacity (mm/d)"
+    },
+    {
+      "name": "C_d",
+      "scale": "log",
+      "lower": 0.02,
+      "upper": 300.0,
+      "initial": 0.2,
+      "description": "mean depression capacity (mm)"
+    },
+    {
+      "name": "gamma",
+      "scale": "lin",
+      "lower": 0.0,
+      "upper": 1.0,
+      "initial": 0.13,
+      "description": "bypass coefficient of the connected fraction"
+    },
+    {
+      "name": "J_in",
+      "scale": "log",
+      "lower": 0.0001,
+      "upper": 20.0,
+      "initial": 0.001,
+      "description": "exterior inflow (mm/d)"
+    },
+    {
+      "name": "r_p",
+      "scale": "log",
+      "lower": 0.001,
+      "upper": 10.0,
+      "initial": 0.01,
+      "description": "PET-index melt factor"
+    },
+    {
+      "name": "P_star",
+      "scale": "log",
+      "lower": 2.0,
+      "upper": 3000.0,
+      "initial": 1000.0,
+      "description": "mean infiltration capacity (mm/d)"
+    },
+    {
+      "name": "a_F",
+      "scale": "lin",
+      "lower": 0.0,
+      "upper": 6.0,
+      "initial": 1.0,
+      "description": "frost step of the release"
+    },
+    {
+      "name": "C_theta",
+      "scale": "log",
+      "lower": 5.0,
+      "upper": 500.0,
+      "initial": 50.0,
+      "description": "capacity of the hillslope wetness theta (mm)"
+    },
+    {
+      "name": "tau_theta",
+      "scale": "log",
+      "lower": 2.0,
+      "upper": 200.0,
+      "initial": 20.0,
+      "description": "drainage time of theta (d)"
+    },
+    {
+      "name": "lambda_s",
+      "scale": "lin",
+      "lower": 0.0,
+      "upper": 3.0,
+      "initial": 0.05,
+      "description": "soil-wetness shift of the connection threshold"
+    }
+  ],
+  "regional": [
+    {
+      "name": "GAMMA",
+      "transform": [
+        "log",
+        3.0,
+        9.0
+      ],
+      "initial": 6.5,
+      "description": "temperature lapse rate (K/km)"
+    },
+    {
+      "name": "A_MIN",
+      "transform": [
+        "lin",
+        0.5,
+        0.999
+      ],
+      "initial": 0.75,
+      "description": "floor of the connected fraction"
+    },
+    {
+      "name": "THETA_C",
+      "transform": "value",
+      "initial": 0.4,
+      "description": "connection threshold of theta"
+    },
+    {
+      "name": "S_THETA",
+      "transform": "exp",
+      "initial": 0.15,
+      "description": "width of the connection threshold"
+    },
+    {
+      "name": "T_F",
+      "transform": "value",
+      "initial": 0.0,
+      "description": "frost threshold of the release (deg C)"
+    },
+    {
+      "name": "S_F",
+      "transform": "exp",
+      "initial": 2.4,
+      "description": "width of the frost step (K)"
+    },
+    {
+      "name": "T_G",
+      "transform": "exp",
+      "initial": 6.0,
+      "description": "depth time of the ground temperature (d)"
+    },
+    {
+      "name": "T_V",
+      "transform": "value",
+      "initial": 8.0,
+      "description": "phenology temperature threshold (deg C)"
+    },
+    {
+      "name": "S_V",
+      "transform": "exp",
+      "initial": 3.0,
+      "description": "phenology temperature width (K)"
+    },
+    {
+      "name": "TAU_V",
+      "transform": "exp",
+      "initial": 20.0,
+      "description": "phenology memory (d)"
+    }
+  ]
+}
