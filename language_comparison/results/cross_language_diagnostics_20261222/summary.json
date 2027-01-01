@@ -1,0 +1,248 @@
+[
+  {
+    "tag": "CaRT_CAMELS_AU_912101A_qj",
+    "engine": "cpp",
+    "reference": true,
+    "flux_max_mm": 0.0,
+    "closure_max_mm": 1.1368683772161603e-13,
+    "status": "ok",
+    "state_max_native_units": 0.0
+  },
+  {
+    "tag": "CaRT_CAMELS_AU_912101A_qj",
+    "engine": "python",
+    "flux_max_mm": 3.3306690738754696e-16,
+    "closure_max_mm": 1.1368683772161603e-13,
+    "status": "ok",
+    "state_max_native_units": 3.552713678800501e-15
+  },
+  {
+    "tag": "CaRT_CAMELS_AU_912101A_qj",
+    "engine": "julia",
+    "flux_max_mm": 1.1102230246251565e-15,
+    "closure_max_mm": 8.526512829121202e-14,
+    "status": "ok",
+    "state_max_native_units": 3.552713678800501e-15
+  },
+  {
+    "tag": "CaRT_CAMELS_AU_912101A_qj",
+    "engine": "r",
+    "flux_max_mm": 4.440892098500626e-16,
+    "closure_max_mm": 8.526512829121202e-14,
+    "status": "ok",
+    "state_max_native_units": 7.105427357601002e-15
+  },
+  {
+    "tag": "CaRT_CAMELS_AU_912101A_qj",
+    "engine": "fortran",
+    "flux_max_mm": 1.1102230246251565e-15,
+    "closure_max_mm": 8.526512829121202e-14,
+    "status": "ok",
+    "state_max_native_units": 3.552713678800501e-15
+  },
+  {
+    "tag": "CaRT_CAMELS_GB_10002_qj",
+    "engine": "cpp",
+    "reference": true,
+    "flux_max_mm": 0.0,
+    "closure_max_mm": 8.526512829121202e-14,
+    "status": "ok",
+    "state_max_native_units": 0.0
+  },
+  {
+    "tag": "CaRT_CAMELS_GB_10002_qj",
+    "engine": "python",
+    "flux_max_mm": 8.881784197001252e-16,
+    "closure_max_mm": 8.526512829121202e-14,
+    "status": "ok",
+    "state_max_native_units": 3.552713678800501e-15
+  },
+  {
+    "tag": "CaRT_CAMELS_GB_10002_qj",
+    "engine": "julia",
+    "flux_max_mm": 1.3322676295501878e-15,
+    "closure_max_mm": 1.4210854715202004e-13,
+    "status": "ok",
+    "state_max_native_units": 3.552713678800501e-15
+  },
+  {
+    "tag": "CaRT_CAMELS_GB_10002_qj",
+    "engine": "r",
+    "flux_max_mm": 1.3322676295501878e-15,
+    "closure_max_mm": 1.4210854715202004e-13,
+    "status": "ok",
+    "state_max_native_units": 3.552713678800501e-15
+  },
+  {
+    "tag": "CaRT_CAMELS_GB_10002_qj",
+    "engine": "fortran",
+    "flux_max_mm": 8.881784197001252e-16,
+    "closure_max_mm": 1.4210854715202004e-13,
+    "status": "ok",
+    "state_max_native_units": 3.552713678800501e-15
+  },
+  {
+    "tag": "CaRT_CAMELS_US_01022500_qj",
+    "engine": "cpp",
+    "reference": true,
+    "flux_max_mm": 0.0,
+    "closure_max_mm": 2.842170943040401e-14,
+    "status": "ok",
+    "state_max_native_units": 0.0
+  },
+  {
+    "tag": "CaRT_CAMELS_US_01022500_qj",
+    "engine": "python",
+    "flux_max_mm": 1.7763568394002505e-15,
+    "closure_max_mm": 2.842170943040401e-14,
+    "status": "ok",
+    "state_max_native_units": 7.105427357601002e-15
+  },
+  {
+    "tag": "CaRT_CAMELS_US_01022500_qj",
+    "engine": "julia",
+    "flux_max_mm": 1.7763568394002505e-15,
+    "closure_max_mm": 2.842170943040401e-14,
+    "status": "ok",
+    "state_max_native_units": 1.7763568394002505e-15
+  },
+  {
+    "tag": "CaRT_CAMELS_US_01022500_qj",
+    "engine": "r",
+    "flux_max_mm": 1.3322676295501878e-15,
+    "closure_max_mm": 2.842170943040401e-14,
+    "status": "ok",
+    "state_max_native_units": 1.0658141036401503e-14
+  },
+  {
+    "tag": "CaRT_CAMELS_US_01022500_qj",
+    "engine": "fortran",
+    "flux_max_mm": 5.551115123125783e-17,
+    "closure_max_mm": 2.842170943040401e-14,
+    "status": "ok",
+    "state_max_native_units": 0.0
+  },
+  {
+    "tag": "CaRTplus_CAMELS_AU_912101A_qj",
+    "engine": "cpp",
+    "reference": true,
+    "flux_max_mm": 0.0,
+    "closure_max_mm": 1.1368683772161603e-13,
+    "status": "ok",
+    "state_max_native_units": 0.0
+  },
+  {
+    "tag": "CaRTplus_CAMELS_AU_912101A_qj",
+    "engine": "python",
+    "flux_max_mm": 8.881784197001252e-16,
+    "closure_max_mm": 1.1368683772161603e-13,
+    "status": "ok",
+    "state_max_native_units": 3.552713678800501e-15
+  },
+  {
+    "tag": "CaRTplus_CAMELS_AU_912101A_qj",
+    "engine": "julia",
+    "flux_max_mm": 8.881784197001252e-16,
+    "closure_max_mm": 1.7053025658242404e-13,
+    "status": "ok",
+    "state_max_native_units": 7.105427357601002e-15
+  },
+  {
+    "tag": "CaRTplus_CAMELS_AU_912101A_qj",
+    "engine": "r",
+    "flux_max_mm": 8.881784197001252e-16,
+    "closure_max_mm": 1.1368683772161603e-13,
+    "status": "ok",
+    "state_max_native_units": 2.1316282072803006e-14
+  },
+  {
+    "tag": "CaRTplus_CAMELS_AU_912101A_qj",
+    "engine": "fortran",
+    "flux_max_mm": 8.881784197001252e-16,
+    "closure_max_mm": 1.7053025658242404e-13,
+    "status": "ok",
+    "state_max_native_units": 7.105427357601002e-15
+  },
+  {
+    "tag": "CaRTplus_CAMELS_GB_10002_qj",
+    "engine": "cpp",
+    "reference": true,
+    "flux_max_mm": 0.0,
+    "closure_max_mm": 5.684341886080802e-14,
+    "status": "ok",
+    "state_max_native_units": 0.0
+  },
+  {
+    "tag": "CaRTplus_CAMELS_GB_10002_qj",
+    "engine": "python",
+    "flux_max_mm": 1.7763568394002505e-15,
+    "closure_max_mm": 5.684341886080802e-14,
+    "status": "ok",
+    "state_max_native_units": 7.105427357601002e-15
+  },
+  {
+    "tag": "CaRTplus_CAMELS_GB_10002_qj",
+    "engine": "julia",
+    "flux_max_mm": 1.7763568394002505e-15,
+    "closure_max_mm": 8.526512829121202e-14,
+    "status": "ok",
+    "state_max_native_units": 1.0658141036401503e-14
+  },
+  {
+    "tag": "CaRTplus_CAMELS_GB_10002_qj",
+    "engine": "r",
+    "flux_max_mm": 1.3322676295501878e-15,
+    "closure_max_mm": 5.684341886080802e-14,
+    "status": "ok",
+    "state_max_native_units": 3.552713678800501e-15
+  },
+  {
+    "tag": "CaRTplus_CAMELS_GB_10002_qj",
+    "engine": "fortran",
+    "flux_max_mm": 6.217248937900877e-15,
+    "closure_max_mm": 1.1368683772161603e-13,
+    "status": "ok",
+    "state_max_native_units": 3.126388037344441e-13
+  },
+  {
+    "tag": "CaRTplus_CAMELS_US_01022500_qj",
+    "engine": "cpp",
+    "reference": true,
+    "flux_max_mm": 0.0,
+    "closure_max_mm": 1.1368683772161603e-13,
+    "status": "ok",
+    "state_max_native_units": 0.0
+  },
+  {
+    "tag": "CaRTplus_CAMELS_US_01022500_qj",
+    "engine": "python",
+    "flux_max_mm": 8.881784197001252e-16,
+    "closure_max_mm": 1.4210854715202004e-13,
+    "status": "ok",
+    "state_max_native_units": 3.552713678800501e-15
+  },
+  {
+    "tag": "CaRTplus_CAMELS_US_01022500_qj",
+    "engine": "julia",
+    "flux_max_mm": 8.881784197001252e-16,
+    "closure_max_mm": 1.1368683772161603e-13,
+    "status": "ok",
+    "state_max_native_units": 3.552713678800501e-15
+  },
+  {
+    "tag": "CaRTplus_CAMELS_US_01022500_qj",
+    "engine": "r",
+    "flux_max_mm": 1.3322676295501878e-15,
+    "closure_max_mm": 1.1368683772161603e-13,
+    "status": "ok",
+    "state_max_native_units": 2.842170943040401e-14
+  },
+  {
+    "tag": "CaRTplus_CAMELS_US_01022500_qj",
+    "engine": "fortran",
+    "flux_max_mm": 6.661338147750939e-16,
+    "closure_max_mm": 1.1368683772161603e-13,
+    "status": "ok",
+    "state_max_native_units": 3.552713678800501e-15
+  }
+]

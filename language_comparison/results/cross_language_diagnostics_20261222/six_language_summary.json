@@ -1,0 +1,1043 @@
+{
+  "date": "2026-12-22",
+  "matlab_version": "R2026a Update 2 (26.1.0.3251617)",
+  "matlab_execution": "User-run MATLAB desktop session; raw output MAT files independently checked in Python.",
+  "sources": [
+    "final_joint/summary.json",
+    "sequential/summary.json",
+    "matlab_desktop/summary.json"
+  ],
+  "ode": {
+    "runs": 36,
+    "days": 8,
+    "records": [
+      {
+        "tag": "CaRT_CAMELS_AU_912101A_qj",
+        "engine": "cpp",
+        "reference": true,
+        "q_max_mm": 0.0,
+        "j_relative": 1.5929632261265692e-16,
+        "counts": [
+          133,
+          31,
+          1984
+        ],
+        "state_max_native_units": 0.0,
+        "flux_max_mm": 0.0,
+        "closure_max_mm": 1.1368683772161603e-13,
+        "status": "ok"
+      },
+      {
+        "tag": "CaRT_CAMELS_AU_912101A_qj",
+        "engine": "python",
+        "q_max_mm": 3.3306690738754696e-16,
+        "j_relative": 1.4542431897239221e-15,
+        "counts": [
+          133,
+          31,
+          1984
+        ],
+        "state_max_native_units": 3.552713678800501e-15,
+        "flux_max_mm": 3.3306690738754696e-16,
+        "closure_max_mm": 1.1368683772161603e-13,
+        "status": "ok"
+      },
+      {
+        "tag": "CaRT_CAMELS_AU_912101A_qj",
+        "engine": "julia",
+        "q_max_mm": 1.1102230246251565e-15,
+        "j_relative": 4.860171399657561e-16,
+        "counts": [
+          133,
+          31,
+          1984
+        ],
+        "state_max_native_units": 3.552713678800501e-15,
+        "flux_max_mm": 1.1102230246251565e-15,
+        "closure_max_mm": 8.526512829121202e-14,
+        "status": "ok"
+      },
+      {
+        "tag": "CaRT_CAMELS_AU_912101A_qj",
+        "engine": "r",
+        "q_max_mm": 4.440892098500626e-16,
+        "j_relative": 1.788801662050391e-15,
+        "counts": [
+          133,
+          31,
+          1984
+        ],
+        "state_max_native_units": 7.105427357601002e-15,
+        "flux_max_mm": 4.440892098500626e-16,
+        "closure_max_mm": 8.526512829121202e-14,
+        "status": "ok"
+      },
+      {
+        "tag": "CaRT_CAMELS_AU_912101A_qj",
+        "engine": "fortran",
+        "q_max_mm": 1.1102230246251565e-15,
+        "j_relative": 1.820441863707724e-15,
+        "counts": [
+          133,
+          31,
+          1984
+        ],
+        "state_max_native_units": 3.552713678800501e-15,
+        "flux_max_mm": 1.1102230246251565e-15,
+        "closure_max_mm": 8.526512829121202e-14,
+        "status": "ok"
+      },
+      {
+        "tag": "CaRT_CAMELS_GB_10002_qj",
+        "engine": "cpp",
+        "reference": true,
+        "q_max_mm": 0.0,
+        "j_relative": 1.7735397246066413e-16,
+        "counts": [
+          180,
+          13,
+          2332
+        ],
+        "state_max_native_units": 0.0,
+        "flux_max_mm": 0.0,
+        "closure_max_mm": 8.526512829121202e-14,
+        "status": "ok"
+      },
+      {
+        "tag": "CaRT_CAMELS_GB_10002_qj",
+        "engine": "python",
+        "q_max_mm": 8.881784197001252e-16,
+        "j_relative": 1.4583169098521595e-15,
+        "counts": [
+          180,
+          13,
+          2332
+        ],
+        "state_max_native_units": 3.552713678800501e-15,
+        "flux_max_mm": 8.881784197001252e-16,
+        "closure_max_mm": 8.526512829121202e-14,
+        "status": "ok"
+      },
+      {
+        "tag": "CaRT_CAMELS_GB_10002_qj",
+        "engine": "julia",
+        "q_max_mm": 1.3322676295501878e-15,
+        "j_relative": 5.752025207800519e-16,
+        "counts": [
+          180,
+          13,
+          2332
+        ],
+        "state_max_native_units": 3.552713678800501e-15,
+        "flux_max_mm": 1.3322676295501878e-15,
+        "closure_max_mm": 1.4210854715202004e-13,
+        "status": "ok"
+      },
+      {
+        "tag": "CaRT_CAMELS_GB_10002_qj",
+        "engine": "r",
+        "q_max_mm": 1.3322676295501878e-15,
+        "j_relative": 1.3450356782532001e-15,
+        "counts": [
+          180,
+          13,
+          2332
+        ],
+        "state_max_native_units": 3.552713678800501e-15,
+        "flux_max_mm": 1.3322676295501878e-15,
+        "closure_max_mm": 1.4210854715202004e-13,
+        "status": "ok"
+      },
+      {
+        "tag": "CaRT_CAMELS_GB_10002_qj",
+        "engine": "fortran",
+        "q_max_mm": 8.881784197001252e-16,
+        "j_relative": 1.0610776947356497e-15,
+        "counts": [
+          180,
+          13,
+          2332
+        ],
+        "state_max_native_units": 3.552713678800501e-15,
+        "flux_max_mm": 8.881784197001252e-16,
+        "closure_max_mm": 1.4210854715202004e-13,
+        "status": "ok"
+      },
+      {
+        "tag": "CaRT_CAMELS_US_01022500_qj",
+        "engine": "cpp",
+        "reference": true,
+        "q_max_mm": 0.0,
+        "j_relative": 0.0,
+        "counts": [
+          64,
+          0,
+          784
+        ],
+        "state_max_native_units": 0.0,
+        "flux_max_mm": 0.0,
+        "closure_max_mm": 2.842170943040401e-14,
+        "status": "ok"
+      },
+      {
+        "tag": "CaRT_CAMELS_US_01022500_qj",
+        "engine": "python",
+        "q_max_mm": 1.7763568394002505e-15,
+        "j_relative": 1.942287068754612e-15,
+        "counts": [
+          64,
+          0,
+          784
+        ],
+        "state_max_native_units": 7.105427357601002e-15,
+        "flux_max_mm": 1.7763568394002505e-15,
+        "closure_max_mm": 2.842170943040401e-14,
+        "status": "ok"
+      },
+      {
+        "tag": "CaRT_CAMELS_US_01022500_qj",
+        "engine": "julia",
+        "q_max_mm": 1.7763568394002505e-15,
+        "j_relative": 2.2173043784398147e-16,
+        "counts": [
+          64,
+          0,
+          784
+        ],
+        "state_max_native_units": 1.7763568394002505e-15,
+        "flux_max_mm": 1.7763568394002505e-15,
+        "closure_max_mm": 2.842170943040401e-14,
+        "status": "ok"
+      },
+      {
+        "tag": "CaRT_CAMELS_US_01022500_qj",
+        "engine": "r",
+        "q_max_mm": 1.3322676295501878e-15,
+        "j_relative": 1.817021795866792e-15,
+        "counts": [
+          64,
+          0,
+          784
+        ],
+        "state_max_native_units": 1.0658141036401503e-14,
+        "flux_max_mm": 1.3322676295501878e-15,
+        "closure_max_mm": 2.842170943040401e-14,
+        "status": "ok"
+      },
+      {
+        "tag": "CaRT_CAMELS_US_01022500_qj",
+        "engine": "fortran",
+        "q_max_mm": 0.0,
+        "j_relative": 1.9574909619202926e-15,
+        "counts": [
+          64,
+          0,
+          784
+        ],
+        "state_max_native_units": 0.0,
+        "flux_max_mm": 5.551115123125783e-17,
+        "closure_max_mm": 2.842170943040401e-14,
+        "status": "ok"
+      },
+      {
+        "tag": "CaRTplus_CAMELS_AU_912101A_qj",
+        "engine": "cpp",
+        "reference": true,
+        "q_max_mm": 0.0,
+        "j_relative": 1.506550643199022e-17,
+        "counts": [
+          479,
+          246,
+          8716
+        ],
+        "state_max_native_units": 0.0,
+        "flux_max_mm": 0.0,
+        "closure_max_mm": 1.1368683772161603e-13,
+        "status": "ok"
+      },
+      {
+        "tag": "CaRTplus_CAMELS_AU_912101A_qj",
+        "engine": "python",
+        "q_max_mm": 4.440892098500626e-16,
+        "j_relative": 5.025003808685203e-16,
+        "counts": [
+          479,
+          246,
+          8716
+        ],
+        "state_max_native_units": 3.552713678800501e-15,
+        "flux_max_mm": 8.881784197001252e-16,
+        "closure_max_mm": 1.1368683772161603e-13,
+        "status": "ok"
+      },
+      {
+        "tag": "CaRTplus_CAMELS_AU_912101A_qj",
+        "engine": "julia",
+        "q_max_mm": 8.881784197001252e-16,
+        "j_relative": 3.5959407747974683e-16,
+        "counts": [
+          479,
+          246,
+          8716
+        ],
+        "state_max_native_units": 7.105427357601002e-15,
+        "flux_max_mm": 8.881784197001252e-16,
+        "closure_max_mm": 1.7053025658242404e-13,
+        "status": "ok"
+      },
+      {
+        "tag": "CaRTplus_CAMELS_AU_912101A_qj",
+        "engine": "r",
+        "q_max_mm": 6.661338147750939e-16,
+        "j_relative": 5.006029045712863e-16,
+        "counts": [
+          479,
+          246,
+          8716
+        ],
+        "state_max_native_units": 2.1316282072803006e-14,
+        "flux_max_mm": 8.881784197001252e-16,
+        "closure_max_mm": 1.1368683772161603e-13,
+        "status": "ok"
+      },
+      {
+        "tag": "CaRTplus_CAMELS_AU_912101A_qj",
+        "engine": "fortran",
+        "q_max_mm": 4.440892098500626e-16,
+        "j_relative": 4.940302233279156e-16,
+        "counts": [
+          479,
+          246,
+          8716
+        ],
+        "state_max_native_units": 7.105427357601002e-15,
+        "flux_max_mm": 8.881784197001252e-16,
+        "closure_max_mm": 1.7053025658242404e-13,
+        "status": "ok"
+      },
+      {
+        "tag": "CaRTplus_CAMELS_GB_10002_qj",
+        "engine": "cpp",
+        "reference": true,
+        "q_max_mm": 0.0,
+        "j_relative": 7.447582888476582e-18,
+        "counts": [
+          260,
+          91,
+          4228
+        ],
+        "state_max_native_units": 0.0,
+        "flux_max_mm": 0.0,
+        "closure_max_mm": 5.684341886080802e-14,
+        "status": "ok"
+      },
+      {
+        "tag": "CaRTplus_CAMELS_GB_10002_qj",
+        "engine": "python",
+        "q_max_mm": 1.7763568394002505e-15,
+        "j_relative": 6.382473682651964e-16,
+        "counts": [
+          260,
+          91,
+          4228
+        ],
+        "state_max_native_units": 7.105427357601002e-15,
+        "flux_max_mm": 1.7763568394002505e-15,
+        "closure_max_mm": 5.684341886080802e-14,
+        "status": "ok"
+      },
+      {
+        "tag": "CaRTplus_CAMELS_GB_10002_qj",
+        "engine": "julia",
+        "q_max_mm": 1.7763568394002505e-15,
+        "j_relative": 8.824922341858058e-16,
+        "counts": [
+          260,
+          91,
+          4228
+        ],
+        "state_max_native_units": 1.0658141036401503e-14,
+        "flux_max_mm": 1.7763568394002505e-15,
+        "closure_max_mm": 8.526512829121202e-14,
+        "status": "ok"
+      },
+      {
+        "tag": "CaRTplus_CAMELS_GB_10002_qj",
+        "engine": "r",
+        "q_max_mm": 8.881784197001252e-16,
+        "j_relative": 6.677109450966063e-16,
+        "counts": [
+          260,
+          91,
+          4228
+        ],
+        "state_max_native_units": 3.552713678800501e-15,
+        "flux_max_mm": 1.3322676295501878e-15,
+        "closure_max_mm": 5.684341886080802e-14,
+        "status": "ok"
+      },
+      {
+        "tag": "CaRTplus_CAMELS_GB_10002_qj",
+        "engine": "fortran",
+        "q_max_mm": 6.217248937900877e-15,
+        "j_relative": 1.864179462857274e-14,
+        "counts": [
+          260,
+          91,
+          4228
+        ],
+        "state_max_native_units": 3.126388037344441e-13,
+        "flux_max_mm": 6.217248937900877e-15,
+        "closure_max_mm": 1.1368683772161603e-13,
+        "status": "ok"
+      },
+      {
+        "tag": "CaRTplus_CAMELS_US_01022500_qj",
+        "engine": "cpp",
+        "reference": true,
+        "q_max_mm": 0.0,
+        "j_relative": 1.4304641117957e-17,
+        "counts": [
+          236,
+          104,
+          4096
+        ],
+        "state_max_native_units": 0.0,
+        "flux_max_mm": 0.0,
+        "closure_max_mm": 1.1368683772161603e-13,
+        "status": "ok"
+      },
+      {
+        "tag": "CaRTplus_CAMELS_US_01022500_qj",
+        "engine": "python",
+        "q_max_mm": 6.661338147750939e-16,
+        "j_relative": 6.071182292977727e-16,
+        "counts": [
+          236,
+          104,
+          4096
+        ],
+        "state_max_native_units": 3.552713678800501e-15,
+        "flux_max_mm": 8.881784197001252e-16,
+        "closure_max_mm": 1.4210854715202004e-13,
+        "status": "ok"
+      },
+      {
+        "tag": "CaRTplus_CAMELS_US_01022500_qj",
+        "engine": "julia",
+        "q_max_mm": 0.0,
+        "j_relative": 3.46224394206674e-16,
+        "counts": [
+          236,
+          104,
+          4096
+        ],
+        "state_max_native_units": 3.552713678800501e-15,
+        "flux_max_mm": 8.881784197001252e-16,
+        "closure_max_mm": 1.1368683772161603e-13,
+        "status": "ok"
+      },
+      {
+        "tag": "CaRTplus_CAMELS_US_01022500_qj",
+        "engine": "r",
+        "q_max_mm": 4.440892098500626e-16,
+        "j_relative": 7.039434346633935e-16,
+        "counts": [
+          236,
+          104,
+          4096
+        ],
+        "state_max_native_units": 2.842170943040401e-14,
+        "flux_max_mm": 1.3322676295501878e-15,
+        "closure_max_mm": 1.1368683772161603e-13,
+        "status": "ok"
+      },
+      {
+        "tag": "CaRTplus_CAMELS_US_01022500_qj",
+        "engine": "fortran",
+        "q_max_mm": 2.220446049250313e-16,
+        "j_relative": 5.596834782485106e-16,
+        "counts": [
+          236,
+          104,
+          4096
+        ],
+        "state_max_native_units": 3.552713678800501e-15,
+        "flux_max_mm": 6.661338147750939e-16,
+        "closure_max_mm": 1.1368683772161603e-13,
+        "status": "ok"
+      },
+      {
+        "tag": "CaRT_CAMELS_AU_912101A_qj",
+        "status": "ok",
+        "q_max_mm": 4.440892098500626e-16,
+        "j_relative": 1.7471842023044366e-15,
+        "state_max_native_units": 7.105427357601002e-15,
+        "flux_max_mm": 4.440892098500626e-16,
+        "closure_max_mm": 1.7053025658242404e-13,
+        "anchor_max_mm": null,
+        "counts": [
+          133,
+          31,
+          1984
+        ],
+        "countref": [
+          133,
+          31,
+          1984
+        ],
+        "error": "",
+        "engine": "matlab",
+        "source": "matlab_desktop/summary.json"
+      },
+      {
+        "tag": "CaRT_CAMELS_GB_10002_qj",
+        "status": "ok",
+        "q_max_mm": 8.881784197001252e-16,
+        "j_relative": 1.2280574729571097e-15,
+        "state_max_native_units": 3.552713678800501e-15,
+        "flux_max_mm": 8.881784197001252e-16,
+        "closure_max_mm": 1.7053025658242404e-13,
+        "anchor_max_mm": null,
+        "counts": [
+          180,
+          13,
+          2332
+        ],
+        "countref": [
+          180,
+          13,
+          2332
+        ],
+        "error": "",
+        "engine": "matlab",
+        "source": "matlab_desktop/summary.json"
+      },
+      {
+        "tag": "CaRT_CAMELS_US_01022500_qj",
+        "status": "ok",
+        "q_max_mm": 1.2212453270876722e-15,
+        "j_relative": 1.7701058437965034e-15,
+        "state_max_native_units": 1.0658141036401503e-14,
+        "flux_max_mm": 1.2212453270876722e-15,
+        "closure_max_mm": 2.842170943040401e-14,
+        "anchor_max_mm": null,
+        "counts": [
+          64,
+          0,
+          784
+        ],
+        "countref": [
+          64,
+          0,
+          784
+        ],
+        "error": "",
+        "engine": "matlab",
+        "source": "matlab_desktop/summary.json"
+      },
+      {
+        "tag": "CaRTplus_CAMELS_AU_912101A_qj",
+        "status": "ok",
+        "q_max_mm": 4.440892098500626e-16,
+        "j_relative": 5.527987324593916e-16,
+        "state_max_native_units": 7.105427357601002e-15,
+        "flux_max_mm": 8.881784197001252e-16,
+        "closure_max_mm": 1.1368683772161603e-13,
+        "anchor_max_mm": null,
+        "counts": [
+          479,
+          246,
+          8716
+        ],
+        "countref": [
+          479,
+          246,
+          8716
+        ],
+        "error": "",
+        "engine": "matlab",
+        "source": "matlab_desktop/summary.json"
+      },
+      {
+        "tag": "CaRTplus_CAMELS_GB_10002_qj",
+        "status": "ok",
+        "q_max_mm": 8.881784197001252e-16,
+        "j_relative": 8.504440505241809e-16,
+        "state_max_native_units": 1.0658141036401503e-14,
+        "flux_max_mm": 8.881784197001252e-16,
+        "closure_max_mm": 8.526512829121202e-14,
+        "anchor_max_mm": null,
+        "counts": [
+          260,
+          91,
+          4228
+        ],
+        "countref": [
+          260,
+          91,
+          4228
+        ],
+        "error": "",
+        "engine": "matlab",
+        "source": "matlab_desktop/summary.json"
+      },
+      {
+        "tag": "CaRTplus_CAMELS_US_01022500_qj",
+        "status": "ok",
+        "q_max_mm": 3.3306690738754696e-16,
+        "j_relative": 5.468570478610385e-16,
+        "state_max_native_units": 3.552713678800501e-15,
+        "flux_max_mm": 1.3322676295501878e-15,
+        "closure_max_mm": 1.4210854715202004e-13,
+        "anchor_max_mm": null,
+        "counts": [
+          236,
+          104,
+          4096
+        ],
+        "countref": [
+          236,
+          104,
+          4096
+        ],
+        "error": "",
+        "engine": "matlab",
+        "source": "matlab_desktop/summary.json"
+      }
+    ]
+  },
+  "sequential": {
+    "comparisons_to_cpp": 30,
+    "cpp_reference_cases": 6,
+    "days": 30,
+    "records": [
+      {
+        "tag": "CaRT_CAMELS_AU_912101A_qj",
+        "engine": "python",
+        "q_max_mm": 3.469446951953614e-16,
+        "j_relative": 2.6542618909162197e-15,
+        "anchor_max_mm": 2.842170943040401e-14,
+        "anchor_layout": [
+          3
+        ],
+        "native_anchor_layout": [
+          3
+        ],
+        "status": "ok"
+      },
+      {
+        "tag": "CaRT_CAMELS_AU_912101A_qj",
+        "engine": "julia",
+        "q_max_mm": 3.3306690738754696e-16,
+        "j_relative": 2.717065771895646e-15,
+        "anchor_max_mm": 2.842170943040401e-14,
+        "anchor_layout": [
+          3
+        ],
+        "native_anchor_layout": [
+          3
+        ],
+        "status": "ok"
+      },
+      {
+        "tag": "CaRT_CAMELS_AU_912101A_qj",
+        "engine": "r",
+        "q_max_mm": 3.3306690738754696e-16,
+        "j_relative": 2.65552143577429e-15,
+        "anchor_max_mm": 2.842170943040401e-14,
+        "anchor_layout": [
+          3
+        ],
+        "native_anchor_layout": [
+          3
+        ],
+        "status": "ok"
+      },
+      {
+        "tag": "CaRT_CAMELS_AU_912101A_qj",
+        "engine": "fortran",
+        "q_max_mm": 2.7755575615628914e-17,
+        "j_relative": 3.939407599178354e-16,
+        "anchor_max_mm": 0.0,
+        "anchor_layout": [
+          3
+        ],
+        "native_anchor_layout": [
+          3
+        ],
+        "status": "ok"
+      },
+      {
+        "tag": "CaRT_CAMELS_GB_10002_qj",
+        "engine": "python",
+        "q_max_mm": 8.881784197001252e-16,
+        "j_relative": 5.976032022447119e-16,
+        "anchor_max_mm": 0.0,
+        "anchor_layout": [
+          3
+        ],
+        "native_anchor_layout": [
+          3
+        ],
+        "status": "ok"
+      },
+      {
+        "tag": "CaRT_CAMELS_GB_10002_qj",
+        "engine": "julia",
+        "q_max_mm": 8.881784197001252e-16,
+        "j_relative": 4.802759540952867e-16,
+        "anchor_max_mm": 7.105427357601002e-15,
+        "anchor_layout": [
+          3
+        ],
+        "native_anchor_layout": [
+          3
+        ],
+        "status": "ok"
+      },
+      {
+        "tag": "CaRT_CAMELS_GB_10002_qj",
+        "engine": "r",
+        "q_max_mm": 8.881784197001252e-16,
+        "j_relative": 6.6725155890576035e-16,
+        "anchor_max_mm": 7.105427357601002e-15,
+        "anchor_layout": [
+          3
+        ],
+        "native_anchor_layout": [
+          3
+        ],
+        "status": "ok"
+      },
+      {
+        "tag": "CaRT_CAMELS_GB_10002_qj",
+        "engine": "fortran",
+        "q_max_mm": 2.220446049250313e-16,
+        "j_relative": 6.556941564535492e-16,
+        "anchor_max_mm": 0.0,
+        "anchor_layout": [
+          3
+        ],
+        "native_anchor_layout": [
+          3
+        ],
+        "status": "ok"
+      },
+      {
+        "tag": "CaRT_CAMELS_US_01022500_qj",
+        "engine": "python",
+        "q_max_mm": 5.551115123125783e-17,
+        "j_relative": 5.3831201817411e-16,
+        "anchor_max_mm": 1.7763568394002505e-15,
+        "anchor_layout": [
+          3
+        ],
+        "native_anchor_layout": [
+          3
+        ],
+        "status": "ok"
+      },
+      {
+        "tag": "CaRT_CAMELS_US_01022500_qj",
+        "engine": "julia",
+        "q_max_mm": 5.551115123125783e-17,
+        "j_relative": 3.3137129541567114e-16,
+        "anchor_max_mm": 0.0,
+        "anchor_layout": [
+          3
+        ],
+        "native_anchor_layout": [
+          3
+        ],
+        "status": "ok"
+      },
+      {
+        "tag": "CaRT_CAMELS_US_01022500_qj",
+        "engine": "r",
+        "q_max_mm": 1.1102230246251565e-16,
+        "j_relative": 4.779900952189863e-16,
+        "anchor_max_mm": 0.0,
+        "anchor_layout": [
+          3
+        ],
+        "native_anchor_layout": [
+          3
+        ],
+        "status": "ok"
+      },
+      {
+        "tag": "CaRT_CAMELS_US_01022500_qj",
+        "engine": "fortran",
+        "q_max_mm": 2.7755575615628914e-17,
+        "j_relative": 4.2474956932653887e-16,
+        "anchor_max_mm": 0.0,
+        "anchor_layout": [
+          3
+        ],
+        "native_anchor_layout": [
+          3
+        ],
+        "status": "ok"
+      },
+      {
+        "tag": "CaRTplus_CAMELS_AU_912101A_qj",
+        "engine": "python",
+        "q_max_mm": 5.551115123125783e-17,
+        "j_relative": 1.8708402667786296e-16,
+        "anchor_max_mm": 2.6645352591003757e-15,
+        "anchor_layout": [
+          7
+        ],
+        "native_anchor_layout": [
+          7
+        ],
+        "status": "ok"
+      },
+      {
+        "tag": "CaRTplus_CAMELS_AU_912101A_qj",
+        "engine": "julia",
+        "q_max_mm": 2.7755575615628914e-17,
+        "j_relative": 1.439097740245217e-16,
+        "anchor_max_mm": 2.6645352591003757e-15,
+        "anchor_layout": [
+          7
+        ],
+        "native_anchor_layout": [
+          7
+        ],
+        "status": "ok"
+      },
+      {
+        "tag": "CaRTplus_CAMELS_AU_912101A_qj",
+        "engine": "r",
+        "q_max_mm": 1.3877787807814457e-17,
+        "j_relative": 9.5580255599537e-17,
+        "anchor_max_mm": 0.0,
+        "anchor_layout": [
+          7
+        ],
+        "native_anchor_layout": [
+          7
+        ],
+        "status": "ok"
+      },
+      {
+        "tag": "CaRTplus_CAMELS_AU_912101A_qj",
+        "engine": "fortran",
+        "q_max_mm": 1.3877787807814457e-17,
+        "j_relative": 9.158110922249158e-17,
+        "anchor_max_mm": 0.0,
+        "anchor_layout": [
+          7
+        ],
+        "native_anchor_layout": [
+          7
+        ],
+        "status": "ok"
+      },
+      {
+        "tag": "CaRTplus_CAMELS_GB_10002_qj",
+        "engine": "python",
+        "q_max_mm": 6.661338147750939e-16,
+        "j_relative": 5.001574474514327e-16,
+        "anchor_max_mm": 4.263256414560601e-14,
+        "anchor_layout": [
+          7
+        ],
+        "native_anchor_layout": [
+          7
+        ],
+        "status": "ok"
+      },
+      {
+        "tag": "CaRTplus_CAMELS_GB_10002_qj",
+        "engine": "julia",
+        "q_max_mm": 6.661338147750939e-16,
+        "j_relative": 3.859232961386706e-16,
+        "anchor_max_mm": 4.263256414560601e-14,
+        "anchor_layout": [
+          7
+        ],
+        "native_anchor_layout": [
+          7
+        ],
+        "status": "ok"
+      },
+      {
+        "tag": "CaRTplus_CAMELS_GB_10002_qj",
+        "engine": "r",
+        "q_max_mm": 8.881784197001252e-16,
+        "j_relative": 4.0630789103036276e-16,
+        "anchor_max_mm": 4.263256414560601e-14,
+        "anchor_layout": [
+          7
+        ],
+        "native_anchor_layout": [
+          7
+        ],
+        "status": "ok"
+      },
+      {
+        "tag": "CaRTplus_CAMELS_GB_10002_qj",
+        "engine": "fortran",
+        "q_max_mm": 8.881784197001252e-16,
+        "j_relative": 3.532528788243287e-16,
+        "anchor_max_mm": 1.1102230246251565e-16,
+        "anchor_layout": [
+          7
+        ],
+        "native_anchor_layout": [
+          7
+        ],
+        "status": "ok"
+      },
+      {
+        "tag": "CaRTplus_CAMELS_US_01022500_qj",
+        "engine": "python",
+        "q_max_mm": 2.7755575615628914e-17,
+        "j_relative": 6.513916896996324e-17,
+        "anchor_max_mm": 6.938893903907228e-18,
+        "anchor_layout": [
+          7
+        ],
+        "native_anchor_layout": [
+          7
+        ],
+        "status": "ok"
+      },
+      {
+        "tag": "CaRTplus_CAMELS_US_01022500_qj",
+        "engine": "julia",
+        "q_max_mm": 1.1102230246251565e-16,
+        "j_relative": 1.329206302843419e-16,
+        "anchor_max_mm": 7.105427357601002e-15,
+        "anchor_layout": [
+          7
+        ],
+        "native_anchor_layout": [
+          7
+        ],
+        "status": "ok"
+      },
+      {
+        "tag": "CaRTplus_CAMELS_US_01022500_qj",
+        "engine": "r",
+        "q_max_mm": 2.7755575615628914e-17,
+        "j_relative": 6.325501986569742e-17,
+        "anchor_max_mm": 0.0,
+        "anchor_layout": [
+          7
+        ],
+        "native_anchor_layout": [
+          7
+        ],
+        "status": "ok"
+      },
+      {
+        "tag": "CaRTplus_CAMELS_US_01022500_qj",
+        "engine": "fortran",
+        "q_max_mm": 2.7755575615628914e-17,
+        "j_relative": 6.460474966184882e-17,
+        "anchor_max_mm": 0.0,
+        "anchor_layout": [
+          7
+        ],
+        "native_anchor_layout": [
+          7
+        ],
+        "status": "ok"
+      },
+      {
+        "tag": "CaRT_CAMELS_AU_912101A_qj",
+        "status": "ok",
+        "q_max_mm": 3.3306690738754696e-16,
+        "j_relative": 2.648564098319422e-15,
+        "state_max_native_units": null,
+        "flux_max_mm": null,
+        "closure_max_mm": null,
+        "anchor_max_mm": 2.842170943040401e-14,
+        "counts": [],
+        "countref": [],
+        "error": "",
+        "engine": "matlab",
+        "source": "matlab_desktop/summary.json"
+      },
+      {
+        "tag": "CaRT_CAMELS_GB_10002_qj",
+        "status": "ok",
+        "q_max_mm": 8.881784197001252e-16,
+        "j_relative": 4.864702043519481e-16,
+        "state_max_native_units": null,
+        "flux_max_mm": null,
+        "closure_max_mm": null,
+        "anchor_max_mm": 0,
+        "counts": [],
+        "countref": [],
+        "error": "",
+        "engine": "matlab",
+        "source": "matlab_desktop/summary.json"
+      },
+      {
+        "tag": "CaRT_CAMELS_US_01022500_qj",
+        "status": "ok",
+        "q_max_mm": 5.551115123125783e-17,
+        "j_relative": 5.407174352800357e-16,
+        "state_max_native_units": null,
+        "flux_max_mm": null,
+        "closure_max_mm": null,
+        "anchor_max_mm": 1.7763568394002505e-15,
+        "counts": [],
+        "countref": [],
+        "error": "",
+        "engine": "matlab",
+        "source": "matlab_desktop/summary.json"
+      },
+      {
+        "tag": "CaRTplus_CAMELS_AU_912101A_qj",
+        "status": "ok",
+        "q_max_mm": 2.7755575615628914e-17,
+        "j_relative": 1.6784653618825836e-16,
+        "state_max_native_units": null,
+        "flux_max_mm": null,
+        "closure_max_mm": null,
+        "anchor_max_mm": 2.6645352591003757e-15,
+        "counts": [],
+        "countref": [],
+        "error": "",
+        "engine": "matlab",
+        "source": "matlab_desktop/summary.json"
+      },
+      {
+        "tag": "CaRTplus_CAMELS_GB_10002_qj",
+        "status": "ok",
+        "q_max_mm": 1.1102230246251565e-15,
+        "j_relative": 4.569462313864081e-16,
+        "state_max_native_units": null,
+        "flux_max_mm": null,
+        "closure_max_mm": null,
+        "anchor_max_mm": 4.263256414560601e-14,
+        "counts": [],
+        "countref": [],
+        "error": "",
+        "engine": "matlab",
+        "source": "matlab_desktop/summary.json"
+      },
+      {
+        "tag": "CaRTplus_CAMELS_US_01022500_qj",
+        "status": "ok",
+        "q_max_mm": 2.7755575615628914e-17,
+        "j_relative": 6.957061322280324e-17,
+        "state_max_native_units": null,
+        "flux_max_mm": null,
+        "closure_max_mm": null,
+        "anchor_max_mm": 6.938893903907228e-18,
+        "counts": [],
+        "countref": [],
+        "error": "",
+        "engine": "matlab",
+        "source": "matlab_desktop/summary.json"
+      }
+    ]
+  }
+}
