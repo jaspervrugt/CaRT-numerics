@@ -1,0 +1,68 @@
+{
+  "CAMELS_GB": {
+    "attempted": 1000,
+    "finite_pairs": 1000,
+    "negative": {
+      "s": 5,
+      "o": 0
+    },
+    "periods": {
+      "train": {
+        "nse_pairs": 1000,
+        "median_rmse": 0.2962000996132955,
+        "p95_rmse": 2.8686212537539344,
+        "median_abs_nse": 0.07646691024641344
+      },
+      "evaluation": {
+        "nse_pairs": 998,
+        "median_rmse": 0.29737799320170444,
+        "p95_rmse": 2.878978238661808,
+        "median_abs_nse": 0.07456998411215504
+      }
+    }
+  },
+  "CAMELS_US": {
+    "attempted": 1000,
+    "finite_pairs": 1000,
+    "negative": {
+      "s": 6,
+      "o": 0
+    },
+    "periods": {
+      "train": {
+        "nse_pairs": 1000,
+        "median_rmse": 0.34929398298925174,
+        "p95_rmse": 3.6787787470198103,
+        "median_abs_nse": 0.06387726597636373
+      },
+      "evaluation": {
+        "nse_pairs": 991,
+        "median_rmse": 0.3813899823592959,
+        "p95_rmse": 3.6713523087121236,
+        "median_abs_nse": 0.07560066267522125
+      }
+    }
+  },
+  "CAMELS_AU": {
+    "attempted": 1000,
+    "finite_pairs": 1000,
+    "negative": {
+      "s": 4,
+      "o": 0
+    },
+    "periods": {
+      "train": {
+        "nse_pairs": 1000,
+        "median_rmse": 0.24425427910658343,
+        "p95_rmse": 2.4623434033756024,
+        "median_abs_nse": 0.08781314525035849
+      },
+      "evaluation": {
+        "nse_pairs": 1000,
+        "median_rmse": 0.26284939112592876,
+        "p95_rmse": 2.500098546518717,
+        "median_abs_nse": 0.0968292813089423
+      }
+    }
+  }
+}
