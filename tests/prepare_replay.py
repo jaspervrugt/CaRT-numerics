@@ -22,6 +22,23 @@ for old, new in mapping.items():
     path = target / old
     path.parent.mkdir(parents=True, exist_ok=True)
     shutil.copy2(root / new, path)
+# Restore the recorded driver names only in the generated replay tree.
+# The canonical archive retains the standardized filenames.
+for rel, new, old in (
+    ("benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/matlab/"
+     "cart_matrix_sim.m", "cart_rk2_ar", "cart_matrix_sim"),
+    ("benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/matlab/"
+     "bench_matrix_matlab.m", "cart_rk2_ar", "cart_matrix_sim"),
+    ("benchmarks/cart_numerics/cart_sparse_languages/rk2_ar/matlab/"
+     "test_matrix_matlab_ar.m", "cart_rk2_ar", "cart_matrix_sim"),
+    ("benchmarks/cart_numerics/current_julia/benchmark_sequential.jl",
+     "cart_sequential.jl", "SequentialCaRT.jl"),
+    ("benchmarks/cart_numerics/current_r/benchmark_sequential.R",
+     "cart_sequential.R", "sequential.R"),
+):
+    path = target / rel
+    path.write_text(path.read_text().replace(new, old))
+
 for name, model, source in (
     ("cart", "CaRT", "cart_ode.cpp"),
     ("cartplus", "CaRTPlus", "cartplus_continuous.cpp"),

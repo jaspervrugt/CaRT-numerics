@@ -23,10 +23,10 @@ these flags. Use build_all_solvers.py for fully numerical routing.
 
 ## Files
 
-- `CaRT/cart_daily.cpp`
+- `CaRT/cart_sequential.cpp`
 - `CaRT/cart_ode.cpp`
 - `CaRT/LICENSE`
-- `CaRTPlus/cart27.cpp`
+- `CaRTPlus/cartplus_sequential.cpp`
 - `CaRTPlus/cart27.json`
 - `CaRTPlus/cart27_uniform.hpp`
 - `CaRTPlus/cart_analytic_routing.hpp`
@@ -41,7 +41,7 @@ these flags. Use build_all_solvers.py for fully numerical routing.
 - `CaRTPlus/cartplus_zone.hpp`
 - `CaRTPlus/LICENSE`
 - `diagnostic_hooks.hpp`
-- `rk2_ar/cart_static.cpp`
-- `rk2_ar/cartplus_static.cpp`
+- `rk2_ar/cart_rk2_ar.cpp`
+- `rk2_ar/cartplus_rk2_ar.cpp`
 - `rk2_ar/sparse_runge_kutta.hpp`
 - `rk2_ar/static_jet.hpp`

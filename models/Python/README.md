@@ -9,7 +9,7 @@ experiment drivers; input forcing data are not redistributed.
 ## Entry points
 
 Requires NumPy and SciPy. Add sequential/ or rk2_ar/ to sys.path.
-Call current_sequential_python.simulate(model, f, z, a, p,
+Call cart_sequential.simulate(model, f, z, a, p,
 jacobian=True) for the sequential maps (model is CaRT or CaRTplus).
 Call cart_rk2_ar.simulate(f, z, a, p, plus=True, jacobian=True)
 for the optimized vector-routing kernel. Use plus=False for CaRT.
@@ -21,4 +21,4 @@ for the optimized vector-routing kernel. Use plus=False for CaRT.
 - `rk2_ar/python_vector_route.py`
 - `sequential/cartplus_python.py`
 - `sequential/cartplus_uniform_python.py`
-- `sequential/current_sequential_python.py`
+- `sequential/cart_sequential.py`

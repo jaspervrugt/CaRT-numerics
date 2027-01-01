@@ -22,7 +22,7 @@ function bench_matrix_matlab(fixture_dir,result_dir)
             if isfile(target)
                 continue;
             end
-            cart_matrix_sim(f(1:8,:),z,a,p,model==1,.001,.001,jacobian);
+            cart_rk2_ar(f(1:8,:),z,a,p,model==1,.001,.001,jacobian);
             wall = zeros(3,1);
             cpu = wall;
             for k = 1:3
@@ -42,7 +42,7 @@ function bench_matrix_matlab(fixture_dir,result_dir)
                 else
                     c = cputime;
                     t = tic;
-                    [q,J] = cart_matrix_sim(f,z,a,p,model==1,  .001, ...
+                    [q,J] = cart_rk2_ar(f,z,a,p,model==1,  .001, ...
                         .001,jacobian);
                     wall(k) = toc(t);
                     cpu(k) = cputime-c;

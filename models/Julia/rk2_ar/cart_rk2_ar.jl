@@ -1,6 +1,6 @@
 # ========================================================================
 # SAGEhydrology | Julia model source
-# File: Julia/rk2_ar/coupled_cart.jl
+# File: Julia/rk2_ar/cart_rk2_ar.jl
 #
 # Independent CaRT / CaRT+ hydrologic model and supporting routines.
 #

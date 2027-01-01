@@ -23,8 +23,8 @@ function test_matrix_matlab_ar(fixture_dir,result_dir,days)
         p = fread(u,np,'double');
         fclose(u);
         f = f(1:min(days,n),:);
-        [q,J] = cart_matrix_sim(f,z,a,p,model==1,.001,.001,true);
-        [qp,Jp] = cart_matrix_sim(f,z,a,p,model==1,.001,.001,false);
+        [q,J] = cart_rk2_ar(f,z,a,p,model==1,.001,.001,true);
+        [qp,Jp] = cart_rk2_ar(f,z,a,p,model==1,.001,.001,false);
         assert(all(isfinite(q)) && all(isfinite(J),'all'));
         assert(all(isfinite(qp)) && isempty(Jp));
         target = fullfile(result_dir,[files(i).name,'.matlab_matrix_', ...

@@ -1,6 +1,6 @@
 // ========================================================================
 // SAGEhydrology | Model source
-// File: Cpp/CaRT/cart_daily.cpp
+// File: Cpp/CaRT/cart_sequential.cpp
 //
 // CaRT / CaRT+ numerical model and supporting routines.
 //

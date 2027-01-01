@@ -1,4 +1,4 @@
-function [q,J] = cart_matrix_sim(f,z,a,p,plus,rtol,atol,jacobian)
+function [q,J] = cart_rk2_ar(f,z,a,p,plus,rtol,atol,jacobian)
     % Dispatch to the vectorized coupled CaRT or CaRT+ RK2-AR model.
     %
     % INPUT ARGUMENTS:

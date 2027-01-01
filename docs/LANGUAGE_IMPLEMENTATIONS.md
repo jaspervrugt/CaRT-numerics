@@ -12,12 +12,12 @@ solver supports the other numerical routing modes studied in the paper.
 
 | Language | Sequential | Coupled RK2-AR |
 | --- | --- | --- |
-| [C++](../models/Cpp/README.md) | CaRT/cart_daily.cpp, CaRTPlus/cart27.cpp | rk2_ar/cart_static.cpp, cartplus_static.cpp |
-| [Python](../models/Python/README.md) | sequential/current_sequential_python.py | rk2_ar/cart_rk2_ar.py |
-| [MATLAB](../models/MATLAB/README.md) | sequential/cart_sequential.m | rk2_ar/cart_matrix_sim.m |
-| [Julia](../models/Julia/README.md) | sequential/SequentialCaRT.jl | rk2_ar/coupled_cart.jl |
-| [Fortran](../models/Fortran/README.md) | sequential/cart_sequential.f90 | rk2_ar/cart/sparse.f90, rk2_ar/cartplus/sparse.f90 |
-| [R](../models/R/README.md) | sequential/sequential.R | rk2_ar/r_matrix_ar.r |
+| [C++](../models/Cpp/README.md) | CaRT/cart_sequential.cpp, CaRTPlus/cartplus_sequential.cpp | rk2_ar/cart_rk2_ar.cpp, cartplus_rk2_ar.cpp |
+| [Python](../models/Python/README.md) | sequential/cart_sequential.py | rk2_ar/cart_rk2_ar.py |
+| [MATLAB](../models/MATLAB/README.md) | sequential/cart_sequential.m | rk2_ar/cart_rk2_ar.m |
+| [Julia](../models/Julia/README.md) | sequential/cart_sequential.jl | rk2_ar/cart_rk2_ar.jl |
+| [Fortran](../models/Fortran/README.md) | sequential/cart_sequential.f90 | rk2_ar/cart/cart_rk2_ar.f90, rk2_ar/cartplus/cartplus_rk2_ar.f90 |
+| [R](../models/R/README.md) | sequential/cart_sequential.R | rk2_ar/cart_rk2_ar.R |
 
 Daily forcing: N rows of P (mm), T (deg C), PET (mm), and training mask;
 five band elevations (m), area weights, and packed model coordinates.

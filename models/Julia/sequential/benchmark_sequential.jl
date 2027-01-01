@@ -1,7 +1,7 @@
 # Read raw fixture; time only model work and calibration-coordinate
 # conversion.
 using LinearAlgebra, Statistics
-include("SequentialCaRT.jl")
+include("cart_sequential.jl")
 BLAS.set_num_threads(1)
 function main(folder,smoke)
     for path in sort(readdir(folder;join=true))

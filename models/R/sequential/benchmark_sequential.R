@@ -1,5 +1,5 @@
 args<-commandArgs(TRUE);
-source(file.path(args[1],"sequential.R"),encoding="UTF-8")
+source(file.path(args[1],"cart_sequential.R"),encoding="UTF-8")
 path<-args[2];
 con<-file(path,"rb");
 v<-readBin(con,"integer",3,size=4,endian="little")

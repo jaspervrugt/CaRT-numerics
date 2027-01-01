@@ -8,13 +8,13 @@ experiment drivers; input forcing data are not redistributed.
 
 ## Entry points
 
-Source sequential/sequential.R and call simulate_sequential.
-Source rk2_ar/r_matrix_ar.r and call cart_matrix_sim with
+Source sequential/cart_sequential.R and call simulate_sequential.
+Source rk2_ar/cart_rk2_ar.R and call cart_matrix_sim with
 joint=TRUE for sensitivities. Both are base-R models with no native
 binding. The coupled solver detects the model from parameter count.
 
 ## Files
 
-- `rk2_ar/r_matrix_ar.r`
+- `rk2_ar/cart_rk2_ar.R`
 - `sequential/benchmark_sequential.R`
-- `sequential/sequential.R`
+- `sequential/cart_sequential.R`

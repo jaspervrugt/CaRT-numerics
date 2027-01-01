@@ -8,3 +8,9 @@
 - [R](R/README.md)
 
 Each directory contains the paper model algorithms, not legacy models.
+
+Primary filenames are `cart_sequential` and `cart_rk2_ar`, with
+`cartplus_sequential` and `cartplus_rk2_ar` where separate model
+sources are needed. Extensions follow each language.
+Support routines retain descriptive filenames. The paper
+replay helper reconstructs recorded driver paths.

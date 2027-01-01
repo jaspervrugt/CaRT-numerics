@@ -8,8 +8,8 @@ experiment drivers; input forcing data are not redistributed.
 
 ## Entry points
 
-Include sequential/SequentialCaRT.jl for the sequential module.
-Include rk2_ar/coupled_cart.jl for SparseCaRT.simulate_cart and
+Include sequential/cart_sequential.jl for the sequential module.
+Include rk2_ar/cart_rk2_ar.jl for SparseCaRT.simulate_cart and
 SparseCaRT.simulate_cartplus. Both use Julia-native numerical routines.
 See the entry point docstrings for seeds and integration options.
 
@@ -18,11 +18,11 @@ See the entry point docstrings for seeds and integration options.
 - `rk2_ar/analytic_cascade.jl`
 - `rk2_ar/cart_ode.jl`
 - `rk2_ar/cartplus_ode.jl`
-- `rk2_ar/coupled_cart.jl`
+- `rk2_ar/cart_rk2_ar.jl`
 - `rk2_ar/dop853_coefficients.jl`
 - `rk2_ar/integration.jl`
 - `rk2_ar/rk2_ar.jl`
 - `rk2_ar/sparse_jet.jl`
 - `sequential/benchmark_sequential.jl`
 - `sequential/integration.jl`
-- `sequential/SequentialCaRT.jl`
+- `sequential/cart_sequential.jl`
