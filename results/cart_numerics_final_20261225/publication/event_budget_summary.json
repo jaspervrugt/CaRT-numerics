@@ -1,0 +1,82 @@
+[
+  {
+    "kind": "ensemble",
+    "model": "CaRT",
+    "parameters": 10,
+    "successful": 303,
+    "attempted": 303,
+    "events": 862,
+    "mean_contributions": [
+      1.1672692904173408e-15,
+      0.0,
+      -0.038576507596953316,
+      0.0,
+      -0.0014610528174267231,
+      2.3481804789561855
+    ],
+    "mean_discharge_difference": 2.308142918541774,
+    "max_closure": 4.828581978699731e-12,
+    "maximum_daily_closure": 6.366462912410498e-12,
+    "failed": []
+  },
+  {
+    "kind": "ensemble",
+    "model": "CaRTplus",
+    "parameters": 37,
+    "successful": 303,
+    "attempted": 303,
+    "events": 1095,
+    "mean_contributions": [
+      -2.934617367097675e-14,
+      0.0,
+      7.465146250682245,
+      -0.3655192194364737,
+      -0.16869955418141522,
+      3.560290748412238
+    ],
+    "mean_discharge_difference": 10.491218225740209,
+    "max_closure": 4.267896053233855e-08,
+    "maximum_daily_closure": 2.5017026894502692e-08,
+    "failed": []
+  },
+  {
+    "kind": "decade",
+    "model": "CaRT",
+    "parameters": 10,
+    "successful": 6,
+    "attempted": 6,
+    "events": 235,
+    "mean_contributions": [
+      -2.25616437701759e-13,
+      0.0,
+      8.957380536101883e-05,
+      0.0,
+      0.0006221608207861994,
+      -0.01605858735377348
+    ],
+    "mean_discharge_difference": -0.01534685272778099,
+    "max_closure": 1.9947460350167034e-11,
+    "maximum_daily_closure": 1.404032445861958e-11,
+    "failed": []
+  },
+  {
+    "kind": "decade",
+    "model": "CaRTplus",
+    "parameters": 37,
+    "successful": 6,
+    "attempted": 6,
+    "events": 194,
+    "mean_contributions": [
+      -4.430270583378439e-13,
+      0.0,
+      0.615751039994963,
+      -1.263636819428621e-06,
+      0.012212206318843354,
+      0.09019707459919328
+    ],
+    "mean_discharge_difference": 0.7181590576872123,
+    "max_closure": 5.452663903726673e-09,
+    "maximum_daily_closure": 6.509628280859658e-09,
+    "failed": []
+  }
+]

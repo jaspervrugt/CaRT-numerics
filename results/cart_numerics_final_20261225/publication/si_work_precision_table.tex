@@ -1,0 +1,53 @@
+\begin{table}[!htbp]
+\centering\small
+\caption{Serial native work--precision experiment for the current ten-parameter CaRT and 27-catchment-parameter CaRT$^+$ (37 public coordinates including shared parameters). Six daily cases per model; the two values of $X_4$ and the three forcing records match the earlier work--precision study. Errors are maxima and timings are means over successful cases; only complete settings are plotted. The fixed-size RK2-AR variant is directly benchmarked at all listed tolerances, although the installed default dispatch is restricted to $10^{-3}$ and $3\times10^{-4}$.}\label{si:tab:ar-work-precision}
+\begin{tabular}{@{}llrrrrr@{}}\toprule
+Method & $(\mathrm{rtol},\mathrm{atol})$ & $n$ & CPU (s) & $\mathcal E_q$ & $\mathcal E_J$ & $\mathcal E_{J,\mathrm{native}}$\\\midrule
+\multicolumn{7}{@{}l}{\textbf{CaRT}}\\
+RK2-AR (dense) & $(1e-03,1e-03)$ & 6/6 & 0.0043 & $1.38\times10^{-2}$ & $8.93\times10^{-3}$ & $1.49\times10^{-2}$\\
+RK2-AR (dense) & $(3e-04,3e-04)$ & 6/6 & 0.0060 & $4.67\times10^{-3}$ & $4.37\times10^{-3}$ & $1.27\times10^{-2}$\\
+RK2-AR (dense) & $(1e-04,1e-04)$ & 6/6 & 0.0104 & $1.58\times10^{-3}$ & $2.87\times10^{-3}$ & $6.81\times10^{-3}$\\
+RK2-AR (dense) & $(3e-05,3e-05)$ & 6/6 & 0.0146 & $4.90\times10^{-4}$ & $2.37\times10^{-3}$ & $6.83\times10^{-3}$\\
+RK2-AR (dense) & $(1e-05,1e-05)$ & 6/6 & 0.0245 & $1.66\times10^{-4}$ & $2.78\times10^{-3}$ & $8.27\times10^{-3}$\\
+RK2-AR (fixed-size) & $(1e-03,1e-03)$ & 6/6 & 0.0030 & $1.38\times10^{-2}$ & $8.93\times10^{-3}$ & $1.49\times10^{-2}$\\
+RK2-AR (fixed-size) & $(3e-04,3e-04)$ & 6/6 & 0.0048 & $4.67\times10^{-3}$ & $4.37\times10^{-3}$ & $1.27\times10^{-2}$\\
+RK2-AR (fixed-size) & $(1e-04,1e-04)$ & 6/6 & 0.0073 & $1.58\times10^{-3}$ & $2.87\times10^{-3}$ & $6.81\times10^{-3}$\\
+RK2-AR (fixed-size) & $(3e-05,3e-05)$ & 6/6 & 0.0120 & $4.90\times10^{-4}$ & $2.37\times10^{-3}$ & $6.83\times10^{-3}$\\
+RK2-AR (fixed-size) & $(1e-05,1e-05)$ & 6/6 & 0.0191 & $1.66\times10^{-4}$ & $2.78\times10^{-3}$ & $8.27\times10^{-3}$\\
+DOP853 & $(1e-03,1e-03)$ & 6/6 & 0.1771 & $1.26\times10^{-4}$ & $5.40\times10^{-1}$ & $1.62\times10^{0}$\\
+DOP853 & $(3e-04,3e-04)$ & 6/6 & 0.1753 & $9.77\times10^{-5}$ & $6.15\times10^{-2}$ & $1.84\times10^{-1}$\\
+DOP853 & $(1e-04,1e-04)$ & 6/6 & 0.1780 & $1.02\times10^{-4}$ & $2.50\times10^{-3}$ & $7.49\times10^{-3}$\\
+DOP853 & $(1e-05,1e-05)$ & 6/6 & 0.1745 & $4.02\times10^{-5}$ & $3.79\times10^{-4}$ & $1.13\times10^{-3}$\\
+DOP853 & $(1e-06,1e-08)$ & 6/6 & 0.2031 & $4.12\times10^{-6}$ & $3.71\times10^{-5}$ & $3.17\times10^{-5}$\\
+DOP853 & $(1e-08,1e-10)$ & 6/6 & 0.2439 & $7.87\times10^{-9}$ & $3.58\times10^{-7}$ & $3.83\times10^{-7}$\\
+RK2 & $(1e-03,1e-03)$ & 6/6 & 0.0520 & $7.44\times10^{-3}$ & $2.54\times10^{-1}$ & $7.62\times10^{-1}$\\
+RK2 & $(3e-04,3e-04)$ & 6/6 & 0.0513 & $2.28\times10^{-3}$ & $6.76\times10^{-4}$ & $9.28\times10^{-4}$\\
+RK2 & $(1e-04,1e-04)$ & 6/6 & 0.0546 & $7.87\times10^{-4}$ & $5.19\times10^{-4}$ & $9.87\times10^{-4}$\\
+RK2 & $(3e-05,3e-05)$ & 6/6 & 0.0626 & $2.39\times10^{-4}$ & $3.44\times10^{-4}$ & $6.01\times10^{-4}$\\
+RK2 & $(1e-05,1e-05)$ & 6/6 & 0.0775 & $8.05\times10^{-5}$ & $1.12\times10^{-4}$ & $2.15\times10^{-4}$\\
+\midrule
+\multicolumn{7}{@{}l}{\textbf{CaRT$^+$}}\\
+RK2-AR (dense) & $(1e-03,1e-03)$ & 6/6 & 0.6085 & $1.08\times10^{-2}$ & $6.58\times10^{-3}$ & $5.68\times10^{-3}$\\
+RK2-AR (dense) & $(3e-04,3e-04)$ & 6/6 & 0.6684 & $3.62\times10^{-3}$ & $4.45\times10^{-3}$ & $3.64\times10^{-3}$\\
+RK2-AR (dense) & $(1e-04,1e-04)$ & 6/6 & 0.8377 & $6.96\times10^{-4}$ & $5.22\times10^{-4}$ & $8.24\times10^{-4}$\\
+RK2-AR (dense) & $(3e-05,3e-05)$ & 6/6 & 1.2743 & $2.97\times10^{-4}$ & $2.88\times10^{-4}$ & $3.45\times10^{-4}$\\
+RK2-AR (dense) & $(1e-05,1e-05)$ & 6/6 & 1.5226 & $1.11\times10^{-4}$ & $1.38\times10^{-4}$ & $1.91\times10^{-4}$\\
+RK2-AR (fixed-size) & $(1e-03,1e-03)$ & 6/6 & 0.4149 & $1.08\times10^{-2}$ & $6.58\times10^{-3}$ & $5.68\times10^{-3}$\\
+RK2-AR (fixed-size) & $(3e-04,3e-04)$ & 6/6 & 0.3802 & $3.62\times10^{-3}$ & $4.45\times10^{-3}$ & $3.64\times10^{-3}$\\
+RK2-AR (fixed-size) & $(1e-04,1e-04)$ & 6/6 & 0.5009 & $6.96\times10^{-4}$ & $5.22\times10^{-4}$ & $8.24\times10^{-4}$\\
+RK2-AR (fixed-size) & $(3e-05,3e-05)$ & 6/6 & 0.8368 & $2.97\times10^{-4}$ & $2.88\times10^{-4}$ & $3.45\times10^{-4}$\\
+RK2-AR (fixed-size) & $(1e-05,1e-05)$ & 6/6 & 0.8203 & $1.11\times10^{-4}$ & $1.38\times10^{-4}$ & $1.91\times10^{-4}$\\
+DOP853 & $(1e-03,1e-03)$ & 5/6 & 1.6531 & $5.92\times10^{-4}$ & $1.89\times10^{0}$ & $5.47\times10^{-1}$\\
+DOP853 & $(3e-04,3e-04)$ & 3/6 & 1.9757 & $2.91\times10^{-5}$ & $3.19\times10^{-1}$ & $9.24\times10^{-2}$\\
+DOP853 & $(1e-04,1e-04)$ & 6/6 & 1.9644 & $8.43\times10^{-6}$ & $5.68\times10^{-2}$ & $1.65\times10^{-2}$\\
+DOP853 & $(1e-05,1e-05)$ & 6/6 & 1.7491 & $5.24\times10^{-6}$ & $3.24\times10^{-4}$ & $4.38\times10^{-4}$\\
+DOP853 & $(1e-06,1e-08)$ & 6/6 & 2.6589 & $5.20\times10^{-8}$ & $1.55\times10^{-5}$ & $2.72\times10^{-5}$\\
+DOP853 & $(1e-08,1e-10)$ & 6/6 & 2.9028 & $1.30\times10^{-9}$ & $3.02\times10^{-7}$ & $4.33\times10^{-7}$\\
+RK2 & $(1e-03,1e-03)$ & 6/6 & 0.8403 & $4.35\times10^{-3}$ & $2.00\times10^{0}$ & $5.79\times10^{-1}$\\
+RK2 & $(3e-04,3e-04)$ & 6/6 & 0.8047 & $1.05\times10^{-3}$ & $2.86\times10^{-1}$ & $8.34\times10^{-2}$\\
+RK2 & $(1e-04,1e-04)$ & 6/6 & 0.9175 & $5.45\times10^{-4}$ & $2.77\times10^{-4}$ & $4.96\times10^{-4}$\\
+RK2 & $(3e-05,3e-05)$ & 6/6 & 1.2431 & $1.69\times10^{-4}$ & $1.91\times10^{-4}$ & $2.51\times10^{-4}$\\
+RK2 & $(1e-05,1e-05)$ & 6/6 & 1.5243 & $5.84\times10^{-5}$ & $1.03\times10^{-4}$ & $1.32\times10^{-4}$\\
+\bottomrule
+\end{tabular}
+\end{table}
