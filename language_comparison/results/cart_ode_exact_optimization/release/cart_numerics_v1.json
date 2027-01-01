@@ -1,0 +1,36 @@
+{
+  "identity": {
+    "command": [
+      "g++",
+      "-std=c++17",
+      "-O3",
+      "-march=x86-64-v3",
+      "-ffp-contract=off",
+      "-DCART_FAST_SCALAR",
+      "-shared",
+      "-static",
+      "-DCART_REUSE_STAGES",
+      "-DCART_UNINIT_CHAIN",
+      "-DCART_STAGE_MAJOR",
+      "-DCART_UNROLL_DOP",
+      "C:\\Users\\user\\Dropbox\\MATLAB_Drive\\Software\\SAGEhydrology\\Native\\models\\cart\\cart_ode.cpp",
+      "-o",
+      "C:\\Users\\user\\Dropbox\\MATLAB_Drive\\Software\\SAGEhydrology\\results\\cart_ode_exact_optimization\\release\\cart_numerics_v1.dll"
+    ],
+    "sources": {
+      "Native\\models\\cart\\cart_ode.cpp": "aaeb39cbf551ee746199882ff8bb1babf0eaa908d80dda0b79c6c513700c06c7",
+      "Native\\models\\CaRTPlus\\cart27_uniform.hpp": "64e29bf963d0347913162348a79b08f3db603019beebab709045234842762067",
+      "Native\\models\\CaRTPlus\\cartplus_catchment.hpp": "2474dcc9d163da609b96a90f31bfd47a1008a466d8d7f1e60d4546b61747fa09",
+      "Native\\models\\CaRTPlus\\cartplus_dop853.hpp": "094aa605938fba2ecbaecfc563fe4e63a76f6a6e7d11eb10e9aae58320680c63",
+      "Native\\models\\CaRTPlus\\cartplus_routing.hpp": "9afe358eec51ad2f3dbd4fb6287ff79651690f3d98b4c1f1843a06a303624ec2",
+      "Native\\models\\CaRTPlus\\cartplus_runge_kutta.hpp": "88e4adc4ed0ddfea79a41526bc51891c7fa7c4aa1e46e62b71101378b5dc99c9",
+      "Native\\models\\CaRTPlus\\cartplus_snow.hpp": "1839bc095a95fd3aa876dfcf2ff073f9f970bc30424f0d8a3bce76ebbf5828e8",
+      "Native\\models\\CaRTPlus\\cartplus_stores.hpp": "ece545ff2183b8d57e6bbfafb1b976d4185ce728cfcca2a046629b29f4dc058f",
+      "Native\\models\\CaRTPlus\\cartplus_tangent.hpp": "4203b768af93a58cacdda33e0dccd6425700962abb42c7975fc1857c0ce489d5",
+      "Native\\models\\CaRTPlus\\cartplus_uniform.hpp": "4a4f759d46ea2d28d9245833958d9022abbc72bf39324b4e480972dd0c0b2a70",
+      "Native\\models\\CaRTPlus\\cartplus_uniform_catchment.hpp": "f37fc7dd376b88f3cea13ac39a44da8142f07689b6d2289fa83f05253f11e270",
+      "Native\\models\\CaRTPlus\\cartplus_zone.hpp": "3e11fd1b16b148636c7a34296add5eaa8bedb1c41db7f6d68d72890736fa6b05"
+    }
+  },
+  "sha256": "2a4f65cc6528e06d764ba32e8a651dbe899c29415689a9b4ccbf13e21fd11863"
+}
