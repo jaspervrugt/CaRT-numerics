@@ -1,0 +1,542 @@
+[
+  {
+    "case": "CaRT_CAMELS_AU_912101A_reference_nominal_1e-06",
+    "language": "cpp",
+    "workload": "Q",
+    "q_relative": 0.003538999067223918,
+    "q_max": 0.10156182678457526
+  },
+  {
+    "case": "CaRT_CAMELS_AU_912101A_reference_nominal_1e-06",
+    "language": "cpp",
+    "workload": "Q+J",
+    "q_relative": 0.001135419937376342,
+    "q_max": 0.028420286056814348,
+    "j_relative": 0.003437378970854328
+  },
+  {
+    "case": "CaRT_CAMELS_AU_912101A_reference_nominal_1e-06",
+    "language": "julia",
+    "workload": "Q",
+    "q_relative": 0.003538999067223988,
+    "q_max": 0.10156182678451842
+  },
+  {
+    "case": "CaRT_CAMELS_AU_912101A_reference_nominal_1e-06",
+    "language": "julia",
+    "workload": "Q+J",
+    "q_relative": 0.0011354199373766606,
+    "q_max": 0.028420286056814348,
+    "j_relative": 0.0034373789708541736
+  },
+  {
+    "case": "CaRT_CAMELS_AU_912101A_reference_nominal_1e-06",
+    "language": "fortran",
+    "workload": "Q",
+    "q_relative": 0.0035389990672227093,
+    "q_max": 0.10156182678451842
+  },
+  {
+    "case": "CaRT_CAMELS_AU_912101A_reference_nominal_1e-06",
+    "language": "fortran",
+    "workload": "Q+J",
+    "q_relative": 0.0011354199373762748,
+    "q_max": 0.02842028605687119,
+    "j_relative": 0.0034373789708540907
+  },
+  {
+    "case": "CaRT_CAMELS_AU_912101A_reference_nominal_1e-06",
+    "language": "python",
+    "workload": "Q",
+    "q_relative": 0.0035389990672232627,
+    "q_max": 0.10156182678457526
+  },
+  {
+    "case": "CaRT_CAMELS_AU_912101A_reference_nominal_1e-06",
+    "language": "python",
+    "workload": "Q+J",
+    "q_relative": 0.0011354199373773467,
+    "q_max": 0.028420286056928035,
+    "j_relative": 0.0034373789708545166
+  },
+  {
+    "case": "CaRT_CAMELS_AU_912101A_reference_nominal_1e-06",
+    "language": "r",
+    "workload": "Q",
+    "q_relative": 0.003538999067223955,
+    "q_max": 0.10156182678457526
+  },
+  {
+    "case": "CaRT_CAMELS_AU_912101A_reference_nominal_1e-06",
+    "language": "r",
+    "workload": "Q+J",
+    "q_relative": 0.0011354199373758557,
+    "q_max": 0.028420286056814348,
+    "j_relative": 0.003437378970854277
+  },
+  {
+    "case": "CaRT_CAMELS_AU_912101A_reference_nominal_1e-06",
+    "language": "matlab",
+    "workload": "Q",
+    "q_relative": 0.003538999067223354,
+    "q_max": 0.10156182678457526
+  },
+  {
+    "case": "CaRT_CAMELS_AU_912101A_reference_nominal_1e-06",
+    "language": "matlab",
+    "workload": "Q+J",
+    "q_relative": 0.0011354199373752412,
+    "q_max": 0.028420286056757504,
+    "j_relative": 0.003437378970854966
+  },
+  {
+    "case": "CaRT_CAMELS_GB_10002_reference_nominal_1e-06",
+    "language": "cpp",
+    "workload": "Q",
+    "q_relative": 0.0066724452260674355,
+    "q_max": 0.13846061259255293
+  },
+  {
+    "case": "CaRT_CAMELS_GB_10002_reference_nominal_1e-06",
+    "language": "cpp",
+    "workload": "Q+J",
+    "q_relative": 0.0018946780431557861,
+    "q_max": 0.033085730648508616,
+    "j_relative": 0.007884681508703924
+  },
+  {
+    "case": "CaRT_CAMELS_GB_10002_reference_nominal_1e-06",
+    "language": "julia",
+    "workload": "Q",
+    "q_relative": 0.006672445226071365,
+    "q_max": 0.13846061259300768
+  },
+  {
+    "case": "CaRT_CAMELS_GB_10002_reference_nominal_1e-06",
+    "language": "julia",
+    "workload": "Q+J",
+    "q_relative": 0.001894678043158482,
+    "q_max": 0.033085730648508616,
+    "j_relative": 0.007884681508706347
+  },
+  {
+    "case": "CaRT_CAMELS_GB_10002_reference_nominal_1e-06",
+    "language": "fortran",
+    "workload": "Q",
+    "q_relative": 0.006672445226070723,
+    "q_max": 0.13846061259255293
+  },
+  {
+    "case": "CaRT_CAMELS_GB_10002_reference_nominal_1e-06",
+    "language": "fortran",
+    "workload": "Q+J",
+    "q_relative": 0.0018946780431576937,
+    "q_max": 0.033085730648508616,
+    "j_relative": 0.007884681508705981
+  },
+  {
+    "case": "CaRT_CAMELS_GB_10002_reference_nominal_1e-06",
+    "language": "python",
+    "workload": "Q",
+    "q_relative": 0.006672445226067653,
+    "q_max": 0.1384606125920982
+  },
+  {
+    "case": "CaRT_CAMELS_GB_10002_reference_nominal_1e-06",
+    "language": "python",
+    "workload": "Q+J",
+    "q_relative": 0.0018946780431588822,
+    "q_max": 0.033085730648508616,
+    "j_relative": 0.007884681508705162
+  },
+  {
+    "case": "CaRT_CAMELS_GB_10002_reference_nominal_1e-06",
+    "language": "r",
+    "workload": "Q",
+    "q_relative": 0.006672445226069085,
+    "q_max": 0.13846061259300768
+  },
+  {
+    "case": "CaRT_CAMELS_GB_10002_reference_nominal_1e-06",
+    "language": "r",
+    "workload": "Q+J",
+    "q_relative": 0.0018946780431570748,
+    "q_max": 0.033085730648508616,
+    "j_relative": 0.007884681508703216
+  },
+  {
+    "case": "CaRT_CAMELS_GB_10002_reference_nominal_1e-06",
+    "language": "matlab",
+    "workload": "Q",
+    "q_relative": 0.006672445226071517,
+    "q_max": 0.13846061259300768
+  },
+  {
+    "case": "CaRT_CAMELS_GB_10002_reference_nominal_1e-06",
+    "language": "matlab",
+    "workload": "Q+J",
+    "q_relative": 0.0018946780431583436,
+    "q_max": 0.033085730648508616,
+    "j_relative": 0.007884681508704059
+  },
+  {
+    "case": "CaRT_CAMELS_US_01022500_reference_nominal_1e-06",
+    "language": "cpp",
+    "workload": "Q",
+    "q_relative": 0.0054676279919546,
+    "q_max": 0.1561729970567285
+  },
+  {
+    "case": "CaRT_CAMELS_US_01022500_reference_nominal_1e-06",
+    "language": "cpp",
+    "workload": "Q+J",
+    "q_relative": 0.0015473929935731062,
+    "q_max": 0.04616364165667619,
+    "j_relative": 0.0034064112215604217
+  },
+  {
+    "case": "CaRT_CAMELS_US_01022500_reference_nominal_1e-06",
+    "language": "julia",
+    "workload": "Q",
+    "q_relative": 0.005467627991901002,
+    "q_max": 0.1561729970567285
+  },
+  {
+    "case": "CaRT_CAMELS_US_01022500_reference_nominal_1e-06",
+    "language": "julia",
+    "workload": "Q+J",
+    "q_relative": 0.0015473929935715892,
+    "q_max": 0.046163641656221444,
+    "j_relative": 0.003406411221560101
+  },
+  {
+    "case": "CaRT_CAMELS_US_01022500_reference_nominal_1e-06",
+    "language": "fortran",
+    "workload": "Q",
+    "q_relative": 0.005467627991877175,
+    "q_max": 0.1561729970567285
+  },
+  {
+    "case": "CaRT_CAMELS_US_01022500_reference_nominal_1e-06",
+    "language": "fortran",
+    "workload": "Q+J",
+    "q_relative": 0.0015473929935718017,
+    "q_max": 0.04616364165644882,
+    "j_relative": 0.0034064112215603983
+  },
+  {
+    "case": "CaRT_CAMELS_US_01022500_reference_nominal_1e-06",
+    "language": "python",
+    "workload": "Q",
+    "q_relative": 0.005467627991941253,
+    "q_max": 0.15617299705718324
+  },
+  {
+    "case": "CaRT_CAMELS_US_01022500_reference_nominal_1e-06",
+    "language": "python",
+    "workload": "Q+J",
+    "q_relative": 0.001547392993570111,
+    "q_max": 0.04616364165667619,
+    "j_relative": 0.0034064112215599703
+  },
+  {
+    "case": "CaRT_CAMELS_US_01022500_reference_nominal_1e-06",
+    "language": "r",
+    "workload": "Q",
+    "q_relative": 0.0054676279918983136,
+    "q_max": 0.1561729970567285
+  },
+  {
+    "case": "CaRT_CAMELS_US_01022500_reference_nominal_1e-06",
+    "language": "r",
+    "workload": "Q+J",
+    "q_relative": 0.0015473929935711974,
+    "q_max": 0.04616364165644882,
+    "j_relative": 0.0034064112215603064
+  },
+  {
+    "case": "CaRT_CAMELS_US_01022500_reference_nominal_1e-06",
+    "language": "matlab",
+    "workload": "Q",
+    "q_relative": 0.005467627991916769,
+    "q_max": 0.1561729970567285
+  },
+  {
+    "case": "CaRT_CAMELS_US_01022500_reference_nominal_1e-06",
+    "language": "matlab",
+    "workload": "Q+J",
+    "q_relative": 0.0015473929935743828,
+    "q_max": 0.04616364165667619,
+    "j_relative": 0.0034064112215596715
+  },
+  {
+    "case": "CaRTplus_CAMELS_AU_912101A_reference_nominal_1e-06",
+    "language": "cpp",
+    "workload": "Q",
+    "q_relative": 0.0029456865573224645,
+    "q_max": 0.0951823959890703
+  },
+  {
+    "case": "CaRTplus_CAMELS_AU_912101A_reference_nominal_1e-06",
+    "language": "cpp",
+    "workload": "Q+J",
+    "q_relative": 0.001508604762872786,
+    "q_max": 0.036263380207856244,
+    "j_relative": 0.004416182087355608
+  },
+  {
+    "case": "CaRTplus_CAMELS_AU_912101A_reference_nominal_1e-06",
+    "language": "julia",
+    "workload": "Q",
+    "q_relative": 0.002945686551969774,
+    "q_max": 0.09518239599293565
+  },
+  {
+    "case": "CaRTplus_CAMELS_AU_912101A_reference_nominal_1e-06",
+    "language": "julia",
+    "workload": "Q+J",
+    "q_relative": 0.00150868361860135,
+    "q_max": 0.0362633761828306,
+    "j_relative": 0.0044163399803092826
+  },
+  {
+    "case": "CaRTplus_CAMELS_AU_912101A_reference_nominal_1e-06",
+    "language": "fortran",
+    "workload": "Q",
+    "q_relative": 0.002945686555523303,
+    "q_max": 0.09518239595956857
+  },
+  {
+    "case": "CaRTplus_CAMELS_AU_912101A_reference_nominal_1e-06",
+    "language": "fortran",
+    "workload": "Q+J",
+    "q_relative": 0.0015086048477512954,
+    "q_max": 0.03626337993546258,
+    "j_relative": 0.00441618293976572
+  },
+  {
+    "case": "CaRTplus_CAMELS_AU_912101A_reference_nominal_1e-06",
+    "language": "python",
+    "workload": "Q",
+    "q_relative": 0.0029456865487256885,
+    "q_max": 0.09518239598833134
+  },
+  {
+    "case": "CaRTplus_CAMELS_AU_912101A_reference_nominal_1e-06",
+    "language": "python",
+    "workload": "Q+J",
+    "q_relative": 0.0015086054612279535,
+    "q_max": 0.03626337871810392,
+    "j_relative": 0.004415885485715611
+  },
+  {
+    "case": "CaRTplus_CAMELS_AU_912101A_reference_nominal_1e-06",
+    "language": "r",
+    "workload": "Q",
+    "q_relative": 0.0029456865525034435,
+    "q_max": 0.0951823959860576
+  },
+  {
+    "case": "CaRTplus_CAMELS_AU_912101A_reference_nominal_1e-06",
+    "language": "r",
+    "workload": "Q+J",
+    "q_relative": 0.0015086058672746845,
+    "q_max": 0.03626338020035291,
+    "j_relative": 0.0044159677707447595
+  },
+  {
+    "case": "CaRTplus_CAMELS_AU_912101A_reference_nominal_1e-06",
+    "language": "matlab",
+    "workload": "Q",
+    "q_relative": 0.002945686557134119,
+    "q_max": 0.09518239598259015
+  },
+  {
+    "case": "CaRTplus_CAMELS_AU_912101A_reference_nominal_1e-06",
+    "language": "matlab",
+    "workload": "Q+J",
+    "q_relative": 0.0015086059018661652,
+    "q_max": 0.03626338020694675,
+    "j_relative": 0.004415968698865116
+  },
+  {
+    "case": "CaRTplus_CAMELS_GB_10002_reference_nominal_1e-06",
+    "language": "cpp",
+    "workload": "Q",
+    "q_relative": 0.0030762010412512695,
+    "q_max": 0.09067883378429542
+  },
+  {
+    "case": "CaRTplus_CAMELS_GB_10002_reference_nominal_1e-06",
+    "language": "cpp",
+    "workload": "Q+J",
+    "q_relative": 0.0013167199021669029,
+    "q_max": 0.028350334888841644,
+    "j_relative": 0.008581809369271576
+  },
+  {
+    "case": "CaRTplus_CAMELS_GB_10002_reference_nominal_1e-06",
+    "language": "julia",
+    "workload": "Q",
+    "q_relative": 0.003076201048787724,
+    "q_max": 0.09067883378429542
+  },
+  {
+    "case": "CaRTplus_CAMELS_GB_10002_reference_nominal_1e-06",
+    "language": "julia",
+    "workload": "Q+J",
+    "q_relative": 0.0013167199021658009,
+    "q_max": 0.028350334888841644,
+    "j_relative": 0.008581809369271718
+  },
+  {
+    "case": "CaRTplus_CAMELS_GB_10002_reference_nominal_1e-06",
+    "language": "fortran",
+    "workload": "Q",
+    "q_relative": 0.0030762010301328686,
+    "q_max": 0.09067883378418173
+  },
+  {
+    "case": "CaRTplus_CAMELS_GB_10002_reference_nominal_1e-06",
+    "language": "fortran",
+    "workload": "Q+J",
+    "q_relative": 0.0013167199021626142,
+    "q_max": 0.028350334888727957,
+    "j_relative": 0.008581809369270936
+  },
+  {
+    "case": "CaRTplus_CAMELS_GB_10002_reference_nominal_1e-06",
+    "language": "python",
+    "workload": "Q",
+    "q_relative": 0.003076201049326982,
+    "q_max": 0.09067883378440911
+  },
+  {
+    "case": "CaRTplus_CAMELS_GB_10002_reference_nominal_1e-06",
+    "language": "python",
+    "workload": "Q+J",
+    "q_relative": 0.0013167199021658063,
+    "q_max": 0.028350334888727957,
+    "j_relative": 0.008581809369271443
+  },
+  {
+    "case": "CaRTplus_CAMELS_GB_10002_reference_nominal_1e-06",
+    "language": "r",
+    "workload": "Q",
+    "q_relative": 0.0030762010577513733,
+    "q_max": 0.09067883378440911
+  },
+  {
+    "case": "CaRTplus_CAMELS_GB_10002_reference_nominal_1e-06",
+    "language": "r",
+    "workload": "Q+J",
+    "q_relative": 0.0013167199021656894,
+    "q_max": 0.02835033488895533,
+    "j_relative": 0.008581809369271533
+  },
+  {
+    "case": "CaRTplus_CAMELS_GB_10002_reference_nominal_1e-06",
+    "language": "matlab",
+    "workload": "Q",
+    "q_relative": 0.0030762010487987673,
+    "q_max": 0.09067883378429542
+  },
+  {
+    "case": "CaRTplus_CAMELS_GB_10002_reference_nominal_1e-06",
+    "language": "matlab",
+    "workload": "Q+J",
+    "q_relative": 0.0013167199021661313,
+    "q_max": 0.02835033488895533,
+    "j_relative": 0.008581809369271363
+  },
+  {
+    "case": "CaRTplus_CAMELS_US_01022500_reference_nominal_1e-06",
+    "language": "cpp",
+    "workload": "Q",
+    "q_relative": 0.00409008260918215,
+    "q_max": 0.13331813116383273
+  },
+  {
+    "case": "CaRTplus_CAMELS_US_01022500_reference_nominal_1e-06",
+    "language": "cpp",
+    "workload": "Q+J",
+    "q_relative": 0.001467016148871418,
+    "q_max": 0.04134336494416857,
+    "j_relative": 0.005029277301342799
+  },
+  {
+    "case": "CaRTplus_CAMELS_US_01022500_reference_nominal_1e-06",
+    "language": "julia",
+    "workload": "Q",
+    "q_relative": 0.0040900826544532035,
+    "q_max": 0.13331813116428748
+  },
+  {
+    "case": "CaRTplus_CAMELS_US_01022500_reference_nominal_1e-06",
+    "language": "julia",
+    "workload": "Q+J",
+    "q_relative": 0.0014670161488709876,
+    "q_max": 0.04134336494416857,
+    "j_relative": 0.0050292773013420776
+  },
+  {
+    "case": "CaRTplus_CAMELS_US_01022500_reference_nominal_1e-06",
+    "language": "fortran",
+    "workload": "Q",
+    "q_relative": 0.004090082662422344,
+    "q_max": 0.13331813116383273
+  },
+  {
+    "case": "CaRTplus_CAMELS_US_01022500_reference_nominal_1e-06",
+    "language": "fortran",
+    "workload": "Q+J",
+    "q_relative": 0.0014670161488766751,
+    "q_max": 0.04134336494428226,
+    "j_relative": 0.0050292773013434905
+  },
+  {
+    "case": "CaRTplus_CAMELS_US_01022500_reference_nominal_1e-06",
+    "language": "python",
+    "workload": "Q",
+    "q_relative": 0.004090082671396175,
+    "q_max": 0.13331813116474223
+  },
+  {
+    "case": "CaRTplus_CAMELS_US_01022500_reference_nominal_1e-06",
+    "language": "python",
+    "workload": "Q+J",
+    "q_relative": 0.0014670161488712058,
+    "q_max": 0.04134336494416857,
+    "j_relative": 0.005029277301342527
+  },
+  {
+    "case": "CaRTplus_CAMELS_US_01022500_reference_nominal_1e-06",
+    "language": "r",
+    "workload": "Q",
+    "q_relative": 0.004090082642172296,
+    "q_max": 0.13331813116383273
+  },
+  {
+    "case": "CaRTplus_CAMELS_US_01022500_reference_nominal_1e-06",
+    "language": "r",
+    "workload": "Q+J",
+    "q_relative": 0.0014670161488712025,
+    "q_max": 0.04134336494416857,
+    "j_relative": 0.005029277301341799
+  },
+  {
+    "case": "CaRTplus_CAMELS_US_01022500_reference_nominal_1e-06",
+    "language": "matlab",
+    "workload": "Q",
+    "q_relative": 0.004090082679705091,
+    "q_max": 0.13331813116474223
+  },
+  {
+    "case": "CaRTplus_CAMELS_US_01022500_reference_nominal_1e-06",
+    "language": "matlab",
+    "workload": "Q+J",
+    "q_relative": 0.0014670161488702564,
+    "q_max": 0.04134336494416857,
+    "j_relative": 0.005029277301342592
+  }
+]
