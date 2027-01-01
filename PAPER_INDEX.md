@@ -1,10 +1,9 @@
 # Paper index: CaRT-numerics
 
-A navigable inventory of the main manuscript, Appendix and Supporting Information, based on the verified local release candidate. Paths match the archive root and are deliberately not renamed, so existing scripts and checksums remain meaningful.
-
-The CSV [source inventory](docs/FIGURE_TABLE_MAP.csv) specifies provenance, original manuscript labels, and qualifications. An associated result is not necessarily an independently verified reproduction. Some paths are entries inside the result ZIPs and must be extracted into the archive root as explained in [README.md](README.md).
-
-Canonical source entry points are listed in [LANGUAGE_IMPLEMENTATIONS.md](docs/LANGUAGE_IMPLEMENTATIONS.md).
+See [source inventory](docs/FIGURE_TABLE_MAP.csv) for provenance and
+qualifications, and [model implementations](models/README.md) for all
+six language entry points. Associated does not mean independently
+reproduced. The large output archive is in the release/deposit.
 
 ## Main manuscript
 
@@ -22,8 +21,8 @@ Canonical source entry points are listed in [LANGUAGE_IMPLEMENTATIONS.md](docs/L
 | Figure 10 | Signed water budget contributions | [`results/event_water_budget.zip`](results/event_water_budget.zip)<br>[`results/cart_numerics_final_20261225/publication/event_budget_summary.json`](results/cart_numerics_final_20261225/publication/event_budget_summary.json) | [`benchmarks/cart_numerics/final_event_budget.py`](benchmarks/cart_numerics/final_event_budget.py)<br>[`benchmarks/cart_numerics/final_paper_report.py`](benchmarks/cart_numerics/final_paper_report.py) | [`figures/final_event_budget_ensemble.pdf`](figures/final_event_budget_ensemble.pdf) | Associated |
 | Figure 11 | 668 matched normalized calibration estimates | [`results/CAMELS_GB_SITE.zip`](results/CAMELS_GB_SITE.zip)<br>[`results/cart_numerics_final_20261225/publication/site_refit/paired_basin_results.csv`](results/cart_numerics_final_20261225/publication/site_refit/paired_basin_results.csv) | [`benchmarks/cart_numerics/final_site_refit.py`](benchmarks/cart_numerics/final_site_refit.py)<br>[`benchmarks/cart_numerics/final_site_figures.py`](benchmarks/cart_numerics/final_site_figures.py) | [`figures/Figure_11.pdf`](figures/Figure_11.pdf) | Named export present |
 | Figure 12 | Four transfer-metric ECDFs, 3,000 matched pairs | [`results/CaRTplus_prior_transfer_3000.zip`](results/CaRTplus_prior_transfer_3000.zip)<br>[`results/cartplus_prior_four_metrics_20261226/statistics.csv`](results/cartplus_prior_four_metrics_20261226/statistics.csv) | [`benchmarks/cart_numerics/replay_cartplus_four_metrics.py`](benchmarks/cart_numerics/replay_cartplus_four_metrics.py)<br>[`benchmarks/cart_numerics/plot_cartplus_four_metrics.py`](benchmarks/cart_numerics/plot_cartplus_four_metrics.py) | [`figures/Figure_12.pdf`](figures/Figure_12.pdf) | Named export present |
-| Table 1 | 10 local CaRT parameters and bounds | [`Native/models/`](Native/models/)<br>[`benchmarks/cart_numerics/`](benchmarks/cart_numerics/) | — | — | Source-only |
-| Table 2 | Full, sparse, numerical and analytical equation counts | [`Native/models/`](Native/models/)<br>[`benchmarks/cart_numerics/`](benchmarks/cart_numerics/) | [`benchmarks/cart_numerics/cart_sparse/dependency_audit.py`](benchmarks/cart_numerics/cart_sparse/dependency_audit.py)<br>[`benchmarks/cart_numerics/cart_static/cart_static.cpp`](benchmarks/cart_numerics/cart_static/cart_static.cpp)<br>[`benchmarks/cart_numerics/cart_static/cartplus_static.cpp`](benchmarks/cart_numerics/cart_static/cartplus_static.cpp) | — | Source-only |
+| Table 1 | 10 local CaRT parameters and bounds | [`models/`](models/)<br>[`benchmarks/cart_numerics/`](benchmarks/cart_numerics/) | — | — | Source-only |
+| Table 2 | Full, sparse, numerical and analytical equation counts | [`models/`](models/)<br>[`benchmarks/cart_numerics/`](benchmarks/cart_numerics/) | [`benchmarks/cart_numerics/cart_sparse/dependency_audit.py`](benchmarks/cart_numerics/cart_sparse/dependency_audit.py)<br>[`models/Cpp/rk2_ar/cart_static.cpp`](models/Cpp/rk2_ar/cart_static.cpp)<br>[`models/Cpp/rk2_ar/cartplus_static.cpp`](models/Cpp/rk2_ar/cartplus_static.cpp) | — | Source-only |
 | Table 3 | Daily/hourly GB 10002 finite-difference Jacobian checks | [`results/numerical_campaign_1368.zip`](results/numerical_campaign_1368.zip) | [`benchmarks/cart_numerics/numerics_campaign.py`](benchmarks/cart_numerics/numerics_campaign.py)<br>[`benchmarks/cart_numerics/numerics_campaign_report.py`](benchmarks/cart_numerics/numerics_campaign_report.py) | — | Associated |
 | Table 4 | Nine-vector RK2 timing and error percentiles | [`results/numerical_campaign_1368.zip`](results/numerical_campaign_1368.zip)<br>[`results/cart_numerics_final_20261225/publication/archived_cohort_summary.csv`](results/cart_numerics_final_20261225/publication/archived_cohort_summary.csv) | [`benchmarks/cart_numerics/numerics_campaign_report.py`](benchmarks/cart_numerics/numerics_campaign_report.py)<br>[`benchmarks/cart_numerics/final_paper_report.py`](benchmarks/cart_numerics/final_paper_report.py) | — | Associated |
 | Table 5 | Six-language decade timing and accuracy | [`language_comparison/Table4.csv`](language_comparison/Table4.csv)<br>[`language_comparison/accuracy.json`](language_comparison/accuracy.json)<br>[`language_comparison/results/`](language_comparison/results/) | [`language_comparison/verify_table4.py`](language_comparison/verify_table4.py) | — | Verified saved results |
@@ -32,8 +31,8 @@ Canonical source entry points are listed in [LANGUAGE_IMPLEMENTATIONS.md](docs/L
 
 | Item | Description | Results | Code / supporting scripts | Figure file | Status |
 | --- | --- | --- | --- | --- | --- |
-| Table A.1 | 27 local CaRT+ coefficients | [`Native/models/`](Native/models/)<br>[`benchmarks/cart_numerics/`](benchmarks/cart_numerics/) | — | — | Source-only |
-| Table A.2 | 10 shared regional coefficients | [`Native/models/`](Native/models/)<br>[`benchmarks/cart_numerics/`](benchmarks/cart_numerics/) | — | — | Source-only |
+| Table A.1 | 27 local CaRT+ coefficients | [`models/`](models/)<br>[`benchmarks/cart_numerics/`](benchmarks/cart_numerics/) | — | — | Source-only |
+| Table A.2 | 10 shared regional coefficients | [`models/`](models/)<br>[`benchmarks/cart_numerics/`](benchmarks/cart_numerics/) | — | — | Source-only |
 
 ## Supporting Information
 
@@ -59,11 +58,11 @@ Canonical source entry points are listed in [LANGUAGE_IMPLEMENTATIONS.md](docs/L
 | Table S1 (part 3/4) | Time, routing and numerical integration | — | — | — | Source-only |
 | Table S1 (part 4/4) | Modifiers and operators | — | — | — | Source-only |
 | Table S2 | Numerical literature precedents | — | — | — | Source-only |
-| Table S3 | CaRT catchment inputs and derived quantities | [`Native/models/`](Native/models/)<br>[`benchmarks/cart_numerics/`](benchmarks/cart_numerics/) | — | — | Source-only |
-| Table S4 | CaRT initial states | [`Native/models/`](Native/models/)<br>[`benchmarks/cart_numerics/`](benchmarks/cart_numerics/) | — | — | Source-only |
-| Table S5 | CaRT+ local parameter table | [`Native/models/`](Native/models/)<br>[`benchmarks/cart_numerics/`](benchmarks/cart_numerics/) | — | — | Source-only |
-| Table S6 | CaRT+ shared regional parameters | [`Native/models/`](Native/models/)<br>[`benchmarks/cart_numerics/`](benchmarks/cart_numerics/) | — | — | Source-only |
-| Table S7 | CaRT+ structural sensitivity support | [`Native/models/`](Native/models/)<br>[`benchmarks/cart_numerics/`](benchmarks/cart_numerics/) | [`benchmarks/cart_numerics/cart_sparse/dependency_audit.py`](benchmarks/cart_numerics/cart_sparse/dependency_audit.py) | — | Source-only |
+| Table S3 | CaRT catchment inputs and derived quantities | [`models/`](models/)<br>[`benchmarks/cart_numerics/`](benchmarks/cart_numerics/) | — | — | Source-only |
+| Table S4 | CaRT initial states | [`models/`](models/)<br>[`benchmarks/cart_numerics/`](benchmarks/cart_numerics/) | — | — | Source-only |
+| Table S5 | CaRT+ local parameter table | [`models/`](models/)<br>[`benchmarks/cart_numerics/`](benchmarks/cart_numerics/) | — | — | Source-only |
+| Table S6 | CaRT+ shared regional parameters | [`models/`](models/)<br>[`benchmarks/cart_numerics/`](benchmarks/cart_numerics/) | — | — | Source-only |
+| Table S7 | CaRT+ structural sensitivity support | [`models/`](models/)<br>[`benchmarks/cart_numerics/`](benchmarks/cart_numerics/) | [`benchmarks/cart_numerics/cart_sparse/dependency_audit.py`](benchmarks/cart_numerics/cart_sparse/dependency_audit.py) | — | Source-only |
 | Table S8 | Controlled fixed-step tests | [`results/controlled_and_daily_support.zip`](results/controlled_and_daily_support.zip) | [`benchmarks/cart_numerics/current_controlled_benchmark.py`](benchmarks/cart_numerics/current_controlled_benchmark.py)<br>[`benchmarks/cart_numerics/controlled_experiments_report.py`](benchmarks/cart_numerics/controlled_experiments_report.py) | — | Associated |
 | Table S9 | Daily joint work-precision, 300 pairs/model | [`results/controlled_and_daily_support.zip`](results/controlled_and_daily_support.zip) | [`benchmarks/cart_numerics/daily_verification.py`](benchmarks/cart_numerics/daily_verification.py)<br>[`benchmarks/cart_numerics/daily_verification_checks.py`](benchmarks/cart_numerics/daily_verification_checks.py)<br>[`benchmarks/cart_numerics/final_cart10_gradient_direction.py`](benchmarks/cart_numerics/final_cart10_gradient_direction.py) | — | Associated |
 | Table S10 | Sequential gradient transfer direction | [`results/cart10_gradient_and_all_solver_verification.zip`](results/cart10_gradient_and_all_solver_verification.zip)<br>[`results/controlled_and_daily_support.zip`](results/controlled_and_daily_support.zip)<br>[`results/cartplus_gradient_direction.json`](results/cartplus_gradient_direction.json) | [`benchmarks/cart_numerics/final_cart10_gradient_direction.py`](benchmarks/cart_numerics/final_cart10_gradient_direction.py)<br>[`benchmarks/cart_numerics/current_gradient_direction_experiment.py`](benchmarks/cart_numerics/current_gradient_direction_experiment.py) | — | Verified saved results |
@@ -86,3 +85,4 @@ Canonical source entry points are listed in [LANGUAGE_IMPLEMENTATIONS.md](docs/L
 | Table S27 | Basin-level CaRT ODE elapsed, CPU, accuracy | [`language_comparison/Table4.csv`](language_comparison/Table4.csv)<br>[`language_comparison/accuracy.json`](language_comparison/accuracy.json)<br>[`language_comparison/results/`](language_comparison/results/) | [`language_comparison/verify_table4.py`](language_comparison/verify_table4.py) | — | Verified saved results |
 | Table S28 | Basin-level CaRT+ ODE elapsed, CPU, accuracy | [`language_comparison/Table4.csv`](language_comparison/Table4.csv)<br>[`language_comparison/accuracy.json`](language_comparison/accuracy.json)<br>[`language_comparison/results/`](language_comparison/results/) | [`language_comparison/verify_table4.py`](language_comparison/verify_table4.py) | — | Verified saved results |
 | Table S29 | Cross-language worst errors against tight DOP853 | [`language_comparison/Table4.csv`](language_comparison/Table4.csv)<br>[`language_comparison/accuracy.json`](language_comparison/accuracy.json)<br>[`language_comparison/results/`](language_comparison/results/) | [`language_comparison/verify_table4.py`](language_comparison/verify_table4.py) | — | Verified saved results |
+

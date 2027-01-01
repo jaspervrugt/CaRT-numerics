@@ -1,0 +1,30 @@
+{
+  "removed_unreferenced_scripts": [
+    "benchmarks/cart_numerics/benchmark_analytic_routing.py",
+    "benchmarks/cart_numerics/check_carta_cohort_reference.py",
+    "benchmarks/cart_numerics/current_cross_language.py",
+    "benchmarks/cart_numerics/current_event_budget_report.py",
+    "benchmarks/cart_numerics/current_plus_fixtures.py",
+    "benchmarks/cart_numerics/current_plus_python.py",
+    "benchmarks/cart_numerics/matlab_sequential_retest.py",
+    "benchmarks/cart_numerics/plot_solver_work_precision.py",
+    "benchmarks/cart_numerics/prepare_mesh_harmonized.py",
+    "benchmarks/cart_numerics/prepare_strict_harmonized.py",
+    "benchmarks/cart_numerics/profile_cpp_julia_mesh.py",
+    "benchmarks/cart_numerics/run_harmonized_extended.py",
+    "benchmarks/cart_numerics/site_camels_gb_calibration.py",
+    "benchmarks/cart_numerics/summarize_carta_cohort.py",
+    "benchmarks/cart_numerics/summarize_sequential_runtime.py",
+    "benchmarks/cart_numerics/cart_sparse/build.py",
+    "benchmarks/cart_numerics/cart_static/benchmark_three_way.py",
+    "benchmarks/cart_numerics/cart_static/build.py",
+    "benchmarks/cart_numerics/cart_static/final_report.py",
+    "benchmarks/cart_numerics/cart_static/resume_pending.py",
+    "benchmarks/cart_numerics/cart_static/run_followups.py",
+    "benchmarks/cart_numerics/cart_static/validate_broad.py",
+    "benchmarks/cart_numerics/cart_static/validate_dispatch.py"
+  ],
+  "removed_copied_gui_support": "External SAGEhydrology dependency",
+  "removed_cpp_legacy_full_model": "simulate_us; old standalone ODE and uniform variants; alternate 24-parameter branches",
+  "result_changes": false
+}

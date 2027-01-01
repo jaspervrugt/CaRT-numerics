@@ -1,6 +1,6 @@
 # Release checklist — before public upload
 
-- [x] Preserve the measured language implementations (formatting-only revision) and original result arrays.
+- [x] Preserve the measured language implementations (source reorganization and inactive branch removal) and original result arrays.
 - [x] Recompute language timing medians and cross-language/reference errors.
 - [x] Preserve the 668-basin calibration records and 3,000 matched prior pairs.
 - [x] Include publication result summaries, selected figure exports, and available experiment/report scripts.

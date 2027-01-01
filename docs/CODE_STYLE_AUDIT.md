@@ -1,33 +1,53 @@
-# Source readability audit, 31 December 2026
+# Source readability and numerical regression audit
 
-The canonical model source and selected benchmark drivers were formatted
-to a maximum of 76 characters per line, with expanded compact statements
-and revised argument documentation in the principal entry points.
-A full manual review of every internal helper and every historical
-analysis script is not represented by this audit.
+31 December 2026
 
-The saved 144 language workloads and 432 warmed repetitions were not
-rerun. Short before/after tests used identical local benchmark inputs
-and exact array equality, not a tolerance.
+The release includes a single canonical implementation of the paper's
+CaRT and CaRT+ in each of C++, Python, MATLAB, Julia, Fortran and R.
+Every model source file was checked against a 76-character limit.
 
-| Language | RK2-AR | Sequential |
+This review expanded remaining compact statements in C++ and R,
+expanded multi-expression Julia operator definitions, and improved
+function and program contracts (especially the sparse jet and dual
+arithmetic routines, model-rate functions, and MATLAB helpers).
+Conventional single-expression functions and statements such as C++
+for-loop headers retain their language-native syntax. Comments and
+argument documentation distinguish primal values, native-coordinate
+sensitivities, physical state variables, and routing rates. The review
+covers the model implementations and language-specific drivers; it is
+not a claim that every historical experiment or plotting driver is
+formatted to the same standard.
+
+## Exact numerical regression
+
+Tests used the archived CAMELS-GB basin 10002 nominal fixtures. The
+sequential interval tests used 30 daily observations; RK2-AR used 12
+(8 for Fortran). No tolerance was used in the equality comparisons.
+
+| Language | Sequential CaRT and CaRT+ | RK2-AR CaRT and CaRT+ |
 | --- | --- | --- |
-| C++ | Both models exact Q and J after rebuild | CaRT exact Q/J; CaRT+ compiled and preprocessed tokens identical; direct replay incomplete |
-| Python | Both models exact Q and J | Both models exact Q and J |
-| MATLAB | Both models exact Q and J (author's desktop) | Both models exact Q and J (author's desktop) |
-| Julia | Both models exact Q and J | Both models exact Q and J |
-| R | Both models exact Q and J | Both models exact Q and J |
-| Fortran | Both models exact Q and J after rebuild | Compiled; preprocessed tokens identical; fresh executable blocked by Windows access-denied |
+| C++ | Fresh builds: exact Q/J | Fresh builds: exact Q/J |
+| Python | Exact Q/J | Exact Q/J |
+| Julia | Exact Q/J | Exact Q/J |
+| R | Exact Q/J | Exact Q/J |
+| Fortran | Fresh builds: exact Q/J | Fresh builds: exact Q/J |
+| MATLAB | Executable source lines unchanged | Executable source lines unchanged |
 
-RK2-AR tests used 12 days (8 for Fortran); sequential tests used 30
-days. The author ran the MATLAB before/after checks in the open MATLAB
-desktop; all four model/formulation combinations reported exact
-equality. C++ and Fortran sequential token checks provide source-level
-equivalence evidence, not substitutes for missing fresh output tests.
-Some source line-number effects cause object binaries to differ.
-See CODE_STYLE_AUDIT.json for the exact reviewed file inventory.
+C++ analytical-routing and fully numerical routing translation units
+also have identical preprocessed token sequences before/after the last
+formatting pass. R model files have identical parsed expressions before
+and after the review. Python comment additions and docstring refinements
+preserve the executable AST. MATLAB source changes in the last pass are
+comments only; all executable lines match the previous regression-tested
+sources. The author's prior MATLAB desktop regression reported exact Q
+and J for all four combinations. A fresh MATLAB batch regression could
+not run because the local MathWorks service returned error 5202.
+The final source inventory and maximum lengths are in
+`CODE_STYLE_AUDIT.json`.
 
-The old illustrative source collection and duplicate measured source
-snapshots were removed from the candidate as requested. Historical
-result arrays and timing records have not been changed. Archived
-benchmarks are not claims of intrinsic language performance.
+No numerical algorithm, coordinate definition, forcing, archived value,
+or measured timing record was changed in the final formatting pass.
+The saved 144 language workloads and 432 warmed timing repetitions
+were verified, rather than rerun. These short regression checks are
+not a new full CAMELS timing/accuracy campaign or end-to-end rerun of
+every paper experiment. See `RELEASE_CHECKLIST.md` for replay limitations.

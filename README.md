@@ -24,9 +24,9 @@ of global Jacobian accuracy for every parameter vector.
 
 | Location | Purpose |
 |---|---|
-| `Native/models/` | Canonical native C++ model source and shared helpers. |
+| `models/` | Six independent language implementations, each with a README. |
 | `language_comparison/` | Saved simulated outputs and elapsed timings; includes an input-independent verifier for the main language table. |
-| `benchmarks/cart_numerics/` | Canonical language implementations and selected experiment, diagnostic and reporting scripts. |
+| `benchmarks/cart_numerics/` | Paper experiment, diagnostic and reporting scripts. |
 | `results/` | Publication summaries and ZIPs preserving original result paths: numerical campaign, work precision/stress, gradient and all-solver accuracy, SITE refits, parameter transfer, event water-budget results and available simulated output arrays. |
 | `figures/` | Selected available figure exports and plotting scripts. |
 | `data/` | Input provenance and access instructions; no original CAMELS forcing or observed-discharge arrays intentionally included. |
@@ -44,19 +44,23 @@ The first command verifies 144 workloads (72 sequential and 72 coupled),
 numerical discrepancies. Its historical filename refers to Table 4 in an
 earlier manuscript numbering; the table in the final manuscript is Table 5.
 The second verifies the complete calibrated basin and matched-prior cohorts.
-Neither command reruns the ODE models. A complete item inventory is in `docs/FIGURE_TABLE_MAP.csv`; every item is
+Neither command reruns the ODE models. A [paper index](PAPER_INDEX.md) and source inventory in
+`docs/FIGURE_TABLE_MAP.csv` identify every item; every item is
 listed, but not every underlying numerical source/printed value is verified.
 See `data/DATA_LICENSES.md` and `docs/RELEASE_CHECKLIST.md`.
 
 **Level 2 - numerical model regression.** See
 `docs/LANGUAGE_IMPLEMENTATIONS.md` and `docs/CODE_STYLE_AUDIT.md`.
 The canonical sources are the measured algorithms with a readability
-revision; earlier model examples and duplicate source snapshots are omitted.
+revision and inactive legacy model branches removed. No duplicate
+source snapshots are distributed.
 
 **Level 3 — replay paper experiments.** Extract the ZIPs under `results/`
 into the archive root (each ZIP carries original `results/...` paths;
 extracting them into `results/` itself would duplicate that prefix).
-The recorded research scripts were written for the SAGE checkout on Windows.
+Use `python tests/prepare_replay.py C:/workspace/cart-replay` to recreate
+recorded paths locally. The research scripts were written for the SAGE
+checkout on Windows.
 They may need the public SAGEhydrology installation, an original data layout,
 compiler/runtime dependencies and adjustment of absolute paths. The complete
 local benchmark archive also contains input fixtures and compiled binaries;

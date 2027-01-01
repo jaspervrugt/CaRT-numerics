@@ -3,7 +3,7 @@
 | Paper topic | Evidence location |
 |---|---|
 | Three-resolution comparison and solver assessment (1,368 cases) | `results/numerical_campaign_1368.zip` |
-| Controlled, adaptive and fixed-mesh verification; work precision and stress | `results/work_precision_and_stress.zip`, `results/cart10_gradient_and_all_solver_verification.zip`; experiment scripts under `benchmarks/cart_numerics/`; canonical sources under `Native/models/` and `benchmarks/cart_numerics/` |
+| Controlled, adaptive and fixed-mesh verification; work precision and stress | `results/work_precision_and_stress.zip`, `results/cart10_gradient_and_all_solver_verification.zip`; experiment scripts under `benchmarks/cart_numerics/`; canonical sources under `models/` and `benchmarks/cart_numerics/` |
 | Extended dense–sparse and 252-setting isolated timings | `results/work_precision_and_stress.zip`, `results/cart_numerics_final_20261225/publication/` |
 | Discharge and Jacobian output comparisons | `results/model_output_arrays.zip`, `language_comparison/` |
 | Event water-balance comparison | `results/event_water_budget.zip`, `results/model_output_arrays.zip`, publication summary and selected figure PDFs |

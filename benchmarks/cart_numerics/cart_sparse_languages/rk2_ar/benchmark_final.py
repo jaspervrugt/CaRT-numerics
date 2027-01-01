@@ -180,7 +180,7 @@ def main():
             elif lang=='julia':
                 subprocess.run([str(julia),'--startup-file=no', \
                     '--threads=1',str(HERE/'bench_full_julia.jl'),str( \
-                    BASE/'julia'),str(path),str(temp),'3',mode],check= \
+                    HERE/'julia'),str(path),str(temp),'3',mode],check= \
                     True,env=env)
             elif lang=='r':
                 subprocess.run([str(rscript),str(HERE/'bench_full_r.r'), \

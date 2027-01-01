@@ -46,12 +46,14 @@ def design(model, samples):
     lo, hi = [[v[key] for v in rows] for key in ('lower','upper')]
     cfg = dict(model=ident, lower=lo, upper=hi, parameter_scales=defaults(ident,lo,hi))
     if ident == 19:
-        base = np.asarray(OLD['designs']['CaRT']['baseline'])
+        with np.load(ROOT / 'release_artifacts/cart_numerics_cross_language_20261221/fixtures/CaRT_CAMELS_GB_10002_reference.npz') as fixture:
+            base = fixture['p']
+        assert len(base) == 10
     else:
         base = np.r_[[v['initial'] for v in plus.specification(31)['catchment']],
                      expit(plus.regional_initial(31))]
     baseline = normalized(cfg,base)
-    nlocal = 11 if ident == 19 else 27
+    nlocal = 10 if ident == 19 else 27
     points = np.broadcast_to(baseline, (samples,len(base))).copy()
     if samples:
         points[:,:nlocal] = qmc.LatinHypercube(nlocal,seed=20261217+ident).random(samples)

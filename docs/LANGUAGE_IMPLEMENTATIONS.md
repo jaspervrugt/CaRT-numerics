@@ -1,45 +1,49 @@
 # Canonical model implementations
 
-The release uses ten CaRT parameters and 27 catchment plus ten shared
-CaRT+ parameters. The coupled CaRT+ kernel uses 42 native lanes mapped
-to 37 public coordinates. This is not a 42-parameter calibrated model.
+Only the ten-parameter CaRT and 27+10-parameter CaRT+ models of the
+paper are distributed. The coupled CaRT+ internal layout has 42 native
+slots; the five fixed slots are not extra fitted parameters. The
+parameter/seed transformation maps native derivatives to 37 public
+coordinates.
 
-Daily inputs: N rows of P (mm), T (deg C), PET (mm), and training mask;
-five band elevations (m), area fractions and packed model coordinates.
-CaRT returns 10 native analytical columns, CaRT+ sequential 37 and
-CaRT+ RK2-AR 42 native columns. The required external parameter
-transformation maps the native CaRT+ columns to the 37 model parameters.
+The six language folders contain the standalone model kernels. Both
+sequential and coupled ODE forms are retained, and the C++ coupled
+solver supports the other numerical routing modes studied in the paper.
 
-All paths below are relative to the archive root. Set
-B = benchmarks/cart_numerics and A = B/cart_sparse_languages/rk2_ar.
-
-| Language | Sequential CaRT / CaRT+ | RK2-AR CaRT / CaRT+ |
+| Language | Sequential | Coupled RK2-AR |
 | --- | --- | --- |
-| C++ | Native/models/cart/cart_daily.cpp; Native/models/CaRT24/cart27.cpp (-DCART27) | B/cart_static/cart_static.cpp and cartplus_static.cpp, native primal kernels in Native/models |
-| Python | B/current_sequential_python.py | A/python_sparse_ar.py with A/python_vector_route.py |
-| MATLAB | B/current_matlab/cart_sequential.m and SeqDual.m | A/matlab/cart_matrix_sim.m, cart_vector_ar.m, cartplus_vector_ar.m and integrate_vector_ar.m |
-| Julia | B/current_julia/SequentialCaRT.jl | A/julia/coupled_cart.jl and included kernels |
-| Fortran | B/current_fortran/cart_sequential.f90 | A/fortran/cart/sparse.f90 and A/fortran/cartplus/sparse.f90 |
-| R | B/current_r/sequential.R | A/r_matrix_ar.r |
+| [C++](../models/Cpp/README.md) | CaRT/cart_daily.cpp, CaRTPlus/cart27.cpp | rk2_ar/cart_static.cpp, cartplus_static.cpp |
+| [Python](../models/Python/README.md) | sequential/current_sequential_python.py | rk2_ar/cart_rk2_ar.py |
+| [MATLAB](../models/MATLAB/README.md) | sequential/cart_sequential.m | rk2_ar/cart_matrix_sim.m |
+| [Julia](../models/Julia/README.md) | sequential/SequentialCaRT.jl | rk2_ar/coupled_cart.jl |
+| [Fortran](../models/Fortran/README.md) | sequential/cart_sequential.f90 | rk2_ar/cart/sparse.f90, rk2_ar/cartplus/sparse.f90 |
+| [R](../models/R/README.md) | sequential/sequential.R | rk2_ar/r_matrix_ar.r |
 
-C++ uses fixed structural supports and separate discharge-only primal
-and tangent-enabled builds. Julia and Fortran use compact sensitivities.
-Python uses compact supports with a vectorized routing operator. MATLAB
-and R use vectorized numerical matrices, not identical sparse storage.
+Daily forcing: N rows of P (mm), T (deg C), PET (mm), and training mask;
+five band elevations (m), area weights, and packed model coordinates.
+CaRT returns ten derivative columns, CaRT+ sequential 37 and CaRT+
+RK2-AR 42 native columns before applying the public coordinate map.
 
-Use RK2-AR with equal tolerances of 0.001, 16 primary and 32 symmetric
-cascade stages for the language comparison. Keep original packed
-coordinates and seed maps; do not decode them twice. Driver inputs
-and output layouts are documented by their headers and paper SI.
+Use RK2-AR with equal tolerances of 0.001 and 16 primary and 32
+symmetric routing stages for the measured language comparison.
+C++ uses fixed structural supports and separate primal/tangent builds.
+Julia and Fortran use compact sensitivities. Python uses compact
+supports with vectorized routing. MATLAB and R use vectorized matrices.
 
-The historical queue scripts expect SAGEhydrology dependencies and
-original CAMELS fixtures. The data are not redistributed. Use new
-output directories and do not overwrite published timing records.
-Only one canonical implementation of each model/formulation/language
-is included; shared helper modules are retained. Earlier comparative
-or educational source variants and duplicate snapshots are omitted.
-Some analysis scripts refer to separate SAGE experiments and may need
-the original research environment. See data/DATA_LICENSES.md.
+For paper experiment replay create a separate local workspace:
 
-The six-language saved output verification is independent of the code
-formatting and is available at language_comparison/verify_table4.py.
+    python tests/prepare_replay.py C:/workspace/cart-replay
+
+The generated workspace reconstructs the recorded paths from the one
+canonical source tree; no source snapshots are shipped. This is a
+Windows-oriented replay aid, not a fully portable runner. Install the
+matching SAGEhydrology software and expose its Python/python,
+Python/gui_python, Native/models/cart and Native/models/CaRTPlus
+directories on PYTHONPATH. Dataset loaders, GUI wrappers, SITE training
+infrastructure, and private tracking support are external dependencies.
+The original CAMELS input data are not redistributed. Read data/README.md
+and docs/ENVIRONMENT.md before running the experiment drivers.
+
+Use new outputs to avoid overwriting the archived numerical results.
+The independent saved-result verifier is
+language_comparison/verify_table4.py.
