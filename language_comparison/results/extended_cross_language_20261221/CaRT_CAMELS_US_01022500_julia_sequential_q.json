@@ -1,0 +1,17 @@
+{
+  "stem": "CaRT_CAMELS_US_01022500",
+  "engine": "julia",
+  "formulation": "sequential",
+  "workload": "q",
+  "repetitions": 3,
+  "timing": "warm 8 days; full pilot and simulation plus returned-coordinate transformation; excludes fixture load and serialization",
+  "times_s": [
+    0.0076664,
+    0.0069461,
+    0.0073154
+  ],
+  "median_s": 0.0073154,
+  "status": "ok",
+  "max_q_error_mm": 1.4210854715202004e-14,
+  "relative_J_error": null
+}

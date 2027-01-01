@@ -1,0 +1,16 @@
+{
+  "stem": "CaRT_CAMELS_AU_912101A",
+  "engine": "fortran",
+  "formulation": "sequential",
+  "workload": "qj",
+  "repetitions": 3,
+  "times_s": [
+    0.0253309,
+    0.0268167,
+    0.0252769
+  ],
+  "median_s": 0.0253309,
+  "status": "ok",
+  "max_q_error_mm": 7.105427357601002e-15,
+  "relative_J_error": 1.0957480672982891e-15
+}

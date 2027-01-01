@@ -1,0 +1,16 @@
+{
+  "stem": "CaRT_CAMELS_AU_912101A",
+  "engine": "matlab",
+  "formulation": "sequential",
+  "workload": "qj",
+  "repetitions": 3,
+  "times_s": [
+    2.8669688,
+    2.7405001,
+    2.7788188
+  ],
+  "median_s": 2.7788188,
+  "status": "ok",
+  "max_q_error_mm": 1.7763568394002505e-14,
+  "relative_J_error": 1.2248100293662947e-15
+}
