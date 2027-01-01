@@ -1,0 +1,17 @@
+{
+  "stem": "CaRTplus_CAMELS_AU_912101A",
+  "engine": "python",
+  "formulation": "sequential",
+  "workload": "q",
+  "repetitions": 3,
+  "timing": "warm 8 days; full pilot and simulation plus returned-coordinate transformation; excludes fixture load and serialization",
+  "times_s": [
+    0.22317280003335327,
+    0.22356259997468442,
+    0.22266059997491539
+  ],
+  "median_s": 0.22317280003335327,
+  "status": "ok",
+  "max_q_error_mm": 2.842170943040401e-14,
+  "relative_J_error": null
+}

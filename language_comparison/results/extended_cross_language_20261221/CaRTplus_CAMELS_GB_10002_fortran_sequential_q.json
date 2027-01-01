@@ -1,0 +1,16 @@
+{
+  "stem": "CaRTplus_CAMELS_GB_10002",
+  "engine": "fortran",
+  "formulation": "sequential",
+  "workload": "q",
+  "repetitions": 3,
+  "times_s": [
+    0.0136707,
+    0.0137619,
+    0.0133879
+  ],
+  "median_s": 0.0136707,
+  "status": "ok",
+  "max_q_error_mm": 1.0658141036401503e-14,
+  "relative_J_error": null
+}

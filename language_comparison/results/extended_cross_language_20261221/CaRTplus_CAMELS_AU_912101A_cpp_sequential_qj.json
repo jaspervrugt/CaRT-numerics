@@ -1,0 +1,18 @@
+{
+  "stem": "CaRTplus_CAMELS_AU_912101A",
+  "engine": "cpp",
+  "formulation": "sequential",
+  "workload": "qj",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "timing": "warm 8 days; full pilot and simulation plus returned-coordinate transformation; excludes fixture load and serialization",
+  "repetitions": 3,
+  "status": "ok",
+  "times_s": [
+    0.09227220003958791,
+    0.09231540001928806,
+    0.09190730005502701
+  ],
+  "median_s": 0.09227220003958791,
+  "max_q_difference_ode_reference_mm": 1.3393950684900977,
+  "relative_J_difference_ode_reference": 0.10540074069632414
+}

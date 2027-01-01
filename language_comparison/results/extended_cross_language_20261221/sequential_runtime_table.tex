@@ -1,0 +1,20 @@
+% Verified sequential benchmark; replace missing entries only after numerical validation.
+\begin{table}[htbp]
+\centering\small
+\begin{tabular}{lrrrr}
+\toprule
+& \multicolumn{2}{c}{CaRT$_{s}$} & \multicolumn{2}{c}{CaRT$^{+}_{s}$} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Language & $Q$ & $Q+J$ & $Q$ & $Q+J$ \\
+\midrule
+\textsc{C++} & 0.009388 & 0.02302 & 0.01827 & 0.09448\\
+\textsc{MATLAB} & 0.02975 & 2.779 & 0.06914 & 5.188\\
+\textsc{Python} & 0.06828 & 2.02 & 0.2304 & 5.018\\
+\textsc{Julia} & 0.007315 & 0.01821 & 0.01765 & 0.0653\\
+\textsc{Fortran} & 0.009463 & 0.02533 & 0.01362 & 0.1504\\
+\textsc{R} & 0.11 & 8.04 & 0.39 & 19.28\\
+\bottomrule
+\end{tabular}
+\caption{Median sequential runtime (s) for three ten-year daily forcing records. Each basin-specific runtime is the median of three warmed single-threaded calls, including initialization and the full simulation. $Q$ denotes discharge and $Q+J$ denotes joint evaluation of discharge and the analytical sensitivity matrix. Data loading and output serialization are excluded. Missing entries denote workloads not yet measured.}
+\label{tab:language-runtime-sequential}
+\end{table}
